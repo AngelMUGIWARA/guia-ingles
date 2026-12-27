@@ -31,6 +31,15 @@ Ambos deben terminar en verde antes de cada commit.
 
 Cada archivo nuevo en `js/`, `css/`, `icons/` o `data/` debe agregarse a `PRECACHE` en `sw.js`; el verificador falla si falta o si sobra alguno.
 
+## Estructura de la app (Fase 1)
+
+- `js/app.js` arranca todo y define la tabla `RUTAS`. Rutas con hash (`#/lecturas/:id`); la pestaña activa es el primer segmento.
+- Cada vista exporta `vista = { titulo, render(contenedor, params) }`. `render` puede devolver una función de limpieza que se llama al salir.
+- Construye el DOM con `crear()` y `agregar()` de `js/vistas/comun.js`. No uses `contenedor.append(null)`: escribe "null" en pantalla.
+- `js/actualizacion.js`: registro del SW y aviso de actualización. Una vista que no debe interrumpirse (el quiz) llama a `bloquearRecarga('quiz')` al empezar y a `desbloquearRecarga('quiz')` al terminar.
+- `js/instalacion.js`: botón de instalación (Android) y guía de iOS.
+- Iconos: `node tools/iconos.js` los regenera en `icons/`.
+
 ## Contenido
 
 - Formato de lecturas y verbos: sección 7 de `PLAN.md`. Las lecturas van en `data/lecturas/<id>.json`.

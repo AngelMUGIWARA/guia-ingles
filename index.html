@@ -4,14 +4,67 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
   <meta name="color-scheme" content="light dark">
+  <meta name="theme-color" content="#0f5c4d" media="(prefers-color-scheme: light)">
+  <meta name="theme-color" content="#121514" media="(prefers-color-scheme: dark)">
+  <meta name="description" content="Lectura, gramática y verbos en inglés para pasar de A2+ a B1/B1+, sin internet.">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-title" content="Inglés">
+  <meta name="apple-mobile-web-app-status-bar-style" content="default">
   <title>Guía de Inglés</title>
+  <link rel="manifest" href="./manifest.json">
+  <link rel="icon" type="image/png" sizes="192x192" href="./icons/icon-192.png">
+  <link rel="apple-touch-icon" href="./icons/apple-touch-icon.png">
   <link rel="stylesheet" href="./css/estilos.css">
+  <script>
+    // Aplica el tema guardado antes de pintar, para evitar un destello de color.
+    (function () {
+      try {
+        var tema = localStorage.getItem('guia-ingles-tema');
+        if (tema === 'claro' || tema === 'oscuro') document.documentElement.dataset.tema = tema;
+      } catch (e) { /* almacenamiento no disponible: se usa el tema del sistema */ }
+    })();
+  </script>
 </head>
 <body>
-  <main class="contenedor">
-    <h1>Guía de Inglés</h1>
-    <p>De A2+ a B1/B1+ en lectura, gramática y verbos.</p>
-    <p class="nota">En construcción. La app instalable llega en la Fase 1.</p>
+  <a class="saltar" href="#vista">Saltar al contenido</a>
+
+  <header class="barra-superior">
+    <h1 class="barra-titulo" id="titulo-vista">Guía de Inglés</h1>
+  </header>
+
+  <div class="aviso aviso-actualizacion" id="aviso-actualizacion" role="status" hidden>
+    <span id="aviso-actualizacion-texto">Hay una actualización.</span>
+    <button type="button" class="boton boton-claro" id="boton-actualizar">Actualizar</button>
+  </div>
+
+  <main id="vista" class="vista" tabindex="-1">
+    <noscript><p class="contenedor">Esta app necesita JavaScript activado.</p></noscript>
   </main>
+
+  <nav class="navegacion" aria-label="Secciones">
+    <a href="#/hoy" data-pestana="hoy">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v2M12 19v2M4.6 4.6l1.4 1.4M18 18l1.4 1.4M3 12h2M19 12h2M4.6 19.4 6 18M18 6l1.4-1.4"/><circle cx="12" cy="12" r="4"/></svg>
+      <span>Hoy</span>
+    </a>
+    <a href="#/lecturas" data-pestana="lecturas">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 5.5C6 4.5 9 4.8 12 6.5v13c-3-1.7-6-2-9-1z"/><path d="M21 5.5c-3-1-6-.7-9 1v13c3-1.7 6-2 9-1z"/></svg>
+      <span>Lecturas</span>
+    </a>
+    <a href="#/verbos" data-pestana="verbos">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="6" width="13" height="14" rx="2"/><path d="M8 3h11a2 2 0 0 1 2 2v12"/></svg>
+      <span>Verbos</span>
+    </a>
+    <a href="#/practica" data-pestana="practica">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20h4L19 9l-4-4L4 16z"/><path d="m13.5 6.5 4 4"/></svg>
+      <span>Práctica</span>
+    </a>
+    <a href="#/mas" data-pestana="mas">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="5" cy="12" r="1.6"/><circle cx="12" cy="12" r="1.6"/><circle cx="19" cy="12" r="1.6"/></svg>
+      <span>Más</span>
+    </a>
+  </nav>
+
+  <script type="module" src="./js/app.js"></script>
 </body>
 </html>

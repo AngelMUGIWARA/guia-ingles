@@ -1,0 +1,72 @@
+// Arranque de la app: rutas, Service Worker e instalación.
+
+import { iniciarRouter } from './router.js';
+import { registrarServiceWorker } from './actualizacion.js';
+import { iniciarInstalacion } from './instalacion.js';
+import { vista as hoy } from './vistas/hoy.js';
+import { vista as lecturas } from './vistas/lecturas.js';
+import { vista as verbos } from './vistas/verbos.js';
+import { vista as practica } from './vistas/practica.js';
+import { vista as gramatica } from './vistas/gramatica.js';
+import { vista as frases } from './vistas/frases.js';
+import { vista as mas } from './vistas/mas.js';
+import { vista as explorar } from './vistas/explorar.js';
+import { vista as progreso } from './vistas/progreso.js';
+import { vista as ajustes } from './vistas/ajustes.js';
+
+const NOMBRE_APP = 'Guía de Inglés';
+
+export const RUTAS = [
+  { patron: 'hoy', vista: hoy },
+  { patron: 'lecturas', vista: lecturas },
+  { patron: 'verbos', vista: verbos },
+  { patron: 'practica', vista: practica },
+  { patron: 'practica/gramatica', vista: gramatica },
+  { patron: 'practica/frases', vista: frases },
+  { patron: 'mas', vista: mas },
+  { patron: 'mas/explorar', vista: explorar },
+  { patron: 'mas/progreso', vista: progreso },
+  { patron: 'mas/ajustes', vista: ajustes }
+];
+
+const principal = document.getElementById('vista');
+const tituloBarra = document.getElementById('titulo-vista');
+let limpiarVista = null;
+
+const marcarPestana = (pestana) => {
+  document.querySelectorAll('.navegacion a').forEach((a) => {
+    if (a.dataset.pestana === pestana) a.setAttribute('aria-current', 'page');
+    else a.removeAttribute('aria-current');
+  });
+};
+
+const mostrar = ({ ruta, params, pestana, inicial }) => {
+  if (typeof limpiarVista === 'function') limpiarVista();
+  limpiarVista = null;
+
+  const { vista } = ruta;
+  tituloBarra.textContent = vista.titulo;
+  document.title = vista.titulo + ' · ' + NOMBRE_APP;
+  marcarPestana(pestana);
+
+  const contenedor = document.createElement('div');
+  contenedor.className = 'contenedor';
+  principal.replaceChildren(contenedor);
+  try {
+    limpiarVista = vista.render(contenedor, params) || null;
+  } catch (error) {
+    console.error(error);
+    contenedor.replaceChildren();
+    const aviso = document.createElement('p');
+    aviso.textContent = 'Algo salió mal al abrir esta sección. Intenta de nuevo.';
+    contenedor.append(aviso);
+  }
+
+  window.scrollTo(0, 0);
+  // Llevar el foco al contenido nuevo para lectores de pantalla y teclado.
+  if (!inicial) principal.focus({ preventScroll: true });
+};
+
+iniciarInstalacion();
+iniciarRouter(RUTAS, mostrar);
+registrarServiceWorker();
