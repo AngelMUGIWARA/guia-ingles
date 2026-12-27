@@ -53,3 +53,14 @@ Cada archivo nuevo en `js/`, `css/`, `icons/` o `data/` debe agregarse a `PRECAC
 - Formato de lecturas y verbos: sección 7 de `PLAN.md`. Las lecturas van en `data/lecturas/<id>.json`.
 - `evidencia` es una cita exacta del texto. Las explicaciones nunca nombran una opción por letra (las opciones se mezclan).
 - El verificador revisa ids, rango de `correcta`, evidencia, tipos obligatorios (`idea_principal`, `inferencia`, `gramatica`), número de preguntas y número de palabras por nivel.
+
+### Agregar una lectura
+
+1. Crear `data/lecturas/<id>.json` (ids: `sci-NN`, `cue-NN`, `env-NN`).
+2. `node tools/indice.js` para regenerar `data/lecturas/indice.json`.
+3. Agregar el archivo a `PRECACHE` en `sw.js` y subir `VERSION`.
+4. `node tools/verificar.js`.
+
+Gramática por nivel (sección 3.1): en **A2+** no usar presente perfecto, voz pasiva (tampoco "is called"), condicionales ni oraciones de relativo (who/which/that). Las palabras del glosario deben aparecer en el texto; también marcan sus formas derivadas ("current" marca "currents").
+
+Las tarjetas de quiz tienen id `quiz:<lecturaId>:<preguntaId>` y leen la pregunta del JSON al mostrarse: corregir una pregunta corrige también su tarjeta. No cambies el id de una pregunta publicada.

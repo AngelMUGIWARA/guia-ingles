@@ -1,0 +1,76 @@
+{
+  "id": "sci-02",
+  "tema": "ciencia",
+  "nivel": "A2+",
+  "titulo": "Why Do We Sleep?",
+  "minutos": 2,
+  "enfoqueGramatical": "Comparativos",
+  "parrafos": [
+    "Every night, you close your eyes and sleep for many hours. Most adults need seven to nine hours of sleep, and teenagers need more. But why do we sleep? For a long time, nobody knew the answer. Today, scientists know much more.",
+    "When you sleep, your body is not lazy. It is very busy. Your muscles grow and repair themselves, and your body makes important hormones. Your brain is busy too. It organizes new information from the day and saves the most important parts.",
+    "Sleep is also important for your mood. After a bad night, people are more tired, more nervous and slower at simple tasks. They also make more mistakes. Drivers without enough sleep are more dangerous than drivers with enough rest.",
+    "Here is some good advice. Go to bed at the same time every night. Put your phone away one hour before bed, because its light tells your brain that it is still day. Tomorrow, you will feel better and learn faster."
+  ],
+  "glosario": [
+    { "palabra": "lazy", "significado": "flojo, perezoso" },
+    { "palabra": "repair", "significado": "reparar, arreglar" },
+    { "palabra": "mood", "significado": "estado de ánimo" },
+    { "palabra": "advice", "significado": "consejo(s)" }
+  ],
+  "preguntas": [
+    {
+      "id": "q1",
+      "tipo": "idea_principal",
+      "pregunta": "What is the main idea of the text?",
+      "opciones": ["Sleep helps the body and the brain in many ways", "Phones are bad for teenagers", "Adults sleep more than teenagers", "Scientists sleep very little"],
+      "correcta": 0,
+      "explicacion": "El texto explica qué hacen el cuerpo y el cerebro mientras dormimos y qué pasa cuando no dormimos bien. El teléfono solo aparece como un consejo.",
+      "evidencia": "When you sleep, your body is not lazy."
+    },
+    {
+      "id": "q2",
+      "tipo": "detalle",
+      "pregunta": "How many hours of sleep do most adults need?",
+      "opciones": ["Five or six", "Seven to nine", "Ten to twelve", "Fewer than teenagers need"],
+      "correcta": 1,
+      "explicacion": "El texto da el dato directamente: de siete a nueve horas. Los adolescentes necesitan más, no menos.",
+      "evidencia": "Most adults need seven to nine hours of sleep, and teenagers need more."
+    },
+    {
+      "id": "q3",
+      "tipo": "vocabulario",
+      "pregunta": "The word \"repair\" in paragraph 2 is closest in meaning to:",
+      "opciones": ["break", "fix", "sell", "forget"],
+      "correcta": 1,
+      "explicacion": "\"Repair\" significa reparar o arreglar; \"fix\" es el sinónimo más común.",
+      "evidencia": "Your muscles grow and repair themselves"
+    },
+    {
+      "id": "q4",
+      "tipo": "referencia",
+      "pregunta": "In paragraph 4, what does \"its\" refer to in \"its light tells your brain\"?",
+      "opciones": ["the bed", "the brain", "the phone", "the night"],
+      "correcta": 2,
+      "explicacion": "\"Its\" es el posesivo de \"it\" y retoma el sustantivo singular anterior: la luz del teléfono.",
+      "evidencia": "Put your phone away one hour before bed, because its light tells your brain that it is still day."
+    },
+    {
+      "id": "q5",
+      "tipo": "inferencia",
+      "pregunta": "What can we infer about a student who sleeps only four hours before an exam?",
+      "opciones": ["The student will probably make more mistakes", "The student will remember everything better", "The student will feel calmer", "The student will grow taller"],
+      "correcta": 0,
+      "explicacion": "El texto no habla de exámenes, pero dice que después de una mala noche la gente es más lenta y comete más errores. Un examen es una tarea así.",
+      "evidencia": "They also make more mistakes."
+    },
+    {
+      "id": "q6",
+      "tipo": "gramatica",
+      "pregunta": "Choose the correct sentence.",
+      "opciones": ["Tired drivers are more dangerous than rested drivers.", "Tired drivers are dangerouser than rested drivers.", "Tired drivers are more dangerous that rested drivers.", "Tired drivers are most dangerous than rested drivers."],
+      "correcta": 0,
+      "explicacion": "Los adjetivos largos forman el comparativo con more + adjetivo + than. \"Dangerouser\" no existe, para comparar se usa \"than\" (no \"that\") y \"most\" es para el superlativo.",
+      "evidencia": "Drivers without enough sleep are more dangerous than drivers with enough rest."
+    }
+  ]
+}

@@ -5,7 +5,9 @@ import { registrarServiceWorker } from './actualizacion.js';
 import { iniciarInstalacion } from './instalacion.js';
 import { cargarAjustes, aplicarVisuales } from './preferencias.js';
 import { vista as hoy } from './vistas/hoy.js';
-import { vista as lecturas } from './vistas/lecturas.js';
+import { vista as lecturas, vistaLectura } from './vistas/lecturas.js';
+import { vista as quiz } from './vistas/quiz.js';
+import { vista as repaso } from './vistas/repaso.js';
 import { vista as verbos } from './vistas/verbos.js';
 import { vista as practica } from './vistas/practica.js';
 import { vista as gramatica } from './vistas/gramatica.js';
@@ -19,7 +21,10 @@ const NOMBRE_APP = 'Guía de Inglés';
 
 export const RUTAS = [
   { patron: 'hoy', vista: hoy },
+  { patron: 'hoy/repaso', vista: repaso },
   { patron: 'lecturas', vista: lecturas },
+  { patron: 'lecturas/:id', vista: vistaLectura },
+  { patron: 'lecturas/:id/quiz', vista: quiz },
   { patron: 'verbos', vista: verbos },
   { patron: 'practica', vista: practica },
   { patron: 'practica/gramatica', vista: gramatica },

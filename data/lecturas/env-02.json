@@ -1,0 +1,76 @@
+{
+  "id": "env-02",
+  "tema": "medio_ambiente",
+  "nivel": "A2+",
+  "titulo": "The Food in the Trash",
+  "minutos": 2,
+  "enfoqueGramatical": "Comparativos y presente simple",
+  "parrafos": [
+    "Think about the food in your kitchen. Some of it will probably go into the trash this week. You are not alone. Around the world, people do not eat about one third of all food. It goes into the trash.",
+    "Food waste happens in many places. Supermarkets throw away bread at night, and restaurants throw away big plates of food. But homes waste more food than shops and restaurants together. We buy too much, we forget food at the back of the fridge, and we cook bigger meals than we need.",
+    "Wasted food is also bad for the planet. Farmers use water, land and energy to grow it, and trucks use fuel to move it. In the trash, the food rots and makes a gas called methane. A kilo of methane warms the Earth much more than a kilo of carbon dioxide.",
+    "The good news is that small changes help. Make a shopping list and buy only what you need. Put old food at the front of the fridge. Freeze bread and fruit before they go bad. Next week, try one of these ideas. You will save money, and the planet will thank you."
+  ],
+  "glosario": [
+    { "palabra": "trash", "significado": "basura" },
+    { "palabra": "waste", "significado": "desperdiciar; desperdicio" },
+    { "palabra": "fridge", "significado": "refrigerador" },
+    { "palabra": "freeze", "significado": "congelar" }
+  ],
+  "preguntas": [
+    {
+      "id": "q1",
+      "tipo": "idea_principal",
+      "pregunta": "What is the text mainly about?",
+      "opciones": ["People waste a lot of food, and small changes can help", "Supermarkets sell bad food", "Methane is good for plants", "Farmers grow too much fruit"],
+      "correcta": 0,
+      "explicacion": "El texto explica cuánta comida se tira, por qué daña al planeta y qué podemos hacer. Las otras opciones toman detalles sueltos o los cambian.",
+      "evidencia": "The good news is that small changes help."
+    },
+    {
+      "id": "q2",
+      "tipo": "detalle",
+      "pregunta": "According to the text, where does the most food waste happen?",
+      "opciones": ["In supermarkets", "In restaurants", "In homes", "In trucks"],
+      "correcta": 2,
+      "explicacion": "El texto dice que en las casas se desperdicia más comida que en tiendas y restaurantes juntos.",
+      "evidencia": "But homes waste more food than shops and restaurants together."
+    },
+    {
+      "id": "q3",
+      "tipo": "vocabulario",
+      "pregunta": "The word \"rots\" in paragraph 3 means:",
+      "opciones": ["gets old and bad", "gets cold", "grows bigger", "gets cleaner"],
+      "correcta": 0,
+      "explicacion": "\"Rot\" significa pudrirse: la comida se echa a perder y, al hacerlo, produce metano.",
+      "evidencia": "In the trash, the food rots and makes a gas called methane."
+    },
+    {
+      "id": "q4",
+      "tipo": "referencia",
+      "pregunta": "In paragraph 4, what does \"they\" refer to in \"before they go bad\"?",
+      "opciones": ["the shopping lists", "the bread and fruit", "the fridges", "the ideas"],
+      "correcta": 1,
+      "explicacion": "\"They\" retoma el sustantivo plural de la misma oración: el pan y la fruta que conviene congelar.",
+      "evidencia": "Freeze bread and fruit before they go bad."
+    },
+    {
+      "id": "q5",
+      "tipo": "inferencia",
+      "pregunta": "What can we infer about a person who uses a shopping list?",
+      "opciones": ["They probably waste less food", "They never cook at home", "They buy more bread", "They do not have a fridge"],
+      "correcta": 0,
+      "explicacion": "El texto no lo dice directamente, pero la lista ayuda a comprar solo lo necesario, y comprar de más es una causa del desperdicio.",
+      "evidencia": "Make a shopping list and buy only what you need."
+    },
+    {
+      "id": "q6",
+      "tipo": "gramatica",
+      "pregunta": "Choose the correct sentence.",
+      "opciones": ["Homes waste more food than restaurants.", "Homes waste more food that restaurants.", "Homes waste most food than restaurants.", "Homes waste much food than restaurants."],
+      "correcta": 0,
+      "explicacion": "Para comparar cantidades se usa more + sustantivo + than. \"That\" no sirve para comparar, \"most\" es superlativo y \"much\" no forma comparativos.",
+      "evidencia": "But homes waste more food than shops and restaurants together."
+    }
+  ]
+}

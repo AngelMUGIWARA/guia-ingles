@@ -11,6 +11,7 @@
 import fs from 'node:fs';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
+import { generarIndice } from './indice.js';
 
 // Las palabras se arman por partes para que el verificador no se detecte a sí mismo.
 const PROHIBIDAS = ['as' + 'ync', 'aw' + 'ait'];
@@ -324,12 +325,14 @@ export const revisarContenido = (archivos, leer) => {
   };
 
   const idsLecturas = new Map();
+  const lecturasLeidas = [];
   archivos
     .filter((a) => /^data\/lecturas\/[^/]+\.json$/.test(a) && a !== 'data/lecturas/indice.json')
     .forEach((ruta) => {
       const r = parsear(ruta);
       if (!r.ok) return;
       errores.push(...validarLectura(r.valor, ruta));
+      if (r.valor && typeof r.valor === 'object') lecturasLeidas.push(r.valor);
       const id = r.valor && r.valor.id;
       if (typeof id === 'string') {
         if (idsLecturas.has(id)) errores.push(`${ruta}: id "${id}" repetido (también en ${idsLecturas.get(id)})`);
@@ -344,8 +347,20 @@ export const revisarContenido = (archivos, leer) => {
       const r = parsear(ruta);
       if (r.ok && ruta === 'data/verbos-irregulares.json') errores.push(...validarVerbosIrregulares(r.valor, ruta));
     });
-  if (archivos.includes('data/lecturas/indice.json')) parsear('data/lecturas/indice.json');
+  if (archivos.includes('data/lecturas/indice.json')) {
+    const r = parsear('data/lecturas/indice.json');
+    if (r.ok) errores.push(...revisarIndice(r.valor, lecturasLeidas));
+  } else if (lecturasLeidas.length) {
+    errores.push('Falta data/lecturas/indice.json. Genéralo con: node tools/indice.js');
+  }
   return errores;
+};
+
+// El índice debe ser exactamente el que genera tools/indice.js.
+export const revisarIndice = (indice, lecturas) => {
+  const esperado = generarIndice(lecturas);
+  if (JSON.stringify(indice) === JSON.stringify(esperado)) return [];
+  return ['data/lecturas/indice.json no coincide con las lecturas. Regéneralo con: node tools/indice.js'];
 };
 
 // ---------- todo junto ----------

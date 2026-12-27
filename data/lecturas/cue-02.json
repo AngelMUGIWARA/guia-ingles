@@ -1,0 +1,77 @@
+{
+  "id": "cue-02",
+  "tema": "cuentos",
+  "nivel": "A2+",
+  "titulo": "The Shoemaker and the Elves",
+  "minutos": 2,
+  "enfoqueGramatical": "Pasado simple",
+  "parrafos": [
+    "Long ago, there was a poor shoemaker. He worked hard every day, but he had very little money. One evening, he had only enough leather for one last pair of shoes. He cut the leather, left it on his table and went to bed.",
+    "In the morning, he found a beautiful pair of shoes on the table. Every stitch was perfect. A rich man came into the shop, loved the shoes and paid a good price for them. With that money, the shoemaker bought leather for two pairs.",
+    "That night, he did the same. In the morning, there were two perfect pairs of shoes. This happened again and again, and soon the shoemaker was not poor anymore. One night before Christmas, he said to his wife, \"Let's stay awake tonight. I want to meet our secret helpers.\" They hid behind a curtain. At midnight, two little elves came in. They had no clothes, but they sewed fast and happily until morning.",
+    "\"These little men made us rich,\" said the wife, \"and they are cold. Let's make them some clothes.\" She sewed two small shirts, and the shoemaker made two tiny pairs of shoes. The elves found the gifts, put them on and danced out of the shop. They never came back, but the shoemaker and his wife were happy forever."
+  ],
+  "glosario": [
+    { "palabra": "shoemaker", "significado": "zapatero" },
+    { "palabra": "leather", "significado": "cuero, piel" },
+    { "palabra": "stitch", "significado": "puntada (de costura)" },
+    { "palabra": "sewed", "significado": "cosió, cosieron (de \"sew\": coser)" },
+    { "palabra": "elves", "significado": "duendes (singular: elf)" }
+  ],
+  "preguntas": [
+    {
+      "id": "q1",
+      "tipo": "idea_principal",
+      "pregunta": "What is the story mainly about?",
+      "opciones": ["Two elves secretly help a poor shoemaker, and he and his wife thank them", "A shoemaker learns to make clothes", "A rich man buys a shoe shop", "Two elves steal shoes at night"],
+      "correcta": 0,
+      "explicacion": "Toda la historia gira en torno a la ayuda secreta de los duendes y al regalo con que la pareja les da las gracias.",
+      "evidencia": "At midnight, two little elves came in."
+    },
+    {
+      "id": "q2",
+      "tipo": "detalle",
+      "pregunta": "What did the shoemaker do with the money from the first pair?",
+      "opciones": ["He bought leather for two pairs", "He bought a new shop", "He gave it to the elves", "He bought clothes for his wife"],
+      "correcta": 0,
+      "explicacion": "Con ese dinero compró cuero para dos pares, y así su negocio empezó a crecer.",
+      "evidencia": "With that money, the shoemaker bought leather for two pairs."
+    },
+    {
+      "id": "q3",
+      "tipo": "vocabulario",
+      "pregunta": "The word \"hid\" in paragraph 3 means:",
+      "opciones": ["slept", "stayed in a place where nobody could see them", "ran away", "worked"],
+      "correcta": 1,
+      "explicacion": "\"Hid\" es el pasado de \"hide\": esconderse. Detrás de la cortina nadie podía verlos.",
+      "evidencia": "They hid behind a curtain."
+    },
+    {
+      "id": "q4",
+      "tipo": "referencia",
+      "pregunta": "In paragraph 4, what does \"them\" refer to in \"put them on\"?",
+      "opciones": ["the shirts and shoes", "the elves", "the shoemaker and his wife", "the curtains"],
+      "correcta": 0,
+      "explicacion": "Los duendes encontraron los regalos (camisas y zapatos) y se los pusieron; \"put on\" significa ponerse ropa.",
+      "evidencia": "The elves found the gifts, put them on and danced out of the shop."
+    },
+    {
+      "id": "q5",
+      "tipo": "inferencia",
+      "pregunta": "Why did the wife want to make clothes for the elves?",
+      "opciones": ["To say thank you, and because they had no clothes", "To sell the clothes in the shop", "Because the elves asked for clothes", "Because she wanted the elves to work more"],
+      "correcta": 0,
+      "explicacion": "Ella dice que los duendes los hicieron ricos y que tienen frío: quiere agradecerles y abrigarlos.",
+      "evidencia": "These little men made us rich,"
+    },
+    {
+      "id": "q6",
+      "tipo": "gramatica",
+      "pregunta": "Choose the correct sentence.",
+      "opciones": ["The elves didn't came back.", "The elves didn't come back.", "The elves don't came back.", "The elves not came back."],
+      "correcta": 1,
+      "explicacion": "En la negación en pasado se usa \"didn't\" y el verbo va en forma base, porque \"did\" ya indica el pasado.",
+      "evidencia": "They never came back"
+    }
+  ]
+}

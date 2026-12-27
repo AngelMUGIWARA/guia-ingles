@@ -1,0 +1,76 @@
+{
+  "id": "sci-03",
+  "tema": "ciencia",
+  "nivel": "A2+",
+  "titulo": "The Volcano in the Cornfield",
+  "minutos": 2,
+  "enfoqueGramatical": "Pasado simple con verbos irregulares",
+  "parrafos": [
+    "On February 20, 1943, a farmer named Dionisio Pulido worked in his cornfield in Michoacán, Mexico. That afternoon, he heard a loud noise and saw a crack in the ground. Gray smoke came out of the crack, and the ground felt hot under his feet.",
+    "Dionisio ran to the town and told everyone. Soon, scientists from Mexico and other countries came to see the new volcano. They wanted to study it, because people almost never see a volcano on its first day.",
+    "The volcano grew very fast. After one week, it was taller than a five-floor building. Hot rocks and ash fell on the fields, and the lava slowly moved toward two towns. The families left their homes, and the lava covered the towns. Today, only part of an old church stands above the black rock.",
+    "The volcano erupted for nine years. Then, in 1952, it stopped. People named it Paricutín, after one of the lost towns. Now it is quiet, and many tourists climb it every year. It is one of the youngest volcanoes in the world."
+  ],
+  "glosario": [
+    { "palabra": "crack", "significado": "grieta" },
+    { "palabra": "smoke", "significado": "humo" },
+    { "palabra": "ash", "significado": "ceniza" },
+    { "palabra": "erupt", "significado": "hacer erupción" }
+  ],
+  "preguntas": [
+    {
+      "id": "q1",
+      "tipo": "idea_principal",
+      "pregunta": "What is the text mainly about?",
+      "opciones": ["The birth and life of a new volcano in Mexico", "How to grow corn", "Famous churches in Mexico", "Why tourists like to travel"],
+      "correcta": 0,
+      "explicacion": "El texto cuenta cómo nació el volcán en un campo, cómo creció, qué destruyó y cómo es hoy.",
+      "evidencia": "The volcano grew very fast."
+    },
+    {
+      "id": "q2",
+      "tipo": "detalle",
+      "pregunta": "What did Dionisio see first in his field?",
+      "opciones": ["Lava and fire", "A crack with smoke", "A big mountain", "A group of scientists"],
+      "correcta": 1,
+      "explicacion": "Primero escuchó un ruido y vio una grieta de la que salía humo gris. La lava y la montaña llegaron después.",
+      "evidencia": "Gray smoke came out of the crack"
+    },
+    {
+      "id": "q3",
+      "tipo": "vocabulario",
+      "pregunta": "The word \"quiet\" in paragraph 4 is closest in meaning to:",
+      "opciones": ["noisy and active", "calm, with no eruption", "very tall", "dangerous"],
+      "correcta": 1,
+      "explicacion": "\"Quiet\" significa tranquilo o callado. Como el volcán dejó de hacer erupción en 1952, hoy está en calma.",
+      "evidencia": "Now it is quiet, and many tourists climb it every year."
+    },
+    {
+      "id": "q4",
+      "tipo": "referencia",
+      "pregunta": "In paragraph 2, what does \"it\" refer to in \"They wanted to study it\"?",
+      "opciones": ["the town", "the new volcano", "the cornfield", "the country"],
+      "correcta": 1,
+      "explicacion": "Los científicos vinieron a ver el volcán nuevo; \"it\" retoma ese sustantivo singular.",
+      "evidencia": "Soon, scientists from Mexico and other countries came to see the new volcano."
+    },
+    {
+      "id": "q5",
+      "tipo": "inferencia",
+      "pregunta": "Why did scientists from other countries come to the cornfield?",
+      "opciones": ["Because seeing the start of a volcano was very rare", "Because they wanted to buy corn", "Because Dionisio invited them to a party", "Because the lava was cold"],
+      "correcta": 0,
+      "explicacion": "El texto dice que casi nunca se ve un volcán en su primer día. Por eso era una oportunidad única para estudiarlo.",
+      "evidencia": "because people almost never see a volcano on its first day"
+    },
+    {
+      "id": "q6",
+      "tipo": "gramatica",
+      "pregunta": "Choose the correct sentence.",
+      "opciones": ["The families leave their homes last year.", "The families left their homes.", "The families did left their homes.", "The families leaved their homes."],
+      "correcta": 1,
+      "explicacion": "\"Leave\" es irregular: su pasado es \"left\". \"Leaved\" no existe, y después de \"did\" el verbo va en forma base.",
+      "evidencia": "The families left their homes"
+    }
+  ]
+}

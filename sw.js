@@ -3,7 +3,7 @@
 // Sube VERSION en cada cambio publicado: así se descarga un precaché nuevo
 // y la app muestra "Hay una actualización".
 
-const VERSION = '0.2.0';
+const VERSION = '0.3.0';
 const PREFIJO = 'guia-ingles-';
 const CACHE_SHELL = PREFIJO + 'shell-' + VERSION;
 const CACHE_API = PREFIJO + 'api';
@@ -21,12 +21,19 @@ const PRECACHE = [
   './js/preferencias.js',
   './js/respaldo.js',
   './js/voz-helper.js',
+  './js/contenido.js',
+  './js/estudio.js',
   './js/logica/fechas.js',
   './js/logica/srs.js',
   './js/logica/formato-respaldo.js',
+  './js/logica/quiz.js',
+  './js/logica/texto.js',
   './js/vistas/comun.js',
   './js/vistas/hoy.js',
   './js/vistas/lecturas.js',
+  './js/vistas/texto-lectura.js',
+  './js/vistas/quiz.js',
+  './js/vistas/repaso.js',
   './js/vistas/verbos.js',
   './js/vistas/practica.js',
   './js/vistas/gramatica.js',
@@ -38,7 +45,17 @@ const PRECACHE = [
   './icons/icon-192.png',
   './icons/icon-512.png',
   './icons/icon-512-maskable.png',
-  './icons/apple-touch-icon.png'
+  './icons/apple-touch-icon.png',
+  './data/lecturas/indice.json',
+  './data/lecturas/sci-01.json',
+  './data/lecturas/sci-02.json',
+  './data/lecturas/sci-03.json',
+  './data/lecturas/cue-01.json',
+  './data/lecturas/cue-02.json',
+  './data/lecturas/cue-03.json',
+  './data/lecturas/env-01.json',
+  './data/lecturas/env-02.json',
+  './data/lecturas/env-03.json'
 ];
 
 // cache: 'reload' evita guardar copias viejas de la caché HTTP del navegador.

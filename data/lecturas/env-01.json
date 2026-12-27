@@ -1,0 +1,76 @@
+{
+  "id": "env-01",
+  "tema": "medio_ambiente",
+  "nivel": "A2+",
+  "titulo": "The Bottle That Traveled the Ocean",
+  "minutos": 2,
+  "enfoqueGramatical": "Pasado simple",
+  "parrafos": [
+    "Last summer, Maya visited a small beach with her family. She wanted to swim, but she saw plastic bottles on the sand. One bottle had a label in a different language, and nobody in her family understood it.",
+    "Maya showed the bottle to her uncle. He worked at a science center, and he explained that the bottle came from another country. Ocean currents are like rivers inside the sea, and they carried it for many months.",
+    "Plastic is a serious problem because it does not disappear quickly. The sun and the waves break it into very small pieces called microplastics. Fish and birds sometimes eat them because they look like food.",
+    "The next day, Maya and her cousins cleaned the beach. They filled twelve bags in three hours. \"We did not save the whole ocean,\" Maya said, \"but this beach is safer today.\" Now the family returns every month, and their neighbors help too."
+  ],
+  "glosario": [
+    { "palabra": "label", "significado": "etiqueta" },
+    { "palabra": "current", "significado": "corriente (de agua)" },
+    { "palabra": "wave", "significado": "ola" },
+    { "palabra": "neighbor", "significado": "vecino" }
+  ],
+  "preguntas": [
+    {
+      "id": "q1",
+      "tipo": "idea_principal",
+      "pregunta": "What is the text mainly about?",
+      "opciones": ["A family that finds plastic and decides to help", "A trip to another country", "How to learn a new language", "The best beaches for swimming"],
+      "correcta": 0,
+      "explicacion": "Todo el texto gira en torno al plástico que encuentra Maya y a lo que hace su familia. Las otras opciones usan palabras del texto, pero no son su tema.",
+      "evidencia": "The next day, Maya and her cousins cleaned the beach."
+    },
+    {
+      "id": "q2",
+      "tipo": "detalle",
+      "pregunta": "How did the bottle arrive at the beach?",
+      "opciones": ["Maya's uncle brought it", "Ocean currents carried it", "A bird dropped it", "A tourist left it there"],
+      "correcta": 1,
+      "explicacion": "El tío explica que las corrientes marinas llevaron la botella durante muchos meses.",
+      "evidencia": "Ocean currents are like rivers inside the sea, and they carried it for many months."
+    },
+    {
+      "id": "q3",
+      "tipo": "referencia",
+      "pregunta": "In paragraph 3, what does \"them\" refer to in \"Fish and birds sometimes eat them\"?",
+      "opciones": ["The waves", "The birds", "The microplastics", "The bottles' labels"],
+      "correcta": 2,
+      "explicacion": "\"Them\" retoma el sustantivo plural de la oración anterior: los pedazos pequeños llamados microplastics.",
+      "evidencia": "The sun and the waves break it into very small pieces called microplastics."
+    },
+    {
+      "id": "q4",
+      "tipo": "vocabulario",
+      "pregunta": "The word \"serious\" in paragraph 3 is closest in meaning to:",
+      "opciones": ["funny", "important and bad", "very small", "new"],
+      "correcta": 1,
+      "explicacion": "\"A serious problem\" es un problema grave.",
+      "evidencia": "Plastic is a serious problem because it does not disappear quickly."
+    },
+    {
+      "id": "q5",
+      "tipo": "inferencia",
+      "pregunta": "What can we infer about the neighbors?",
+      "opciones": ["They moved to another city", "They sell plastic bottles", "They do not like the beach", "They also care about the beach"],
+      "correcta": 3,
+      "explicacion": "El texto no lo dice directamente, pero si los vecinos ayudan cada mes es porque la playa les importa.",
+      "evidencia": "Now the family returns every month, and their neighbors help too."
+    },
+    {
+      "id": "q6",
+      "tipo": "gramatica",
+      "pregunta": "Choose the correct sentence.",
+      "opciones": ["Maya didn't saved the ocean.", "Maya didn't save the ocean.", "Maya don't saved the ocean.", "Maya not saved the ocean."],
+      "correcta": 1,
+      "explicacion": "Después de \"didn't\" el verbo va en forma base, porque \"did\" ya indica el pasado.",
+      "evidencia": "We did not save the whole ocean"
+    }
+  ]
+}

@@ -1,0 +1,77 @@
+{
+  "id": "cue-03",
+  "tema": "cuentos",
+  "nivel": "A2+",
+  "titulo": "The Emperor's New Clothes",
+  "minutos": 2,
+  "enfoqueGramatical": "Pasado simple",
+  "parrafos": [
+    "Many years ago, an emperor lived in a big city. He loved new clothes more than anything, and he changed his clothes every hour of the day.",
+    "One day, two men came to the palace. \"We are the best weavers in the world,\" they said. \"Our cloth is magic. Stupid people cannot see it.\" The emperor was very excited and gave them a lot of gold. The two men sat at an empty loom and pretended to work day and night.",
+    "The emperor sent his ministers to see the cloth. They saw nothing, but they were afraid. Each minister thought, \"I can't see anything, but I don't want to look stupid.\" So they all said, \"It's wonderful!\" Later, the emperor himself looked at the loom and saw nothing too. But he also said, \"It's beautiful!\"",
+    "Finally, the emperor walked through the city in his new clothes. Everybody clapped and shouted, \"What beautiful clothes!\" Then a small child laughed and said, \"But the emperor has nothing on!\" Soon all the people repeated it. The emperor felt very cold and very silly, but he walked on, with his head high, until the end of the parade."
+  ],
+  "glosario": [
+    { "palabra": "weaver", "significado": "tejedor" },
+    { "palabra": "cloth", "significado": "tela" },
+    { "palabra": "loom", "significado": "telar" },
+    { "palabra": "pretended", "significado": "fingieron (de \"pretend\": fingir; no es \"pretender\")" },
+    { "palabra": "parade", "significado": "desfile" }
+  ],
+  "preguntas": [
+    {
+      "id": "q1",
+      "tipo": "idea_principal",
+      "pregunta": "What is the main message of the story?",
+      "opciones": ["People sometimes lie because they are afraid to look stupid", "An emperor buys the best clothes in the world", "A child learns to make cloth", "Ministers must work day and night"],
+      "correcta": 0,
+      "explicacion": "Todos fingen ver la tela por miedo a parecer tontos, hasta que un niño dice la verdad. Ese es el centro del cuento.",
+      "evidencia": "I can't see anything, but I don't want to look stupid."
+    },
+    {
+      "id": "q2",
+      "tipo": "detalle",
+      "pregunta": "What did the two men say about their cloth?",
+      "opciones": ["Stupid people cannot see it", "It is very cheap", "It comes from another country", "Only children can wear it"],
+      "correcta": 0,
+      "explicacion": "Los falsos tejedores dicen que su tela es mágica y que la gente tonta no puede verla.",
+      "evidencia": "Stupid people cannot see it."
+    },
+    {
+      "id": "q3",
+      "tipo": "vocabulario",
+      "pregunta": "The word \"pretended\" in paragraph 2 is closest in meaning to:",
+      "opciones": ["really did", "acted as if something was true", "refused", "finished quickly"],
+      "correcta": 1,
+      "explicacion": "\"Pretend\" significa fingir: los hombres actuaban como si trabajaran, pero el telar estaba vacío. Es un falso cognado: no significa \"pretender\".",
+      "evidencia": "The two men sat at an empty loom and pretended to work day and night."
+    },
+    {
+      "id": "q4",
+      "tipo": "referencia",
+      "pregunta": "In paragraph 4, what does \"it\" refer to in \"all the people repeated it\"?",
+      "opciones": ["the parade", "the child's words", "the gold", "the cloth"],
+      "correcta": 1,
+      "explicacion": "La gente repitió lo que acababa de decir el niño: que el emperador no llevaba nada puesto.",
+      "evidencia": "But the emperor has nothing on!"
+    },
+    {
+      "id": "q5",
+      "tipo": "inferencia",
+      "pregunta": "Why was the child the first person to say the truth?",
+      "opciones": ["The child did not worry about looking stupid", "The child could see the magic cloth", "The child was a minister", "The emperor asked the child"],
+      "correcta": 0,
+      "explicacion": "No se dice directamente, pero los adultos mentían por miedo a parecer tontos. El niño no tenía ese miedo y dijo lo que veía.",
+      "evidencia": "Then a small child laughed and said"
+    },
+    {
+      "id": "q6",
+      "tipo": "gramatica",
+      "pregunta": "Choose the correct sentence.",
+      "opciones": ["The emperor gived them a lot of gold.", "The emperor gave them a lot of gold.", "The emperor did gave them a lot of gold.", "The emperor give them a lot of gold yesterday."],
+      "correcta": 1,
+      "explicacion": "\"Give\" es irregular: su pasado es \"gave\". \"Gived\" no existe, y después de \"did\" el verbo va en forma base.",
+      "evidencia": "The emperor was very excited and gave them a lot of gold."
+    }
+  ]
+}

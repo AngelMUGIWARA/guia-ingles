@@ -11,7 +11,7 @@ export const crear = (etiqueta, props, ...hijos) => {
     else if (clave.startsWith('on') && typeof valor === 'function') el.addEventListener(clave.slice(2), valor);
     else el.setAttribute(clave, valor === true ? '' : String(valor));
   });
-  hijos.flat().forEach((hijo) => {
+  hijos.flat(Infinity).forEach((hijo) => {
     if (hijo === null || hijo === undefined || hijo === false) return;
     el.append(hijo instanceof Node ? hijo : document.createTextNode(String(hijo)));
   });
@@ -21,7 +21,7 @@ export const crear = (etiqueta, props, ...hijos) => {
 // Como contenedor.append(), pero ignora null, undefined y false
 // (append() los convertiría en el texto "null").
 export const agregar = (contenedor, ...hijos) => {
-  contenedor.append(...hijos.flat().filter((h) => h !== null && h !== undefined && h !== false));
+  contenedor.append(...hijos.flat(Infinity).filter((h) => h !== null && h !== undefined && h !== false));
   return contenedor;
 };
 

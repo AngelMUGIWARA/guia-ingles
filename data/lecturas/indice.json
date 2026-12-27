@@ -1,0 +1,74 @@
+[
+  {
+    "id": "sci-01",
+    "tema": "ciencia",
+    "nivel": "A2+",
+    "titulo": "The Long Journey of a Water Drop",
+    "minutos": 2,
+    "enfoqueGramatical": "Presente simple"
+  },
+  {
+    "id": "sci-02",
+    "tema": "ciencia",
+    "nivel": "A2+",
+    "titulo": "Why Do We Sleep?",
+    "minutos": 2,
+    "enfoqueGramatical": "Comparativos"
+  },
+  {
+    "id": "sci-03",
+    "tema": "ciencia",
+    "nivel": "A2+",
+    "titulo": "The Volcano in the Cornfield",
+    "minutos": 2,
+    "enfoqueGramatical": "Pasado simple con verbos irregulares"
+  },
+  {
+    "id": "cue-01",
+    "tema": "cuentos",
+    "nivel": "A2+",
+    "titulo": "The Lion and the Mouse",
+    "minutos": 2,
+    "enfoqueGramatical": "Pasado simple"
+  },
+  {
+    "id": "cue-02",
+    "tema": "cuentos",
+    "nivel": "A2+",
+    "titulo": "The Shoemaker and the Elves",
+    "minutos": 2,
+    "enfoqueGramatical": "Pasado simple"
+  },
+  {
+    "id": "cue-03",
+    "tema": "cuentos",
+    "nivel": "A2+",
+    "titulo": "The Emperor's New Clothes",
+    "minutos": 2,
+    "enfoqueGramatical": "Pasado simple"
+  },
+  {
+    "id": "env-01",
+    "tema": "medio_ambiente",
+    "nivel": "A2+",
+    "titulo": "The Bottle That Traveled the Ocean",
+    "minutos": 2,
+    "enfoqueGramatical": "Pasado simple"
+  },
+  {
+    "id": "env-02",
+    "tema": "medio_ambiente",
+    "nivel": "A2+",
+    "titulo": "The Food in the Trash",
+    "minutos": 2,
+    "enfoqueGramatical": "Comparativos y presente simple"
+  },
+  {
+    "id": "env-03",
+    "tema": "medio_ambiente",
+    "nivel": "A2+",
+    "titulo": "A Bluer Sky for Lucía",
+    "minutos": 2,
+    "enfoqueGramatical": "Futuro con going to y will"
+  }
+]

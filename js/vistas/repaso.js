@@ -1,0 +1,149 @@
+// Sesión de repaso del día (RN-05, RN-06).
+// Repasos vencidos primero, luego nuevas hasta el límite del día.
+// La tarjeta fallada reaparece en la misma sesión; solo la primera respuesta se guarda.
+
+import { crear, agregar, volver } from './comun.js';
+import { datosDeHoy, registrarRepaso } from '../estudio.js';
+import { cargarLectura } from '../contenido.js';
+import { cargarAjustes } from '../preferencias.js';
+import { armarSesion, crearSesion, responderEnSesion, actualDeSesion, sesionTerminada } from '../logica/srs.js';
+import { leerIdTarjeta, ordenMezclado, generador, nuevaSemilla } from '../logica/quiz.js';
+import { fechaLocal } from '../logica/fechas.js';
+import { enlace } from '../router.js';
+
+// Cada tipo de tarjeta sabe cargar su contenido. Las fases siguientes agregan más tipos.
+const CARGADORES = {
+  quiz: (tarjeta) => {
+    const ids = leerIdTarjeta(tarjeta.id);
+    if (!ids) return Promise.resolve(null);
+    return cargarLectura(ids.lecturaId).then((lectura) => {
+      const pregunta = lectura.preguntas.find((p) => p.id === ids.preguntaId);
+      return pregunta ? { lectura, pregunta } : null;
+    }).catch(() => null);
+  }
+};
+
+const pintarTarjetaQuiz = (zona, { lectura, pregunta }, alResponder) => {
+  const aleatorio = generador(nuevaSemilla());
+  const orden = ordenMezclado(pregunta.opciones.length, aleatorio);
+  const opciones = crear('div', { clase: 'opciones-repaso' });
+  const resultado = crear('div', { 'aria-live': 'polite' });
+
+  orden.forEach((i) => {
+    const boton = crear('button', { type: 'button', clase: 'opcion opcion-boton', lang: 'en' }, pregunta.opciones[i]);
+    boton.addEventListener('click', () => {
+      const acierto = i === pregunta.correcta;
+      opciones.querySelectorAll('button').forEach((b) => { b.disabled = true; });
+      boton.classList.add(acierto ? 'opcion-bien' : 'opcion-mal');
+      if (!acierto) opciones.children[orden.indexOf(pregunta.correcta)].classList.add('opcion-bien');
+      resultado.replaceChildren(
+        crear('p', { clase: acierto ? 'exito' : 'error' }, acierto ? '✓ Correcta' : '✗ Incorrecta: esta tarjeta volverá en unos momentos.'),
+        crear('p', {}, pregunta.explicacion),
+        crear('blockquote', { lang: 'en', clase: 'evidencia' }, '“' + pregunta.evidencia + '”')
+      );
+      alResponder(acierto);
+    });
+    opciones.append(boton);
+  });
+
+  zona.replaceChildren(
+    crear('p', { clase: 'nota' }, 'De la lectura ', crear('a', { href: enlace('lecturas', lectura.id), lang: 'en' }, lectura.titulo)),
+    crear('h2', { clase: 'pregunta-texto', lang: 'en' }, pregunta.pregunta),
+    opciones,
+    resultado
+  );
+};
+
+export const vista = {
+  titulo: 'Repaso',
+  render(contenedor) {
+    let activa = true;
+    contenedor.append(volver('#/hoy', 'Hoy'), crear('p', { clase: 'nota' }, 'Cargando…'));
+
+    Promise.all([datosDeHoy(), cargarAjustes()]).then(([datos, ajustes]) => {
+      if (!activa) return;
+      const hoy = fechaLocal();
+      const actividadHoy = datos.actividad.find((a) => a.fecha === hoy) || {};
+      const lista = armarSesion(datos.tarjetas, hoy, ajustes.nuevasPorDia, actividadHoy.nuevas || 0);
+      const tarjetas = new Map(lista.map((t) => [t.id, t]));
+
+      if (!lista.length) {
+        contenedor.replaceChildren(
+          volver('#/hoy', 'Hoy'),
+          crear('section', { clase: 'tarjeta' },
+            crear('h2', {}, 'No tienes repasos pendientes'),
+            crear('p', {}, 'Cuando falles una pregunta, aparecerá aquí para repasarla en los días siguientes.'),
+            crear('div', { clase: 'acciones' }, crear('a', { href: '#/lecturas', clase: 'boton' }, 'Ir a lecturas'))
+          )
+        );
+        return;
+      }
+
+      let sesion = crearSesion(lista.map((t) => t.id));
+      let primerasBien = 0;
+      let respondidas = 0;
+      const contador = crear('p', { clase: 'nota', 'aria-live': 'polite' });
+      const zona = crear('section', { clase: 'tarjeta tarjeta-repaso' });
+      const siguiente = crear('button', { type: 'button', clase: 'boton boton-ancho', hidden: true }, 'Siguiente');
+
+      const terminar = () => {
+        contenedor.replaceChildren();
+        agregar(contenedor,
+          volver('#/hoy', 'Hoy'),
+          crear('section', { clase: 'tarjeta marcador', tabindex: '-1' },
+            crear('h2', {}, 'Repaso terminado'),
+            crear('p', { clase: 'marcador-numero' }, `${primerasBien} de ${respondidas}`),
+            crear('p', {}, 'correctas al primer intento.'),
+            crear('p', { clase: 'nota' }, 'Las tarjetas que acertaste volverán en unos días; las que fallaste, mañana.')
+          ),
+          crear('div', { clase: 'acciones' }, crear('a', { href: '#/hoy', clase: 'boton' }, 'Volver a Hoy'))
+        );
+      };
+
+      const mostrarActual = () => {
+        if (!activa) return;
+        if (sesionTerminada(sesion)) {
+          terminar();
+          return;
+        }
+        const id = actualDeSesion(sesion);
+        const tarjeta = tarjetas.get(id);
+        const pendientes = sesion.cola.length;
+        contador.textContent = pendientes === 1 ? 'Última tarjeta' : `Quedan ${pendientes} tarjetas`;
+        siguiente.hidden = true;
+        const cargar = CARGADORES[tarjeta.tipo];
+        (cargar ? cargar(tarjeta) : Promise.resolve(null)).then((contenido) => {
+          if (!activa) return;
+          if (!contenido) {
+            // Contenido que ya no existe o de un tipo que esta versión no conoce: se salta sin cambiarla.
+            sesion = responderEnSesion(sesion, true).sesion;
+            mostrarActual();
+            return;
+          }
+          pintarTarjetaQuiz(zona, contenido, (acierto) => {
+            const r = responderEnSesion(sesion, acierto);
+            sesion = r.sesion;
+            if (r.primera) {
+              respondidas += 1;
+              if (acierto) primerasBien += 1;
+              registrarRepaso(tarjeta, acierto)
+                .then((actualizada) => tarjetas.set(id, actualizada))
+                .catch((e) => console.error('No se guardó el repaso', e));
+            }
+            siguiente.hidden = false;
+            siguiente.focus();
+          });
+        });
+      };
+
+      siguiente.addEventListener('click', mostrarActual);
+      contenedor.replaceChildren(volver('#/hoy', 'Hoy'), contador, zona, siguiente);
+      mostrarActual();
+    }).catch((error) => {
+      console.error(error);
+      if (activa) contenedor.replaceChildren(crear('p', { clase: 'error' }, 'No se pudo cargar el repaso.'));
+    });
+
+    return () => { activa = false; };
+  }
+};

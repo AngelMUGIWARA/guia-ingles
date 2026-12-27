@@ -1,0 +1,76 @@
+{
+  "id": "env-03",
+  "tema": "medio_ambiente",
+  "nivel": "A2+",
+  "titulo": "A Bluer Sky for Lucía",
+  "minutos": 2,
+  "enfoqueGramatical": "Futuro con going to y will",
+  "parrafos": [
+    "Lucía lives in a big city. In winter, the sky above her neighborhood is often gray, and on some days her little brother coughs all night. The gray color is not fog. It is air pollution, and most of it comes from cars, trucks and factories.",
+    "Polluted air has very small pieces of dust and smoke. They are much smaller than a hair, so they go deep into our lungs. Doctors say that dirty air causes problems for the heart and the lungs, especially for children and old people.",
+    "Last year, the city started a new plan. On Sundays, cars cannot use the main avenue, and families walk, run or ride bikes there. The city also bought electric buses, and it is going to plant ten thousand trees next spring.",
+    "Lucía's family is going to make changes too. Her father is going to take the bus to work two days a week, and Lucía is going to ride her bike to school. \"One family can't clean the air of a whole city,\" she says, \"but a lot of families can. Next winter, I think the sky will be bluer.\""
+  ],
+  "glosario": [
+    { "palabra": "pollution", "significado": "contaminación" },
+    { "palabra": "cough", "significado": "toser; tos" },
+    { "palabra": "dust", "significado": "polvo" },
+    { "palabra": "lungs", "significado": "pulmones" }
+  ],
+  "preguntas": [
+    {
+      "id": "q1",
+      "tipo": "idea_principal",
+      "pregunta": "What is the text mainly about?",
+      "opciones": ["A city and a family take steps against air pollution", "Lucía's brother wants to be a doctor", "Electric buses are cheaper than cars", "Fog is common in winter"],
+      "correcta": 0,
+      "explicacion": "El texto presenta el problema del aire sucio y luego lo que hacen la ciudad y la familia de Lucía para mejorarlo.",
+      "evidencia": "Last year, the city started a new plan."
+    },
+    {
+      "id": "q2",
+      "tipo": "detalle",
+      "pregunta": "Where does most of the pollution in the city come from?",
+      "opciones": ["Trees and parks", "Cars, trucks and factories", "Fog and rain", "Bicycles"],
+      "correcta": 1,
+      "explicacion": "El texto lo dice directamente: la mayor parte viene de coches, camiones y fábricas. La niebla no es la causa.",
+      "evidencia": "most of it comes from cars, trucks and factories"
+    },
+    {
+      "id": "q3",
+      "tipo": "vocabulario",
+      "pregunta": "The word \"coughs\" in paragraph 1 is related to:",
+      "opciones": ["the throat and the lungs", "the eyes", "the feet", "the stomach"],
+      "correcta": 0,
+      "explicacion": "\"Cough\" significa toser: el aire sale con fuerza de los pulmones por la garganta.",
+      "evidencia": "on some days her little brother coughs all night"
+    },
+    {
+      "id": "q4",
+      "tipo": "referencia",
+      "pregunta": "In paragraph 2, what does \"They\" refer to in \"They are much smaller than a hair\"?",
+      "opciones": ["the doctors", "the pieces of dust and smoke", "the lungs", "the children"],
+      "correcta": 1,
+      "explicacion": "\"They\" retoma el sustantivo plural de la oración anterior: los pedacitos de polvo y humo.",
+      "evidencia": "Polluted air has very small pieces of dust and smoke."
+    },
+    {
+      "id": "q5",
+      "tipo": "inferencia",
+      "pregunta": "Why does Lucía's little brother probably cough on some nights?",
+      "opciones": ["Because the air in the city is dirty", "Because he rides his bike", "Because he eats too much", "Because the buses are electric"],
+      "correcta": 0,
+      "explicacion": "El texto no lo dice directamente, pero junta la tos con el cielo gris de contaminación y dice que el aire sucio daña los pulmones, sobre todo de los niños.",
+      "evidencia": "especially for children and old people"
+    },
+    {
+      "id": "q6",
+      "tipo": "gramatica",
+      "pregunta": "Choose the correct sentence about the future.",
+      "opciones": ["Lucía going to ride her bike to school.", "Lucía is going to ride her bike to school.", "Lucía is going ride her bike to school.", "Lucía is go to ride her bike to school."],
+      "correcta": 1,
+      "explicacion": "La estructura es am/is/are + going to + verbo en forma base. Si falta \"is\" o \"to\", la oración está incompleta.",
+      "evidencia": "Lucía is going to ride her bike to school"
+    }
+  ]
+}

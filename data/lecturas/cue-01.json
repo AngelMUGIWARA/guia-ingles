@@ -1,0 +1,77 @@
+{
+  "id": "cue-01",
+  "tema": "cuentos",
+  "nivel": "A2+",
+  "titulo": "The Lion and the Mouse",
+  "minutos": 2,
+  "enfoqueGramatical": "Pasado simple",
+  "parrafos": [
+    "One hot afternoon, a big lion slept under a tree. A little mouse ran across the grass and, by mistake, she ran over the lion's nose. The lion woke up, angry, and caught the mouse with his huge paw.",
+    "\"Please, let me go!\" cried the mouse. \"I am very small, and I am not a good meal for a king like you. Free me, and one day I will help you.\" The lion laughed. \"How can a tiny mouse help a lion?\" he asked. But he was in a good mood, so he opened his paw, and the mouse ran away.",
+    "A few weeks later, some hunters came to the forest. They put a strong net between the trees, and the lion walked into it. He fought and pulled, but the net only got tighter. He roared so loudly that every animal in the forest heard him.",
+    "The mouse heard the roar too, and she knew that voice. She ran to the lion and began to bite the ropes of the net with her sharp teeth. She worked for a long time. Finally, one rope broke, then another, and the lion was free. \"You laughed at me,\" said the mouse, \"but now you know: small friends can be great friends.\""
+  ],
+  "glosario": [
+    { "palabra": "paw", "significado": "pata (con garras)" },
+    { "palabra": "hunter", "significado": "cazador" },
+    { "palabra": "net", "significado": "red" },
+    { "palabra": "roar", "significado": "rugir, rugido" },
+    { "palabra": "rope", "significado": "cuerda" }
+  ],
+  "preguntas": [
+    {
+      "id": "q1",
+      "tipo": "idea_principal",
+      "pregunta": "What is the main message of the story?",
+      "opciones": ["Small friends can be very helpful", "Lions are dangerous animals", "Hunters are always clever", "Mice like to sleep under trees"],
+      "correcta": 0,
+      "explicacion": "La fábula enseña que alguien pequeño también puede ayudar mucho. La ratona lo dice al final.",
+      "evidencia": "small friends can be great friends"
+    },
+    {
+      "id": "q2",
+      "tipo": "detalle",
+      "pregunta": "Why did the lion wake up?",
+      "opciones": ["The hunters made a noise", "The mouse ran over his nose", "It started to rain", "Another lion roared"],
+      "correcta": 1,
+      "explicacion": "La ratona pasó corriendo por encima de la nariz del león, sin querer, y lo despertó.",
+      "evidencia": "by mistake, she ran over the lion's nose"
+    },
+    {
+      "id": "q3",
+      "tipo": "vocabulario",
+      "pregunta": "The word \"tiny\" in paragraph 2 means:",
+      "opciones": ["very small", "very fast", "very angry", "very old"],
+      "correcta": 0,
+      "explicacion": "\"Tiny\" significa diminuto, muy pequeño. El león se burla del tamaño de la ratona.",
+      "evidencia": "How can a tiny mouse help a lion?"
+    },
+    {
+      "id": "q4",
+      "tipo": "referencia",
+      "pregunta": "In paragraph 3, what does \"it\" refer to in \"the lion walked into it\"?",
+      "opciones": ["the forest", "the tree", "the net", "the mouse"],
+      "correcta": 2,
+      "explicacion": "Los cazadores pusieron una red entre los árboles, y el león caminó hacia ella; \"it\" retoma \"a strong net\".",
+      "evidencia": "They put a strong net between the trees, and the lion walked into it."
+    },
+    {
+      "id": "q5",
+      "tipo": "inferencia",
+      "pregunta": "What did the lion think about the mouse's promise at first?",
+      "opciones": ["He thought it was funny and impossible", "He thought it was a great idea", "He was afraid of it", "He did not hear it"],
+      "correcta": 0,
+      "explicacion": "El texto no lo dice directamente, pero el león se ríe y pregunta cómo podría ayudarlo algo tan pequeño: no se lo cree.",
+      "evidencia": "The lion laughed."
+    },
+    {
+      "id": "q6",
+      "tipo": "gramatica",
+      "pregunta": "Choose the correct sentence.",
+      "opciones": ["The mouse bited the ropes.", "The mouse bit the ropes.", "The mouse did bit the ropes.", "The mouse biting the ropes yesterday."],
+      "correcta": 1,
+      "explicacion": "\"Bite\" es irregular: su pasado es \"bit\". Con \"did\" el verbo iría en forma base (\"did bite\"), nunca en pasado.",
+      "evidencia": "began to bite the ropes of the net with her sharp teeth"
+    }
+  ]
+}
