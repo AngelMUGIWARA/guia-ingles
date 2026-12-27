@@ -1,0 +1,38 @@
+# Guía de Inglés: instrucciones para Claude Code
+
+PWA personal para estudiar inglés (A2+ a B1/B1+), publicada en GitHub Pages. El plan completo está en `PLAN.md`; trabaja **una fase a la vez** y no empieces la siguiente sin que se pida.
+
+## Restricciones no negociables
+
+1. **JavaScript Vanilla.** Sin React, Angular, Vue, Workbox, Dexie, PouchDB, idb ni ninguna otra dependencia, tampoco desde un CDN. Se permiten módulos ES nativos (`<script type="module">`).
+2. **Prohibidas las funciones asíncronas con palabra clave y la espera con palabra clave**, también en `sw.js`, herramientas y pruebas. Solo `new Promise()`, `.then()`, `.catch()`, `.finally()` y `Promise.all()`. (Este archivo evita escribir esas dos palabras a propósito.)
+3. **GitHub Pages con rutas relativas (`./`).** Nunca rutas que empiecen con `/`.
+4. **Todo lo esencial funciona sin internet** después de la primera visita. Las APIs solo agregan contenido extra.
+
+Además:
+
+- `package.json` solo contiene `{"type":"module","private":true}`. Nada de dependencias ni scripts.
+- Cachés, IndexedDB y `localStorage` siempre con prefijo `guia-ingles-`: todos los sitios de `usuario.github.io` comparten origen.
+- Texto externo se inserta con `textContent`, nunca con `innerHTML`.
+- Interfaz y explicaciones en español; contenido de estudio en inglés.
+
+## Comandos
+
+```sh
+node tools/verificar.js   # verificador: sale con código 1 si encuentra errores
+node --test               # pruebas (tests/*.test.js)
+```
+
+Ambos deben terminar en verde antes de cada commit.
+
+## Regla de VERSION
+
+**Sube `VERSION` en `sw.js` en cada cambio que se publique** (HTML, CSS, JS, iconos o `data/`). Sin eso, los teléfonos siguen usando la versión vieja del precaché.
+
+Cada archivo nuevo en `js/`, `css/`, `icons/` o `data/` debe agregarse a `PRECACHE` en `sw.js`; el verificador falla si falta o si sobra alguno.
+
+## Contenido
+
+- Formato de lecturas y verbos: sección 7 de `PLAN.md`. Las lecturas van en `data/lecturas/<id>.json`.
+- `evidencia` es una cita exacta del texto. Las explicaciones nunca nombran una opción por letra (las opciones se mezclan).
+- El verificador revisa ids, rango de `correcta`, evidencia, tipos obligatorios (`idea_principal`, `inferencia`, `gramatica`), número de preguntas y número de palabras por nivel.

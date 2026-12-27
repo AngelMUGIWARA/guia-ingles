@@ -1,0 +1,131 @@
+import { test } from 'node:test';
+import assert from 'node:assert/strict';
+import fs from 'node:fs';
+import path from 'node:path';
+import { fileURLToPath } from 'node:url';
+import {
+  revisarAsincronia, revisarPackage, revisarRutas, revisarPrecache, extraerPrecache,
+  validarLectura, validarVerbosIrregulares, verificarProyecto, contarPalabras
+} from '../tools/verificar.js';
+
+const aqui = path.dirname(fileURLToPath(import.meta.url));
+const raiz = path.resolve(aqui, '..');
+const ejemplo = () => JSON.parse(fs.readFileSync(path.join(aqui, 'fixtures', 'env-01.json'), 'utf8'));
+
+// Las palabras prohibidas se arman por partes, igual que en el verificador.
+const PA = 'as' + 'ync';
+const PB = 'aw' + 'ait';
+
+test('el proyecto actual pasa el verificador', () => {
+  const { errores } = verificarProyecto(raiz);
+  assert.deepEqual(errores, []);
+});
+
+test('detecta las palabras prohibidas y su línea', () => {
+  const codigo = `const a = 1;\nconst b = () => { ${PB} fetch('./x'); };\n${PA} function f() {}`;
+  const errores = revisarAsincronia('js/prueba.js', codigo);
+  assert.equal(errores.length, 2);
+  assert.match(errores[0], /js\/prueba\.js:2/);
+  assert.match(errores[1], /js\/prueba\.js:3/);
+});
+
+test('no confunde palabras que solo contienen las prohibidas', () => {
+  assert.deepEqual(revisarAsincronia('a.js', 'const asynchronous = 1; const awaiting = 2;'), []);
+});
+
+test('package.json sin dependencias pasa y con dependencias falla', () => {
+  assert.deepEqual(revisarPackage('{"type":"module","private":true}'), []);
+  assert.equal(revisarPackage('{"dependencies":{"dexie":"^4.0.0"}}').length, 1);
+  assert.equal(revisarPackage('{"devDependencies":{"vite":"^5"}}').length, 1);
+  assert.equal(revisarPackage('no es json').length, 1);
+});
+
+test('detecta scripts y estilos externos en HTML y CSS', () => {
+  const html = '<script src="https://cdn.example.com/react.js"></script>\n<link rel="stylesheet" href="//fonts.example.com/a.css">';
+  assert.equal(revisarRutas('index.html', html).length, 2);
+  assert.equal(revisarRutas('css/a.css', '@import url("https://x.com/a.css");').length, 1);
+  assert.equal(revisarRutas('js/a.js', "import x from 'https://esm.sh/dexie';").length, 1);
+});
+
+test('permite enlaces <a> externos pero no rutas que empiezan con "/"', () => {
+  assert.deepEqual(revisarRutas('index.html', '<a href="https://freedictionaryapi.com">crédito</a>'), []);
+  assert.equal(revisarRutas('index.html', '<a href="/lecturas">x</a>').length, 1);
+  assert.equal(revisarRutas('index.html', '<script type="module" src="/js/app.js"></script>').length, 1);
+  assert.equal(revisarRutas('js/app.js', "navigator.serviceWorker.register('/sw.js');").length, 1);
+  assert.equal(revisarRutas('css/a.css', 'body { background: url(/icons/a.png); }').length, 1);
+  assert.equal(revisarRutas('manifest.json', '{"start_url":"/index.html","scope":"./"}').length, 1);
+  assert.deepEqual(revisarRutas('js/app.js', "import { abrir } from './db-helper.js';"), []);
+});
+
+test('precaché: detecta archivos faltantes y entradas inexistentes', () => {
+  const sw = "const PRECACHE = [\n  './',\n  './index.html',\n  './js/app.js',\n  './js/fantasma.js'\n];";
+  assert.deepEqual(extraerPrecache(sw), ['./', './index.html', './js/app.js', './js/fantasma.js']);
+  const archivos = ['index.html', 'sw.js', 'js/app.js', 'css/estilos.css', 'data/.gitkeep', 'tests/x.test.js'];
+  const errores = revisarPrecache(sw, archivos);
+  assert.equal(errores.length, 2);
+  assert.ok(errores.some((e) => e.includes('fantasma.js') && e.includes('no existe')));
+  assert.ok(errores.some((e) => e.includes('css/estilos.css') && e.includes('falta')));
+});
+
+test('precaché: exige rutas relativas y sin repetidos', () => {
+  const sw = "const PRECACHE = ['./index.html', '/js/app.js', './index.html'];";
+  const errores = revisarPrecache(sw, ['index.html', 'js/app.js']);
+  assert.ok(errores.some((e) => e.includes('debe empezar con "./"')));
+  assert.ok(errores.some((e) => e.includes('repetida')));
+});
+
+test('la lectura de ejemplo de PLAN.md es válida', () => {
+  assert.deepEqual(validarLectura(ejemplo(), 'env-01'), []);
+  assert.equal(contarPalabras("Maya's uncle didn't go."), 4);
+});
+
+test('detecta correcta fuera de rango', () => {
+  const l = ejemplo();
+  l.preguntas[0].correcta = 4;
+  assert.ok(validarLectura(l).some((e) => e.includes('fuera de rango')));
+});
+
+test('detecta evidencia que no aparece en el texto', () => {
+  const l = ejemplo();
+  l.preguntas[1].evidencia = 'Ocean currents are like rivers in the sky.';
+  assert.ok(validarLectura(l).some((e) => e.includes('evidencia')));
+});
+
+test('detecta ids de pregunta repetidos', () => {
+  const l = ejemplo();
+  l.preguntas[2].id = 'q1';
+  assert.ok(validarLectura(l).some((e) => e.includes('repetido')));
+});
+
+test('detecta tipos de pregunta obligatorios faltantes', () => {
+  const l = ejemplo();
+  l.preguntas[4].tipo = 'detalle';
+  assert.ok(validarLectura(l).some((e) => e.includes('"inferencia"')));
+});
+
+test('detecta longitud fuera del rango del nivel', () => {
+  const corta = ejemplo();
+  corta.parrafos = corta.parrafos.slice(0, 2);
+  assert.ok(validarLectura(corta).some((e) => e.includes('palabras')));
+  const nivelB1 = ejemplo();
+  nivelB1.nivel = 'B1';
+  const errores = validarLectura(nivelB1);
+  assert.ok(errores.some((e) => e.includes('palabras')));
+  assert.ok(errores.some((e) => e.includes('7')));
+});
+
+test('detecta explicaciones que nombran la opción por letra', () => {
+  const l = ejemplo();
+  l.preguntas[0].explicacion = 'La opción A es la correcta.';
+  assert.ok(validarLectura(l).some((e) => e.includes('letra')));
+});
+
+test('verbos irregulares: detecta repetidos y patrones inválidos', () => {
+  const verbos = [
+    { base: 'get', pasado: ['got'], participio: ['got', 'gotten'], patron: 'ABB' },
+    { base: 'get', pasado: ['got'], participio: ['got'], patron: 'ABB' },
+    { base: 'cut', pasado: [], participio: ['cut'], patron: 'XYZ' }
+  ];
+  const errores = validarVerbosIrregulares(verbos);
+  assert.equal(errores.length, 3);
+});

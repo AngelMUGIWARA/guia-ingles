@@ -1,0 +1,15 @@
+# Créditos
+
+## Contenido propio
+
+Las lecturas, ejercicios, consejos de gramática y frases de trabajo se escriben para este proyecto. Los cuentos son versiones propias de relatos de dominio público (Esopo, hermanos Grimm, Andersen, leyendas tradicionales); no se copian adaptaciones modernas.
+
+## Fuentes externas
+
+Se completan conforme se integran en cada fase.
+
+| Fuente | Uso | Licencia / condiciones | Fase |
+| --- | --- | --- | --- |
+| [`english-verbs-irregular`](https://www.npmjs.com/package/english-verbs-irregular) | Origen de la lista de verbos irregulares (`data/verbos-irregulares.json`). El paquete no se instala: solo se toma el dato. | Apache-2.0 | 4 |
+| [Simple English Wikipedia](https://simple.wikipedia.org/) | Artículos del módulo Explorar | CC BY-SA. Se muestra crédito y enlace al artículo | 7 |
+| [FreeDictionaryAPI.com](https://freedictionaryapi.com) con datos de [Wiktionary](https://www.wiktionary.org/) | Diccionario al tocar una palabra | Crédito visible a FreeDictionaryAPI.com y enlace a Wiktionary | 7 |
