@@ -13,6 +13,8 @@
   --aviso: #6b4a00;
   --aviso-fondo: #fff1cf;
   --foco: #1a73e8;
+  --peligro: #b3261e;
+  --exito: #146c43;
 
   --radio: 14px;
   --nav-alto: 64px;
@@ -40,6 +42,8 @@
     --aviso: #ffd98a;
     --aviso-fondo: #3a2f12;
     --foco: #8ab4f8;
+    --peligro: #ff8a80;
+    --exito: #7fd8a8;
     color-scheme: dark;
   }
 }
@@ -57,6 +61,8 @@
   --aviso: #ffd98a;
   --aviso-fondo: #3a2f12;
   --foco: #8ab4f8;
+  --peligro: #ff8a80;
+  --exito: #7fd8a8;
   color-scheme: dark;
 }
 
@@ -358,11 +364,117 @@ a {
   z-index: 11;
 }
 
-/* ---------- Texto de lectura (Fase 3) ---------- */
+/* ---------- Texto de lectura ---------- */
+
+:root[data-texto="grande"] {
+  --texto-lectura: 1.25rem;
+}
+
+:root[data-texto="muy-grande"] {
+  --texto-lectura: 1.4375rem;
+}
 
 .texto-lectura {
   font-size: var(--texto-lectura);
   line-height: 1.7;
+}
+
+.muestra-lectura {
+  margin: 0.75rem 0;
+  padding: 0.75rem 1rem;
+  border-radius: var(--radio);
+  background: var(--superficie-2);
+}
+
+/* ---------- Formularios ---------- */
+
+.campo {
+  display: block;
+  margin-top: 0.25rem;
+}
+
+input[type="range"] {
+  display: block;
+  width: 100%;
+  min-height: var(--toque);
+  margin: 0;
+  accent-color: var(--acento);
+}
+
+.visualmente-oculto {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  margin: -1px;
+  padding: 0;
+  overflow: hidden;
+  clip: rect(0 0 0 0);
+  white-space: nowrap;
+  border: 0;
+}
+
+.visualmente-oculto:focus-visible + label {
+  outline: 3px solid var(--foco);
+  outline-offset: 2px;
+}
+
+.boton-peligro {
+  background: var(--peligro);
+  color: #ffffff;
+}
+
+.exito {
+  color: var(--exito);
+  font-weight: 600;
+}
+
+.error {
+  color: var(--peligro);
+  font-weight: 600;
+}
+
+.advertencia {
+  padding: 0.625rem 0.75rem;
+  border-radius: 10px;
+  background: var(--aviso-fondo);
+  color: var(--aviso);
+  font-weight: 600;
+}
+
+.aviso-local {
+  padding: 0.75rem 1rem;
+  border-radius: var(--radio);
+  background: var(--acento-suave);
+}
+
+.panel-importar {
+  margin-top: 1rem;
+  padding-top: 1rem;
+  border-top: 1px solid var(--borde);
+}
+
+.panel-importar h3 {
+  font-size: 1rem;
+}
+
+.tabla-resumen {
+  width: 100%;
+  margin: 0.5rem 0 0.75rem;
+  border-collapse: collapse;
+  font-size: 0.9375rem;
+}
+
+.tabla-resumen th,
+.tabla-resumen td {
+  padding: 0.375rem 0.25rem;
+  border-bottom: 1px solid var(--borde);
+  text-align: right;
+}
+
+.tabla-resumen th[scope="row"],
+.tabla-resumen thead th:first-child {
+  text-align: left;
+  font-weight: normal;
 }
 
 @media (prefers-reduced-motion: no-preference) {

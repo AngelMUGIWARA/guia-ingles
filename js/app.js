@@ -3,6 +3,7 @@
 import { iniciarRouter } from './router.js';
 import { registrarServiceWorker } from './actualizacion.js';
 import { iniciarInstalacion } from './instalacion.js';
+import { cargarAjustes, aplicarVisuales } from './preferencias.js';
 import { vista as hoy } from './vistas/hoy.js';
 import { vista as lecturas } from './vistas/lecturas.js';
 import { vista as verbos } from './vistas/verbos.js';
@@ -67,6 +68,8 @@ const mostrar = ({ ruta, params, pestana, inicial }) => {
   if (!inicial) principal.focus({ preventScroll: true });
 };
 
+// index.html ya aplicó tema y tamaño desde localStorage; aquí se confirma con IndexedDB.
+cargarAjustes().then(aplicarVisuales);
 iniciarInstalacion();
 iniciarRouter(RUTAS, mostrar);
 registrarServiceWorker();

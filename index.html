@@ -17,12 +17,16 @@
   <link rel="apple-touch-icon" href="./icons/apple-touch-icon.png">
   <link rel="stylesheet" href="./css/estilos.css">
   <script>
-    // Aplica el tema guardado antes de pintar, para evitar un destello de color.
+    // Aplica tema y tamaño de texto guardados antes de pintar, para evitar un destello.
+    // La fuente de verdad está en IndexedDB; esto es solo una copia rápida.
     (function () {
       try {
+        var raiz = document.documentElement;
         var tema = localStorage.getItem('guia-ingles-tema');
-        if (tema === 'claro' || tema === 'oscuro') document.documentElement.dataset.tema = tema;
-      } catch (e) { /* almacenamiento no disponible: se usa el tema del sistema */ }
+        var texto = localStorage.getItem('guia-ingles-texto');
+        if (tema === 'claro' || tema === 'oscuro') raiz.dataset.tema = tema;
+        if (texto === 'grande' || texto === 'muy-grande') raiz.dataset.texto = texto;
+      } catch (e) { /* almacenamiento no disponible: se usan los valores del sistema */ }
     })();
   </script>
 </head>

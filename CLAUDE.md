@@ -40,6 +40,14 @@ Cada archivo nuevo en `js/`, `css/`, `icons/` o `data/` debe agregarse a `PRECAC
 - `js/instalacion.js`: botón de instalación (Android) y guía de iOS.
 - Iconos: `node tools/iconos.js` los regenera en `icons/`.
 
+## Datos (Fase 2)
+
+- `js/db-helper.js`: única puerta a IndexedDB (`guia-ingles-db`). Escrituras resuelven en `tx.oncomplete`. `intentos` solo con `agregar()`; `guardar()` y `borrar()` lo rechazan (RN-08).
+- `js/logica/srs.js` (RN-04/05/06) y `js/logica/fechas.js` (RN-12) son puras y tienen pruebas. Usa siempre `fechaLocal()`, nunca `toISOString().slice(0, 10)` (eso es UTC).
+- En una sesión de repaso solo se guarda la **primera** respuesta a cada tarjeta (`responderEnSesion` devuelve `primera`); las reapariciones son práctica.
+- `js/preferencias.js`: ajustes en el store `ajustes`. Tema y tamaño de texto se copian a `localStorage` para aplicarse antes de pintar.
+- Respaldo: formato en `js/logica/formato-respaldo.js` (sube `VERSION_FORMATO` y agrega una migración si cambia el esquema); importar reemplaza todo en una sola transacción.
+
 ## Contenido
 
 - Formato de lecturas y verbos: sección 7 de `PLAN.md`. Las lecturas van en `data/lecturas/<id>.json`.

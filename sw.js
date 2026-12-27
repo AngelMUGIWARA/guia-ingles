@@ -3,7 +3,7 @@
 // Sube VERSION en cada cambio publicado: así se descarga un precaché nuevo
 // y la app muestra "Hay una actualización".
 
-const VERSION = '0.1.0';
+const VERSION = '0.2.0';
 const PREFIJO = 'guia-ingles-';
 const CACHE_SHELL = PREFIJO + 'shell-' + VERSION;
 const CACHE_API = PREFIJO + 'api';
@@ -17,6 +17,13 @@ const PRECACHE = [
   './js/router.js',
   './js/actualizacion.js',
   './js/instalacion.js',
+  './js/db-helper.js',
+  './js/preferencias.js',
+  './js/respaldo.js',
+  './js/voz-helper.js',
+  './js/logica/fechas.js',
+  './js/logica/srs.js',
+  './js/logica/formato-respaldo.js',
   './js/vistas/comun.js',
   './js/vistas/hoy.js',
   './js/vistas/lecturas.js',
