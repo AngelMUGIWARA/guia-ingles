@@ -266,5 +266,541 @@
         "distractores": ["The airport is very far.", "Everything costs ten dollars."]
       }
     ]
+  },
+  {
+    "id": "ayuda",
+    "titulo": "Pedir y ofrecer ayuda",
+    "descripcion": "Para pedir una mano sin sonar brusco y para ofrecerla.",
+    "frases": [
+      {
+        "id": "h01", "en": "Could you give me a hand with this?", "es": "¿Me podrías echar una mano con esto?", "tono": "neutral",
+        "cuando": "Para pedir ayuda con algo concreto.", "clave": "hand",
+        "respuesta": "Sure, what do you need?",
+        "distractores": ["It was very cold yesterday.", "No, I've never been to Japan."]
+      },
+      {
+        "id": "h02", "en": "Do you have a minute?", "es": "¿Tienes un minuto?", "tono": "neutral",
+        "cuando": "Antes de pedirle algo a alguien ocupado.", "clave": "minute",
+        "respuesta": "Yes, of course. What's up?",
+        "distractores": ["I prefer the blue one.", "The train leaves at six."]
+      },
+      {
+        "id": "h03", "en": "I was wondering if you could help me.", "es": "Me preguntaba si podrías ayudarme.", "tono": "formal",
+        "cuando": "Para pedir ayuda con mucha cortesía.", "clave": "wondering",
+        "respuesta": "I'd be happy to. What is it about?",
+        "distractores": ["Yes, I bought it online.", "No, she's my cousin."]
+      },
+      {
+        "id": "h04", "en": "Would you mind checking my report?", "es": "¿Te molestaría revisar mi reporte?", "tono": "formal",
+        "cuando": "Para pedir un favor de trabajo.", "clave": "mind",
+        "respuesta": "Not at all. Send it to me.",
+        "distractores": ["I usually walk to work.", "It's next to the bank."]
+      },
+      {
+        "id": "h05", "en": "Can I ask you a favor?", "es": "¿Te puedo pedir un favor?", "tono": "informal",
+        "cuando": "Con alguien de confianza, antes de pedir algo.", "clave": "favor",
+        "respuesta": "Sure, go ahead.",
+        "distractores": ["He's taller than me.", "We had pasta for lunch."]
+      },
+      {
+        "id": "h06", "en": "Let me know if you need anything.", "es": "Avísame si necesitas algo.", "tono": "neutral",
+        "cuando": "Para ofrecer ayuda sin presionar.", "clave": "anything",
+        "respuesta": "Thanks, I really appreciate it.",
+        "distractores": ["The store opens at nine.", "I lost my keys again."]
+      },
+      {
+        "id": "h07", "en": "Do you want me to take a look?", "es": "¿Quieres que le eche un vistazo?", "tono": "informal",
+        "cuando": "Para ofrecerte a revisar algo.", "clave": "look",
+        "respuesta": "Yes, please. That would be great.",
+        "distractores": ["No, it's my first time here.", "It costs about ten dollars."]
+      },
+      {
+        "id": "h08", "en": "I'm stuck with this problem.", "es": "Estoy atorado con este problema.", "tono": "informal",
+        "cuando": "Para explicar que no puedes avanzar solo.", "clave": "stuck",
+        "respuesta": "Let's look at it together.",
+        "distractores": ["My birthday is in May.", "She speaks three languages."]
+      },
+      {
+        "id": "h09", "en": "Thanks for your help, I owe you one.", "es": "Gracias por tu ayuda, te debo una.", "tono": "informal",
+        "cuando": "Para agradecer un favor.", "clave": "owe",
+        "respuesta": "Don't worry about it. Anytime.",
+        "distractores": ["The meeting is on Tuesday.", "I'd like a glass of water."]
+      },
+      {
+        "id": "h10", "en": "I can't do it on my own.", "es": "No puedo hacerlo solo.", "tono": "neutral",
+        "cuando": "Para reconocer que necesitas apoyo.", "clave": "own",
+        "respuesta": "Don't worry, I'll help you.",
+        "distractores": ["The weather is nice today.", "He works in a hospital."]
+      }
+    ]
+  },
+  {
+    "id": "correos",
+    "titulo": "Escribir correos",
+    "descripcion": "Frases hechas para empezar, pedir algo y cerrar un correo de trabajo.",
+    "frases": [
+      {
+        "id": "c01", "en": "I hope this email finds you well.", "es": "Espero que te encuentres bien.", "tono": "formal",
+        "cuando": "Al empezar un correo formal.", "clave": "finds",
+        "respuesta": "Thank you, I'm doing well.",
+        "distractores": ["No, I don't have a car.", "It was a great concert."]
+      },
+      {
+        "id": "c02", "en": "I'm writing to ask about the invoice.", "es": "Te escribo para preguntar sobre la factura.", "tono": "formal",
+        "cuando": "Para decir el motivo del correo.", "clave": "invoice",
+        "respuesta": "Of course. Which invoice do you mean?",
+        "distractores": ["I'm going to the beach.", "My favorite color is green."]
+      },
+      {
+        "id": "c03", "en": "Please find the file attached.", "es": "Te envío el archivo adjunto.", "tono": "formal",
+        "cuando": "Cuando el correo lleva un archivo.", "clave": "attached",
+        "respuesta": "Got it, thanks. I'll review it today.",
+        "distractores": ["Yes, I play the guitar.", "The cat is under the bed."]
+      },
+      {
+        "id": "c04", "en": "Just a quick reminder about tomorrow's meeting.", "es": "Solo un recordatorio rápido de la reunión de mañana.", "tono": "neutral",
+        "cuando": "Para recordarle algo a alguien.", "clave": "reminder",
+        "respuesta": "Thanks for the reminder. I'll be there.",
+        "distractores": ["I don't like spicy food.", "She was born in Chile."]
+      },
+      {
+        "id": "c05", "en": "Could you send me the details?", "es": "¿Me podrías mandar los detalles?", "tono": "neutral",
+        "cuando": "Para pedir información por correo.", "clave": "details",
+        "respuesta": "Sure, I'll send them this afternoon.",
+        "distractores": ["Yes, I've already eaten.", "The museum is closed on Mondays."]
+      },
+      {
+        "id": "c06", "en": "Sorry for the late reply.", "es": "Perdón por la respuesta tardía.", "tono": "neutral",
+        "cuando": "Cuando contestas un correo con retraso.", "clave": "reply",
+        "respuesta": "No problem. Thanks for getting back to me.",
+        "distractores": ["I need a new phone.", "It's a beautiful day."]
+      },
+      {
+        "id": "c07", "en": "I'm following up on my last email.", "es": "Le doy seguimiento a mi último correo.", "tono": "formal",
+        "cuando": "Cuando no te han respondido.", "clave": "following",
+        "respuesta": "Sorry, I missed it. Let me check now.",
+        "distractores": ["He plays soccer every Sunday.", "I'd like the chicken, please."]
+      },
+      {
+        "id": "c08", "en": "Please let me know if you have any questions.", "es": "Avísame si tienes alguna pregunta.", "tono": "neutral",
+        "cuando": "Para cerrar un correo con información.", "clave": "questions",
+        "respuesta": "Will do. Everything is clear for now.",
+        "distractores": ["My brother is a doctor.", "The bus is late again."]
+      },
+      {
+        "id": "c09", "en": "I look forward to hearing from you.", "es": "Quedo atento a tu respuesta.", "tono": "formal",
+        "cuando": "Para cerrar un correo formal.", "clave": "forward",
+        "respuesta": "I'll reply as soon as possible.",
+        "distractores": ["I have two sisters.", "We went to the park."]
+      },
+      {
+        "id": "c10", "en": "Best regards from the whole team.", "es": "Saludos cordiales de todo el equipo.", "tono": "formal",
+        "cuando": "Como despedida al final del correo.", "clave": "regards",
+        "respuesta": "Thank you, greetings to everyone there too.",
+        "distractores": ["No, it's too expensive.", "I start work at eight."]
+      }
+    ]
+  },
+  {
+    "id": "llamadas",
+    "titulo": "Llamadas y videollamadas",
+    "descripcion": "Para contestar, presentarte al teléfono y resolver problemas de conexión.",
+    "frases": [
+      {
+        "id": "l01", "en": "Hello, this is Ana from accounting.", "es": "Hola, habla Ana de contabilidad.", "tono": "neutral",
+        "cuando": "Para presentarte al llamar.", "clave": "accounting",
+        "respuesta": "Hi Ana, how can I help you?",
+        "distractores": ["Yes, I bought a new jacket.", "It's raining in the city."]
+      },
+      {
+        "id": "l02", "en": "Can you hear me okay?", "es": "¿Me escuchas bien?", "tono": "informal",
+        "cuando": "Al empezar una videollamada.", "clave": "hear",
+        "respuesta": "Yes, loud and clear.",
+        "distractores": ["I'm going to bed early.", "The book is on the table."]
+      },
+      {
+        "id": "l03", "en": "You're on mute.", "es": "Tienes el micrófono apagado.", "tono": "informal",
+        "cuando": "Cuando alguien habla sin activar su micrófono.", "clave": "mute",
+        "respuesta": "Oh, sorry! Can you hear me now?",
+        "distractores": ["We need more chairs.", "He lives near the airport."]
+      },
+      {
+        "id": "l04", "en": "Sorry, you broke up for a second.", "es": "Perdón, se cortó tu voz un segundo.", "tono": "neutral",
+        "cuando": "Cuando la conexión falla.", "clave": "second",
+        "respuesta": "No problem, I'll repeat that.",
+        "distractores": ["My car is in the garage.", "I like summer more than winter."]
+      },
+      {
+        "id": "l05", "en": "Could you share your screen?", "es": "¿Podrías compartir tu pantalla?", "tono": "neutral",
+        "cuando": "Para ver lo que otra persona tiene en su computadora.", "clave": "screen",
+        "respuesta": "Sure, give me one moment.",
+        "distractores": ["Yes, I'm a vegetarian.", "The flight was very long."]
+      },
+      {
+        "id": "l06", "en": "Let me call you back in five minutes.", "es": "Te devuelvo la llamada en cinco minutos.", "tono": "neutral",
+        "cuando": "Cuando no puedes hablar en ese momento.", "clave": "back",
+        "respuesta": "Okay, talk to you soon.",
+        "distractores": ["She has a new haircut.", "It's my favorite restaurant."]
+      },
+      {
+        "id": "l07", "en": "May I speak to Mr. Torres, please?", "es": "¿Puedo hablar con el señor Torres, por favor?", "tono": "formal",
+        "cuando": "Para pedir que te comuniquen con alguien.", "clave": "speak",
+        "respuesta": "One moment, please. I'll put you through.",
+        "distractores": ["No, I didn't see the game.", "We're out of milk."]
+      },
+      {
+        "id": "l08", "en": "Can I leave a message?", "es": "¿Puedo dejar un mensaje?", "tono": "neutral",
+        "cuando": "Cuando la persona que buscas no está.", "clave": "message",
+        "respuesta": "Of course. Go ahead, I'm writing it down.",
+        "distractores": ["The shoes are too small.", "I usually get up at seven."]
+      },
+      {
+        "id": "l09", "en": "I think we lost the connection.", "es": "Creo que se perdió la conexión.", "tono": "neutral",
+        "cuando": "Cuando la llamada se congela o se corta.", "clave": "connection",
+        "respuesta": "Yes, let me reconnect.",
+        "distractores": ["I'd like a table for two.", "It's a very old building."]
+      },
+      {
+        "id": "l10", "en": "Thanks for your time today.", "es": "Gracias por tu tiempo hoy.", "tono": "neutral",
+        "cuando": "Para terminar una llamada.", "clave": "time",
+        "respuesta": "Thank you too. Have a good day.",
+        "distractores": ["He forgot his umbrella.", "No, I don't have any pets."]
+      }
+    ]
+  },
+  {
+    "id": "fechas",
+    "titulo": "Acordar fechas y horarios",
+    "descripcion": "Para proponer, aceptar o cambiar una cita.",
+    "frases": [
+      {
+        "id": "f01", "en": "When are you available this week?", "es": "¿Cuándo tienes tiempo esta semana?", "tono": "neutral",
+        "cuando": "Para empezar a buscar una fecha.", "clave": "available",
+        "respuesta": "I'm free on Wednesday afternoon.",
+        "distractores": ["I prefer tea to coffee.", "He broke his arm last year."]
+      },
+      {
+        "id": "f02", "en": "Does Thursday at ten work for you?", "es": "¿Te queda bien el jueves a las diez?", "tono": "neutral",
+        "cuando": "Para proponer un día y una hora.", "clave": "Thursday",
+        "respuesta": "Thursday works perfectly.",
+        "distractores": ["No, I don't like horror movies.", "She's in the kitchen."]
+      },
+      {
+        "id": "f03", "en": "I'm afraid I can't make it on Monday.", "es": "Me temo que no puedo el lunes.", "tono": "formal",
+        "cuando": "Para rechazar una fecha con cortesía.", "clave": "afraid",
+        "respuesta": "No problem. How about Tuesday?",
+        "distractores": ["Yes, it's a beautiful song.", "We visited Oaxaca last summer."]
+      },
+      {
+        "id": "f04", "en": "Can we move the meeting to Friday?", "es": "¿Podemos mover la reunión al viernes?", "tono": "neutral",
+        "cuando": "Para cambiar una cita.", "clave": "move",
+        "respuesta": "Sure, Friday is fine with me.",
+        "distractores": ["My sister lives in Canada.", "I lost my wallet on the bus."]
+      },
+      {
+        "id": "f05", "en": "Let's say three o'clock, then.", "es": "Entonces quedamos a las tres.", "tono": "informal",
+        "cuando": "Para cerrar el acuerdo.", "clave": "say",
+        "respuesta": "Great, see you at three.",
+        "distractores": ["No, the shop was closed.", "It's too hot to go outside."]
+      },
+      {
+        "id": "f06", "en": "I'll send you a calendar invite.", "es": "Te mando una invitación en el calendario.", "tono": "neutral",
+        "cuando": "Después de acordar la cita.", "clave": "invite",
+        "respuesta": "Perfect, I'll accept it right away.",
+        "distractores": ["I have a headache today.", "He's my best friend."]
+      },
+      {
+        "id": "f07", "en": "What time suits you best?", "es": "¿Qué hora te conviene más?", "tono": "formal",
+        "cuando": "Para dejar que la otra persona elija.", "clave": "suits",
+        "respuesta": "Any time after lunch is good for me.",
+        "distractores": ["I can't find my glasses.", "The movie starts in ten minutes."]
+      },
+      {
+        "id": "f08", "en": "Something came up, so I need to reschedule.", "es": "Me surgió algo y necesito cambiar la fecha.", "tono": "neutral",
+        "cuando": "Para avisar que no podrás llegar.", "clave": "reschedule",
+        "respuesta": "Don't worry. When would be better?",
+        "distractores": ["Yes, I really like your shoes.", "They live on the third floor."]
+      },
+      {
+        "id": "f09", "en": "I'm running about ten minutes late.", "es": "Voy unos diez minutos tarde.", "tono": "neutral",
+        "cuando": "Para avisar que vas a llegar tarde.", "clave": "running",
+        "respuesta": "No worries, we'll wait for you.",
+        "distractores": ["It's the biggest city in the country.", "I bought some bread and cheese."]
+      },
+      {
+        "id": "f10", "en": "Is the deadline still next Friday?", "es": "¿La fecha límite sigue siendo el próximo viernes?", "tono": "neutral",
+        "cuando": "Para confirmar una fecha de entrega.", "clave": "deadline",
+        "respuesta": "Yes, nothing has changed.",
+        "distractores": ["No, I've never tried sushi.", "Her dog is very friendly."]
+      }
+    ]
+  },
+  {
+    "id": "opinion",
+    "titulo": "Dar opinión y estar en desacuerdo",
+    "descripcion": "Para opinar y discrepar sin sonar grosero.",
+    "frases": [
+      {
+        "id": "o01", "en": "In my opinion, the second option is better.", "es": "En mi opinión, la segunda opción es mejor.", "tono": "neutral",
+        "cuando": "Para dar tu punto de vista.", "clave": "opinion",
+        "respuesta": "Interesting. Why do you think so?",
+        "distractores": ["The train was full this morning.", "I'll have the soup, please."]
+      },
+      {
+        "id": "o02", "en": "I see your point, but I disagree.", "es": "Entiendo tu punto, pero no estoy de acuerdo.", "tono": "neutral",
+        "cuando": "Para discrepar con respeto.", "clave": "disagree",
+        "respuesta": "Fair enough. What would you suggest?",
+        "distractores": ["Yes, I live alone.", "We need to buy more paper."]
+      },
+      {
+        "id": "o03", "en": "I couldn't agree more.", "es": "Estoy totalmente de acuerdo.", "tono": "neutral",
+        "cuando": "Para mostrar acuerdo total.", "clave": "agree",
+        "respuesta": "Great, then let's do it that way.",
+        "distractores": ["He's wearing a red shirt.", "The weather was terrible last week."]
+      },
+      {
+        "id": "o04", "en": "That's a good point.", "es": "Ese es un buen punto.", "tono": "neutral",
+        "cuando": "Para reconocer la idea de alguien.", "clave": "point",
+        "respuesta": "Thanks. I think it could really work.",
+        "distractores": ["I'm allergic to cats.", "The library is on the left."]
+      },
+      {
+        "id": "o05", "en": "I'm not so sure about that.", "es": "No estoy tan seguro de eso.", "tono": "neutral",
+        "cuando": "Para expresar duda con suavidad.", "clave": "sure",
+        "respuesta": "Why not? What worries you?",
+        "distractores": ["My phone needs a new battery.", "Yes, the pizza was delicious."]
+      },
+      {
+        "id": "o06", "en": "What do you think about the new plan?", "es": "¿Qué opinas del nuevo plan?", "tono": "neutral",
+        "cuando": "Para pedir la opinión de alguien.", "clave": "plan",
+        "respuesta": "It looks good, but it might take too long.",
+        "distractores": ["She plays the piano very well.", "I usually go to bed at eleven."]
+      },
+      {
+        "id": "o07", "en": "To be honest, I don't like the idea.", "es": "Para ser honesto, no me gusta la idea.", "tono": "informal",
+        "cuando": "Para dar una opinión negativa con franqueza.", "clave": "honest",
+        "respuesta": "Thanks for telling me. What's the problem?",
+        "distractores": ["Yes, it's on the second shelf.", "We went to the beach on Sunday."]
+      },
+      {
+        "id": "o08", "en": "I agree with you up to a point.", "es": "Estoy de acuerdo contigo hasta cierto punto.", "tono": "formal",
+        "cuando": "Para aceptar solo una parte de una idea.", "clave": "up",
+        "respuesta": "Which part don't you agree with?",
+        "distractores": ["He forgot to close the window.", "It's a three-hour flight."]
+      },
+      {
+        "id": "o09", "en": "Let's look at it from another angle.", "es": "Veámoslo desde otro ángulo.", "tono": "neutral",
+        "cuando": "Para proponer otra forma de ver un problema.", "clave": "angle",
+        "respuesta": "Good idea. What do you have in mind?",
+        "distractores": ["I bought these shoes yesterday.", "The baby is sleeping."]
+      },
+      {
+        "id": "o10", "en": "I see what you mean.", "es": "Entiendo lo que quieres decir.", "tono": "neutral",
+        "cuando": "Para mostrar que entendiste el argumento.", "clave": "mean",
+        "respuesta": "Good, so we're on the same page.",
+        "distractores": ["No, I didn't bring my laptop.", "It was a long and boring movie."]
+      }
+    ]
+  },
+  {
+    "id": "problemas",
+    "titulo": "Explicar un problema",
+    "descripcion": "Para describir qué falla, desde cuándo y qué ya intentaste.",
+    "frases": [
+      {
+        "id": "e01", "en": "My laptop won't turn on.", "es": "Mi laptop no enciende.", "tono": "informal",
+        "cuando": "Para reportar un aparato que no funciona.", "clave": "laptop",
+        "respuesta": "Have you tried charging it?",
+        "distractores": ["Yes, she's very tall.", "We had a great time in Cancún."]
+      },
+      {
+        "id": "e02", "en": "The printer keeps getting jammed.", "es": "La impresora se atasca a cada rato.", "tono": "neutral",
+        "cuando": "Para describir un problema que se repite.", "clave": "jammed",
+        "respuesta": "I'll call the technician.",
+        "distractores": ["No, I don't eat meat.", "The concert was amazing."]
+      },
+      {
+        "id": "e03", "en": "It stopped working this morning.", "es": "Dejó de funcionar esta mañana.", "tono": "neutral",
+        "cuando": "Para decir desde cuándo está el problema.", "clave": "stopped",
+        "respuesta": "Did anything happen before that?",
+        "distractores": ["I'd like a window seat.", "He's studying medicine."]
+      },
+      {
+        "id": "e04", "en": "I've already tried restarting it.", "es": "Ya intenté reiniciarlo.", "tono": "neutral",
+        "cuando": "Para decir qué hiciste antes de pedir ayuda.", "clave": "restarting",
+        "respuesta": "Okay, then let's check the cables.",
+        "distractores": ["The cake is in the oven.", "My parents live in Puebla."]
+      },
+      {
+        "id": "e05", "en": "I get an error message when I log in.", "es": "Me sale un mensaje de error al iniciar sesión.", "tono": "neutral",
+        "cuando": "Para describir un error en un programa.", "clave": "error",
+        "respuesta": "Can you send me a screenshot?",
+        "distractores": ["No, I prefer the mountains.", "She's a great cook."]
+      },
+      {
+        "id": "e06", "en": "There seems to be a mistake on my bill.", "es": "Parece que hay un error en mi recibo.", "tono": "formal",
+        "cuando": "Para reclamar un cobro con cortesía.", "clave": "bill",
+        "respuesta": "Let me check that for you.",
+        "distractores": ["The kids are playing outside.", "I need to buy a new jacket."]
+      },
+      {
+        "id": "e07", "en": "The air conditioning isn't working in my room.", "es": "El aire acondicionado no funciona en mi cuarto.", "tono": "neutral",
+        "cuando": "Para reportar un problema en un hotel.", "clave": "conditioning",
+        "respuesta": "I'm sorry. I'll send someone right away.",
+        "distractores": ["I'm reading a good book.", "We met at university."]
+      },
+      {
+        "id": "e08", "en": "It's not urgent, but it's quite annoying.", "es": "No es urgente, pero sí es bastante molesto.", "tono": "informal",
+        "cuando": "Para indicar qué tan grave es el problema.", "clave": "annoying",
+        "respuesta": "Okay, I'll look at it this afternoon.",
+        "distractores": ["Yes, the hotel has a pool.", "He runs every morning."]
+      },
+      {
+        "id": "e09", "en": "I'm not sure what caused the problem.", "es": "No estoy seguro de qué causó el problema.", "tono": "neutral",
+        "cuando": "Cuando no sabes el origen de la falla.", "clave": "caused",
+        "respuesta": "Don't worry, we'll find out.",
+        "distractores": ["I'm going shopping later.", "It's the oldest church in the city."]
+      },
+      {
+        "id": "e10", "en": "Could someone take a look at it?", "es": "¿Alguien podría revisarlo?", "tono": "neutral",
+        "cuando": "Para pedir que alguien revise el problema.", "clave": "someone",
+        "respuesta": "Sure, I'll ask Daniel to check it.",
+        "distractores": ["No, I've already seen that movie.", "My keys are in my bag."]
+      }
+    ]
+  },
+  {
+    "id": "permiso",
+    "titulo": "Pedir permiso o un día libre",
+    "descripcion": "Para pedir permiso, avisar una ausencia y explicar por qué.",
+    "frases": [
+      {
+        "id": "m01", "en": "Is it okay if I leave early today?", "es": "¿Está bien si me voy temprano hoy?", "tono": "neutral",
+        "cuando": "Para pedir salir antes.", "clave": "early",
+        "respuesta": "Sure, just finish the report first.",
+        "distractores": ["I love Italian food.", "The park is very big."]
+      },
+      {
+        "id": "m02", "en": "I'd like to request a day off next Friday.", "es": "Quisiera pedir el próximo viernes libre.", "tono": "formal",
+        "cuando": "Para pedir un día libre con anticipación.", "clave": "request",
+        "respuesta": "Let me check the schedule and I'll tell you.",
+        "distractores": ["He's always late for class.", "I don't know her phone number."]
+      },
+      {
+        "id": "m03", "en": "I have a doctor's appointment tomorrow morning.", "es": "Tengo cita con el doctor mañana en la mañana.", "tono": "neutral",
+        "cuando": "Para explicar por qué faltarás.", "clave": "appointment",
+        "respuesta": "No problem. I hope everything is okay.",
+        "distractores": ["Yes, the soup is too salty.", "We painted the kitchen yellow."]
+      },
+      {
+        "id": "m04", "en": "I'm not feeling well today.", "es": "Hoy no me siento bien.", "tono": "neutral",
+        "cuando": "Para avisar que estás enfermo.", "clave": "feeling",
+        "respuesta": "Take care and get some rest.",
+        "distractores": ["It's my brother's car.", "I've never been to Europe."]
+      },
+      {
+        "id": "m05", "en": "May I work from home on Wednesday?", "es": "¿Puedo trabajar desde casa el miércoles?", "tono": "formal",
+        "cuando": "Para pedir trabajo remoto.", "clave": "home",
+        "respuesta": "Yes, as long as you join the meeting online.",
+        "distractores": ["The music is too loud.", "She bought a new dress."]
+      },
+      {
+        "id": "m06", "en": "Do you mind if I open the window?", "es": "¿Te molesta si abro la ventana?", "tono": "neutral",
+        "cuando": "Para pedir permiso para algo pequeño.", "clave": "window",
+        "respuesta": "Not at all. It's hot in here.",
+        "distractores": ["He studies at night.", "We have a test on Monday."]
+      },
+      {
+        "id": "m07", "en": "Could I take my vacation in August?", "es": "¿Podría tomar mis vacaciones en agosto?", "tono": "neutral",
+        "cuando": "Para pedir fechas de vacaciones.", "clave": "vacation",
+        "respuesta": "That should be fine. Send me the dates.",
+        "distractores": ["No, the store doesn't sell bread.", "I'm a big fan of that team."]
+      },
+      {
+        "id": "m08", "en": "I'll make up the hours on Saturday.", "es": "Repongo las horas el sábado.", "tono": "neutral",
+        "cuando": "Para ofrecer recuperar el tiempo.", "clave": "make",
+        "respuesta": "That sounds fair to me.",
+        "distractores": ["The bus stop is over there.", "My grandmother is ninety."]
+      },
+      {
+        "id": "m09", "en": "There's a family emergency, so I have to go.", "es": "Tengo una emergencia familiar y me tengo que ir.", "tono": "neutral",
+        "cuando": "Para avisar una salida urgente.", "clave": "emergency",
+        "respuesta": "Of course, go. Let us know if you need anything.",
+        "distractores": ["Yes, I'll have coffee, please.", "It was a really funny joke."]
+      },
+      {
+        "id": "m10", "en": "Sorry for the short notice.", "es": "Perdón por avisar con tan poco tiempo.", "tono": "neutral",
+        "cuando": "Cuando pides algo a última hora.", "clave": "notice",
+        "respuesta": "It's fine. Thanks for letting me know.",
+        "distractores": ["I prefer to read on paper.", "The river is very deep here."]
+      }
+    ]
+  },
+  {
+    "id": "platica",
+    "titulo": "Plática casual",
+    "descripcion": "Para el café, el elevador o el inicio de una reunión.",
+    "frases": [
+      {
+        "id": "s01", "en": "How was your weekend?", "es": "¿Qué tal tu fin de semana?", "tono": "informal",
+        "cuando": "Un lunes, para empezar a platicar.", "clave": "weekend",
+        "respuesta": "Pretty relaxing, thanks. And yours?",
+        "distractores": ["The printer is out of paper.", "Please sign here."]
+      },
+      {
+        "id": "s02", "en": "Did you do anything fun?", "es": "¿Hiciste algo divertido?", "tono": "informal",
+        "cuando": "Para seguir la plática después del saludo.", "clave": "fun",
+        "respuesta": "We went hiking in the mountains.",
+        "distractores": ["The invoice is attached.", "Turn left at the corner."]
+      },
+      {
+        "id": "s03", "en": "Crazy weather we're having, right?", "es": "Qué clima tan loco, ¿no?", "tono": "informal",
+        "cuando": "Un tema seguro para romper el hielo.", "clave": "weather",
+        "respuesta": "I know! It was so cold this morning.",
+        "distractores": ["I'll send you the file now.", "The meeting room is booked."]
+      },
+      {
+        "id": "s04", "en": "Have you been here before?", "es": "¿Habías venido antes?", "tono": "neutral",
+        "cuando": "En un restaurante o evento nuevo.", "clave": "before",
+        "respuesta": "No, it's my first time. It looks nice.",
+        "distractores": ["My password expired.", "The total is fifty dollars."]
+      },
+      {
+        "id": "s05", "en": "Any plans for the holidays?", "es": "¿Algún plan para las vacaciones?", "tono": "informal",
+        "cuando": "Antes de unas vacaciones.", "clave": "holidays",
+        "respuesta": "I'm visiting my family in Mérida.",
+        "distractores": ["The server is down.", "Please wait in line."]
+      },
+      {
+        "id": "s06", "en": "How long have you worked here?", "es": "¿Cuánto tiempo llevas trabajando aquí?", "tono": "neutral",
+        "cuando": "Para conocer a un compañero nuevo.", "clave": "long",
+        "respuesta": "About three years now.",
+        "distractores": ["The keyboard is broken.", "Sign the form at the bottom."]
+      },
+      {
+        "id": "s07", "en": "I love your jacket!", "es": "¡Me encanta tu chamarra!", "tono": "informal",
+        "cuando": "Para hacer un cumplido.", "clave": "jacket",
+        "respuesta": "Thanks! I got it on sale.",
+        "distractores": ["We need to cut costs.", "The deadline is Friday."]
+      },
+      {
+        "id": "s08", "en": "Have you seen any good series lately?", "es": "¿Has visto alguna buena serie últimamente?", "tono": "informal",
+        "cuando": "Para hablar de gustos.", "clave": "series",
+        "respuesta": "Yes, I just finished a great one about chefs.",
+        "distractores": ["The elevator is out of order.", "Please press the green button."]
+      },
+      {
+        "id": "s09", "en": "Well, it was nice talking to you.", "es": "Bueno, me dio gusto platicar contigo.", "tono": "neutral",
+        "cuando": "Para terminar la conversación con amabilidad.", "clave": "talking",
+        "respuesta": "You too. See you around!",
+        "distractores": ["Your order will arrive on Monday.", "The battery is low."]
+      },
+      {
+        "id": "s10", "en": "Let's grab a coffee sometime.", "es": "Vamos por un café un día de estos.", "tono": "informal",
+        "cuando": "Para proponer verse otra vez.", "clave": "grab",
+        "respuesta": "Sounds great. Just let me know when.",
+        "distractores": ["I can't open the attachment.", "The office closes at six."]
+      }
+    ]
   }
 ]

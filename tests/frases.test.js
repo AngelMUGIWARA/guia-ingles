@@ -13,9 +13,10 @@ const situaciones = JSON.parse(fs.readFileSync(new URL('../data/frases.json', im
 const frases = todasLasFrases(situaciones);
 const frase = (id) => frases.find((f) => f.id === id);
 
-test('4 situaciones de 10 frases', () => {
-  assert.deepEqual(situaciones.map((s) => s.id), ['presentarse', 'reuniones', 'aclaracion', 'avances']);
-  assert.equal(frases.length, 40);
+test('12 situaciones de 10 frases', () => {
+  assert.deepEqual(situaciones.map((s) => s.id), ['presentarse', 'reuniones', 'aclaracion', 'avances',
+    'ayuda', 'correos', 'llamadas', 'fechas', 'opinion', 'problemas', 'permiso', 'platica']);
+  assert.equal(frases.length, 120);
   assert.ok(frases.every((f) => ['formal', 'neutral', 'informal'].includes(f.tono)));
   assert.ok(FRASES_POR_SESION <= 10);
 });
@@ -69,7 +70,7 @@ test('frase del día: la misma todo el día y distinta al día siguiente', () =>
 
 test('grupos y favoritas', () => {
   assert.equal(frasesDelGrupo(situaciones, 'reuniones').length, 10);
-  assert.equal(frasesDelGrupo(situaciones, 'todas').length, 40);
+  assert.equal(frasesDelGrupo(situaciones, 'todas').length, 120);
   assert.deepEqual(frasesDelGrupo(situaciones, 'favoritas', ['a02', 'p01']).map((f) => f.id), ['p01', 'a02']);
   assert.deepEqual(alternarFavorita(['p01'], 'a02'), ['p01', 'a02']);
   assert.deepEqual(alternarFavorita(['p01', 'a02'], 'p01'), ['a02']);
