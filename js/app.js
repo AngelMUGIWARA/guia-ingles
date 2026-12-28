@@ -13,6 +13,7 @@ import { vista as practicaVerbos } from './vistas/practica-verbos.js';
 import { vista as practica } from './vistas/practica.js';
 import { vista as gramatica, vistaConsejo, vistaEjercicios } from './vistas/gramatica.js';
 import { vista as frases, vistaSituacion, vistaPractica as practicaFrases } from './vistas/frases.js';
+import { vista as toefl, vistaTarea as toeflTarea, vistaItem as toeflItem } from './vistas/toefl.js';
 import { vista as mas } from './vistas/mas.js';
 import { vista as explorar, vistaArticulo } from './vistas/explorar.js';
 import { vista as progreso } from './vistas/progreso.js';
@@ -38,6 +39,9 @@ export const RUTAS = [
   { patron: 'practica/frases', vista: frases },
   { patron: 'practica/frases/:id', vista: vistaSituacion },
   { patron: 'practica/frases/practicar/:modo/:grupo', vista: practicaFrases },
+  { patron: 'practica/toefl', vista: toefl },
+  { patron: 'practica/toefl/:tarea', vista: toeflTarea },
+  { patron: 'practica/toefl/:tarea/:id', vista: toeflItem },
   { patron: 'mas', vista: mas },
   { patron: 'mas/explorar', vista: explorar },
   { patron: 'mas/explorar/a/:titulo', vista: vistaArticulo },

@@ -17,6 +17,8 @@ const cargarJson = (ruta) => {
   return promesa;
 };
 
+export const cargarToefl = () => cargarJson('./data/toefl.json');
+
 export const cargarExplorar = () => cargarJson('./data/explorar.json');
 
 export const cargarIndice = () => cargarJson('./data/lecturas/indice.json');

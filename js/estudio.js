@@ -7,6 +7,7 @@ import { calificar, idTarjetaDePregunta } from './logica/quiz.js';
 import { registrarError, responder, esNueva, nuevaTarjeta } from './logica/srs.js';
 import { idTarjetaDeVerbo } from './logica/verbos.js';
 import { idTarjetaDeEjercicio } from './logica/gramatica.js';
+import { sumarResultado } from './logica/toefl.js';
 
 // ---------- borradores (RN-11) ----------
 
@@ -168,6 +169,35 @@ export const registrarFrase = () => {
     sumarActividad(tx.objectStore('actividad'), hoy, { frases: 1 });
   }).then(() => {
     pedirPersistenciaUnaVez();
+  });
+};
+
+// Suma un ejercicio de gramática a la actividad del día (primera respuesta de cada uno).
+export const registrarGramatica = () => transaccion(['actividad'], 'readwrite', (tx) => {
+  sumarActividad(tx.objectStore('actividad'), fechaLocal(), { gramatica: 1 });
+});
+
+// ---------- práctica tipo TOEFL ----------
+
+const CLAVE_TOEFL = 'practicaToefl';
+
+export const leerResultadosToefl = () => obtener('ajustes', CLAVE_TOEFL)
+  .then((r) => (r && r.valor && typeof r.valor === 'object' ? r.valor : {}));
+
+// Suma aciertos y total de una tarea y la actividad del día, en una sola transacción.
+export const registrarToefl = (tarea, aciertos, total) => {
+  const hoy = fechaLocal();
+  return transaccion(['ajustes', 'actividad'], 'readwrite', (tx, r) => {
+    const ajustes = tx.objectStore('ajustes');
+    const req = ajustes.get(CLAVE_TOEFL);
+    req.onsuccess = () => {
+      r.valor = sumarResultado(req.result ? req.result.valor : {}, tarea, aciertos, total);
+      ajustes.put({ clave: CLAVE_TOEFL, valor: r.valor });
+    };
+    sumarActividad(tx.objectStore('actividad'), hoy, { toefl: total });
+  }).then((valor) => {
+    pedirPersistenciaUnaVez();
+    return valor;
   });
 };
 

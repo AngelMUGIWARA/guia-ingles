@@ -15,6 +15,7 @@ import { generarIndice } from './indice.js';
 import { TIPOS_EJERCICIO, HUECO, FINALES } from '../js/logica/gramatica.js';
 import { TONOS, MAX_PALABRAS_ORDENAR, partirFrase, vecesClave } from '../js/logica/frases.js';
 import { TEMAS_EXPLORAR } from '../js/logica/explorar.js';
+import { TAREAS, FORMATOS_DIARIA, huecosDe } from '../js/logica/toefl.js';
 import { patronDe, pasadoRegular, formaEnEjemplo, SONIDOS_ED, REGLAS_ESCRITURA, PATRONES as PATRONES_VERBOS } from '../js/logica/verbos.js';
 
 // Las palabras se arman por partes para que el verificador no se detecte a sí mismo.
@@ -534,6 +535,93 @@ export const validarFrases = (situaciones, nombre = 'frases.json') => {
   return errores;
 };
 
+// ---------- práctica tipo TOEFL ----------
+
+export const TOEFL = { huecos: [8, 12], palabras: [3, 12], frasesRepetir: 7, opciones: 4, preguntasDiaria: [2, 4] };
+
+const mismasPalabras = (a, b) => a.length === b.length
+  && a.map((x) => x.toLowerCase()).sort().join('|') === b.map((x) => x.toLowerCase()).sort().join('|');
+const cuentaPalabras = (t) => t.trim().split(/\s+/).length;
+
+export const validarToefl = (datos, nombre = 'toefl.json') => {
+  if (!datos || typeof datos !== 'object' || Array.isArray(datos)) return [`${nombre}: debe ser un objeto con una lista por tarea`];
+  const errores = [];
+  Object.keys(TAREAS).forEach((tarea) => {
+    const lista = datos[tarea];
+    if (!Array.isArray(lista) || !lista.length) {
+      errores.push(`${nombre}: falta la tarea "${tarea}"`);
+      return;
+    }
+    const ids = new Set();
+    lista.forEach((it, i) => {
+      const donde = `${nombre}: ${tarea} ${it && it.id ? it.id : '#' + (i + 1)}`;
+      const e = (m) => errores.push(`${donde}: ${m}`);
+      if (!it || !esTextoNoVacio(it.id)) {
+        e('falta "id"');
+        return;
+      }
+      if (ids.has(it.id)) e('id repetido');
+      ids.add(it.id);
+      if (it.explicacion !== undefined && RE_LETRA.test(it.explicacion)) e('la explicación nombra una opción por letra');
+      if (tarea === 'completar') {
+        if (!esTextoNoVacio(it.titulo) || !esTextoNoVacio(it.texto)) {
+          e('faltan "titulo" o "texto"');
+          return;
+        }
+        const huecos = huecosDe(it.texto);
+        if (huecos.length < TOEFL.huecos[0] || huecos.length > TOEFL.huecos[1]) e(`tiene ${huecos.length} palabras para completar; deben ser de ${TOEFL.huecos[0]} a ${TOEFL.huecos[1]}`);
+        huecos.filter((h) => !/^[A-Za-z]{2,}$/.test(h.palabra)).forEach((h) => e(`"[${h.palabra}]" debe ser una sola palabra de 2 letras o más`));
+        if (/\[/.test(it.texto.split(/(?<=[.!?])\s/)[0])) e('la primera oración va completa (sin huecos), como en el examen');
+      } else if (tarea === 'construir') {
+        if (!esTextoNoVacio(it.contexto)) e('falta "contexto"');
+        if (!Array.isArray(it.palabras) || it.palabras.length < TOEFL.palabras[0] || it.palabras.length > TOEFL.palabras[1]) e(`"palabras" debe tener de ${TOEFL.palabras[0]} a ${TOEFL.palabras[1]}`);
+        if (!FINALES.includes(it.final)) e('"final" debe ser . ? o !');
+        if (!esTextoNoVacio(it.explicacion)) e('falta "explicacion"');
+        (it.alternativas || []).forEach((alt) => { if (!Array.isArray(alt) || !mismasPalabras(alt, it.palabras || [])) e('una alternativa no usa las mismas palabras'); });
+      } else if (tarea === 'escuchar') {
+        if (!esTextoNoVacio(it.audio)) e('falta "audio"');
+        if (!Array.isArray(it.opciones) || it.opciones.length !== TOEFL.opciones || new Set(it.opciones).size !== TOEFL.opciones) e(`necesita ${TOEFL.opciones} opciones distintas`);
+        else if (!Number.isInteger(it.correcta) || it.correcta < 0 || it.correcta >= it.opciones.length) e('"correcta" fuera de rango');
+        if (!esTextoNoVacio(it.explicacion)) e('falta "explicacion"');
+      } else if (tarea === 'repetir') {
+        if (!esTextoNoVacio(it.titulo) || !esTextoNoVacio(it.situacion)) e('faltan "titulo" o "situacion"');
+        if (!Array.isArray(it.frases) || it.frases.length !== TOEFL.frasesRepetir) {
+          e(`necesita ${TOEFL.frasesRepetir} frases`);
+          return;
+        }
+        it.frases.forEach((f, j) => {
+          if (!f || !esTextoNoVacio(f.en) || !esTextoNoVacio(f.es)) e(`la frase ${j + 1} necesita "en" y "es"`);
+          else if (j > 0 && esTextoNoVacio(it.frases[j - 1].en) && cuentaPalabras(f.en) < cuentaPalabras(it.frases[j - 1].en)) e(`la frase ${j + 1} es más corta que la anterior (deben crecer)`);
+        });
+      } else if (tarea === 'diaria') {
+        if (!FORMATOS_DIARIA[it.formato]) e(`formato "${it.formato}" no válido (${Object.keys(FORMATOS_DIARIA).join(', ')})`);
+        if (!esTextoNoVacio(it.titulo) || !Array.isArray(it.texto) || !it.texto.every(esTextoNoVacio)) {
+          e('faltan "titulo" o "texto" (lista de líneas)');
+          return;
+        }
+        const completo = it.texto.join(' ');
+        if (!Array.isArray(it.preguntas) || it.preguntas.length < TOEFL.preguntasDiaria[0] || it.preguntas.length > TOEFL.preguntasDiaria[1]) {
+          e(`necesita de ${TOEFL.preguntasDiaria[0]} a ${TOEFL.preguntasDiaria[1]} preguntas`);
+          return;
+        }
+        const idsP = new Set();
+        it.preguntas.forEach((p) => {
+          const eP = (m) => e(`${p && p.id ? p.id : '?'}: ${m}`);
+          if (!p || !esTextoNoVacio(p.id) || idsP.has(p.id)) eP('id vacío o repetido');
+          else idsP.add(p.id);
+          if (!esTextoNoVacio(p.pregunta)) eP('falta "pregunta"');
+          if (!Array.isArray(p.opciones) || p.opciones.length !== TOEFL.opciones || new Set(p.opciones).size !== TOEFL.opciones) eP(`necesita ${TOEFL.opciones} opciones distintas`);
+          else if (!Number.isInteger(p.correcta) || p.correcta < 0 || p.correcta >= p.opciones.length) eP('"correcta" fuera de rango');
+          if (!esTextoNoVacio(p.explicacion)) eP('falta "explicacion"');
+          else if (RE_LETRA.test(p.explicacion)) eP('la explicación nombra una opción por letra');
+          if (!esTextoNoVacio(p.evidencia) || !completo.includes(p.evidencia)) eP('la "evidencia" debe ser una cita exacta del texto');
+        });
+      }
+    });
+  });
+  return errores;
+};
+
 // ---------- explorar ----------
 
 export const ARTICULOS_EXPLORAR = 40; // Fase 7
@@ -601,6 +689,7 @@ export const revisarContenido = (archivos, leer) => {
     errores.push(...validarVerbosIrregulares(irregulares, 'data/verbos-irregulares.json', Array.isArray(regulares) ? regulares : null));
     if (Array.isArray(irregulares)) errores.push(...revisarMazos(irregulares, 'data/verbos-irregulares.json'));
   }
+  if (otros['data/toefl.json'] !== undefined) errores.push(...validarToefl(otros['data/toefl.json'], 'data/toefl.json'));
   if (otros['data/explorar.json'] !== undefined) errores.push(...validarExplorar(otros['data/explorar.json'], 'data/explorar.json'));
   if (otros['data/frases.json'] !== undefined) errores.push(...validarFrases(otros['data/frases.json'], 'data/frases.json'));
   const consejos = otros['data/gramatica.json'];

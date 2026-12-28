@@ -5,7 +5,7 @@ import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 import {
   revisarAsincronia, revisarPackage, revisarRutas, revisarPrecache, extraerPrecache,
-  validarLectura, validarVerbosIrregulares, validarVerbosRegulares, revisarMazos, validarGramatica, revisarEnlacesLecturas, validarFrases, validarExplorar, revisarHtmlInseguro, verificarProyecto, contarPalabras
+  validarLectura, validarVerbosIrregulares, validarVerbosRegulares, revisarMazos, validarGramatica, revisarEnlacesLecturas, validarFrases, validarExplorar, revisarHtmlInseguro, validarToefl, verificarProyecto, contarPalabras
 } from '../tools/verificar.js';
 
 const aqui = path.dirname(fileURLToPath(import.meta.url));
@@ -272,4 +272,31 @@ test('HTML inseguro: se detecta y el texto normal pasa', () => {
   assert.ok(errores[2].includes('document.write'));
   assert.ok(errores[0].startsWith('js/x.js:1'));
   assert.deepEqual(revisarHtmlInseguro('js/x.js', 'el.textContent = texto; // crear() nunca usa inner' + 'HTML'), []);
+});
+
+const toeflValido = () => ({
+  completar: [{ id: 'c1', titulo: 'T', texto: 'First sentence is whole. ' + Array.from({ length: 8 }, (_, i) => `[word${'s'.repeat(i)}x]`).join(' ').replace(/\d/g, '') + '.' }],
+  construir: [{ id: 'b1', contexto: 'Hi?', palabras: ['I', 'am', 'fine'], final: '.', explicacion: 'E', alternativas: [['am', 'I', 'fine']] }],
+  escuchar: [{ id: 'l1', audio: 'Hi.', opciones: ['a1', 'b1', 'c1', 'd1'], correcta: 0, explicacion: 'E' }],
+  repetir: [{ id: 'r1', titulo: 'T', situacion: 'S', frases: Array.from({ length: 7 }, (_, i) => ({ en: 'go '.repeat(i + 1).trim() + '.', es: 'x' })) }],
+  diaria: [{ id: 'd1', formato: 'aviso', titulo: 'T', texto: ['The shop opens at nine.'], preguntas: [1, 2].map((n) => ({ id: 'q' + n, pregunta: 'When?', opciones: ['9', '10', '11', '12'], correcta: 0, explicacion: 'E', evidencia: 'opens at nine' })) }]
+});
+
+test('toefl: datos válidos pasan', () => {
+  assert.deepEqual(validarToefl(toeflValido()), []);
+});
+
+test('toefl: huecos, primera oración, alternativas, opciones, frases que crecen y evidencia', () => {
+  const d = toeflValido();
+  d.completar[0].texto = 'First [sentence] has a gap. [ab] [cd].';
+  d.construir[0].alternativas = [['I', 'am', 'good']];
+  d.escuchar[0].opciones = ['a', 'a', 'b', 'c'];
+  d.repetir[0].frases[3].en = 'go.';
+  d.diaria[0].preguntas[0].evidencia = 'opens at ten';
+  d.diaria[0].preguntas[1].explicacion = 'Es la opción B.';
+  const errores = validarToefl(d);
+  ['de 8 a 12', 'primera oración', 'alternativa', 'opciones distintas', 'más corta', 'cita exacta', 'por letra']
+    .forEach((t) => assert.ok(errores.some((e) => e.includes(t)), t + '\n' + errores.join('\n')));
+  delete d.escuchar;
+  assert.ok(validarToefl(d).some((e) => e.includes('falta la tarea "escuchar"')));
 });

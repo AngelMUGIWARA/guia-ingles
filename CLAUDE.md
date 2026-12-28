@@ -98,4 +98,12 @@ Gramática por nivel (sección 3.1): en **A2+** no usar presente perfecto, voz p
 - RN-14: cada artículo muestra fuente, licencia y el aviso de nivel no controlado; el mini quiz dice "Generado automáticamente" y no guarda nada.
 - El verificador rechaza `.innerHTML`, `.outerHTML`, `.insertAdjacentHTML` y `document.write(` en `js/` y `sw.js`.
 
+## Progreso y práctica tipo TOEFL (Fase 8)
+
+- `js/logica/progreso.js` (pura, con pruebas): promedio por tipo de pregunta sobre **todas** las respuestas de todos los intentos; el tipo a practicar es el de menor % con al menos 3 respuestas. RN-07 usa solo el primer intento de cada lectura distinta del nivel. RN-13: se avisa cuando la actividad más vieja sin respaldar tiene 14 días o más; "Recordármelo en 3 días" guarda el ajuste `respaldoPospuesto`.
+- Hoy: plan de 3 pasos (repaso, lectura y, alternando por día, un consejo o una situación de frases) con minutos estimados. Un paso queda listo con la actividad del día: `tarjetas`, un intento con `fechaLocal` de hoy, `gramatica` o `frases`.
+- `actividad` tiene además los contadores `gramatica` (primera respuesta de cada ejercicio) y `toefl` (respuestas de la práctica). Ninguno cuenta para la racha (RN-12).
+- `data/toefl.json`: contenido propio (nunca preguntas de ETS) para `completar` (párrafo con 8 a 12 `[palabras]`, primera oración completa), `construir` (`contexto`, `palabras`, `final`, `alternativas`), `escuchar` (`audio`, 4 `opciones`, `correcta`), `repetir` (7 frases `en`/`es` que crecen) y `diaria` (`formato`, `texto` en líneas, preguntas con `evidencia` exacta). El verificador lo revisa.
+- Los resultados se suman en el ajuste `practicaToefl` (`{ tarea: { aciertos, total } }`). La práctica no crea tarjetas ni cuenta para el nivel, y la app no calcula un puntaje TOEFL.
+
 Las tarjetas de quiz tienen id `quiz:<lecturaId>:<preguntaId>` y leen la pregunta del JSON al mostrarse: corregir una pregunta corrige también su tarjeta. No cambies el id de una pregunta publicada.

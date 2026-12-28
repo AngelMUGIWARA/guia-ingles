@@ -4,7 +4,7 @@
 import { crear, agregar, volver, reemplazar } from './comun.js';
 import { enlace } from '../router.js';
 import { cargarGramatica } from '../contenido.js';
-import { registrarErrorGramatica } from '../estudio.js';
+import { registrarErrorGramatica, registrarGramatica } from '../estudio.js';
 import { bloquearRecarga, desbloquearRecarga } from '../actualizacion.js';
 import { crearSesion, responderEnSesion, actualDeSesion, sesionTerminada } from '../logica/srs.js';
 import { crearEjercicio } from './ejercicio-gramatica.js';
@@ -163,6 +163,7 @@ export const vistaEjercicios = {
           const r = responderEnSesion(sesion, acierto);
           sesion = r.sesion;
           if (r.primera) {
+            registrarGramatica().catch((e) => console.error('No se guardó la actividad', e));
             if (acierto) primerasBien += 1;
             else {
               falladas.push(ej.id);

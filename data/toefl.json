@@ -1,0 +1,770 @@
+{
+  "completar": [
+    {
+      "id": "c01",
+      "titulo": "Sleep",
+      "texto": "Sleep is important for every part of the body. While we [sleep], the brain [sorts] the information [from] the day. This [helps] us remember [new] things. People [who] do not sleep [enough] often [feel] tired [and] have problems [paying] attention."
+    },
+    {
+      "id": "c02",
+      "titulo": "Honey bees",
+      "texto": "Honey bees live together in large groups called colonies. Each [colony] has one queen, [and] her main job is to [lay] eggs. The worker bees [collect] food from flowers [and] make honey. [They] also keep the hive [clean] and safe. Without [bees], many [plants] could [not] produce fruit."
+    },
+    {
+      "id": "c03",
+      "titulo": "Recycling",
+      "texto": "Recycling turns old things into new products. For [example], old paper [can] become new boxes, [and] glass bottles can [be] melted and used [again]. Recycling saves [energy] because factories [need] less raw material. [It] also reduces the [amount] of trash in [landfills]."
+    },
+    {
+      "id": "c04",
+      "titulo": "The Moon and the tides",
+      "texto": "The Moon affects the oceans on Earth. Its [gravity] pulls the [water] toward it, and [this] creates a bulge [called] a high tide. [Most] beaches have two [high] tides and two [low] tides [every] day. Fishermen [and] sailors need to [know] the times of the tides."
+    }
+  ],
+  "construir": [
+    {
+      "id": "b01",
+      "contexto": "I can't find the meeting room.",
+      "palabras": [
+        "Do",
+        "you",
+        "know",
+        "which",
+        "floor",
+        "it",
+        "is",
+        "on"
+      ],
+      "final": "?",
+      "explicacion": "Pregunta indirecta: después de «Do you know which floor» va sujeto y verbo (it is), no «is it»."
+    },
+    {
+      "id": "b02",
+      "contexto": "Why are you late today?",
+      "palabras": [
+        "The",
+        "bus",
+        "did",
+        "not",
+        "arrive",
+        "on",
+        "time"
+      ],
+      "final": ".",
+      "explicacion": "Negación en pasado: did not + verbo en forma base (arrive, no arrived)."
+    },
+    {
+      "id": "b03",
+      "contexto": "What did the professor say about the exam?",
+      "palabras": [
+        "She",
+        "told",
+        "us",
+        "to",
+        "study",
+        "the",
+        "last",
+        "two",
+        "chapters"
+      ],
+      "final": ".",
+      "explicacion": "Tell + persona + to + verbo: «told us to study». El número va antes del sustantivo: «the last two chapters»."
+    },
+    {
+      "id": "b04",
+      "contexto": "Have you finished the report?",
+      "palabras": [
+        "I",
+        "have",
+        "not",
+        "finished",
+        "it",
+        "yet"
+      ],
+      "final": ".",
+      "explicacion": "En negaciones con presente perfecto, yet suele ir al final.",
+      "alternativas": [
+        [
+          "I",
+          "have",
+          "not",
+          "yet",
+          "finished",
+          "it"
+        ]
+      ]
+    },
+    {
+      "id": "b05",
+      "contexto": "Where should I put these boxes?",
+      "palabras": [
+        "Could",
+        "you",
+        "leave",
+        "them",
+        "next",
+        "to",
+        "the",
+        "door"
+      ],
+      "final": "?",
+      "explicacion": "Petición amable: Could you + verbo base. «Next to» va junto: «next to the door»."
+    },
+    {
+      "id": "b06",
+      "contexto": "The library is very quiet today.",
+      "palabras": [
+        "Most",
+        "students",
+        "are",
+        "studying",
+        "at",
+        "home",
+        "this",
+        "week"
+      ],
+      "final": ".",
+      "explicacion": "Presente continuo para algo temporal: are studying. La expresión de tiempo puede ir al principio o al final.",
+      "alternativas": [
+        [
+          "this",
+          "week",
+          "most",
+          "students",
+          "are",
+          "studying",
+          "at",
+          "home"
+        ]
+      ]
+    },
+    {
+      "id": "b07",
+      "contexto": "Is the new cafeteria open?",
+      "palabras": [
+        "It",
+        "opens",
+        "next",
+        "Monday",
+        "at",
+        "eight"
+      ],
+      "final": ".",
+      "explicacion": "Presente simple para un horario fijo: «It opens». Hora y día pueden ir en cualquier orden.",
+      "alternativas": [
+        [
+          "It",
+          "opens",
+          "at",
+          "eight",
+          "next",
+          "Monday"
+        ]
+      ]
+    },
+    {
+      "id": "b08",
+      "contexto": "Can you help me with this experiment?",
+      "palabras": [
+        "I",
+        "am",
+        "sorry,",
+        "but",
+        "I",
+        "am",
+        "busy",
+        "right",
+        "now"
+      ],
+      "final": ".",
+      "explicacion": "«I am sorry, but…» introduce una negativa amable. «Right now» puede ir al final o antes del sujeto.",
+      "alternativas": [
+        [
+          "I",
+          "am",
+          "sorry,",
+          "but",
+          "right",
+          "now",
+          "I",
+          "am",
+          "busy"
+        ]
+      ]
+    },
+    {
+      "id": "b09",
+      "contexto": "How was your trip to the mountains?",
+      "palabras": [
+        "It",
+        "was",
+        "more",
+        "beautiful",
+        "than",
+        "I",
+        "expected"
+      ],
+      "final": ".",
+      "explicacion": "Comparativo con adjetivos largos: more + adjetivo + than."
+    },
+    {
+      "id": "b10",
+      "contexto": "Do you know when the lab closes?",
+      "palabras": [
+        "I",
+        "think",
+        "it",
+        "closes",
+        "at",
+        "six",
+        "on",
+        "Fridays"
+      ],
+      "final": ".",
+      "explicacion": "Después de «I think» va una oración normal: sujeto + verbo (it closes).",
+      "alternativas": [
+        [
+          "I",
+          "think",
+          "on",
+          "Fridays",
+          "it",
+          "closes",
+          "at",
+          "six"
+        ]
+      ]
+    }
+  ],
+  "escuchar": [
+    {
+      "id": "l01",
+      "audio": "Excuse me, do you know where the bookstore is?",
+      "opciones": [
+        "Yes, it's next to the cafeteria.",
+        "I bought three books there.",
+        "The store closes on Sunday.",
+        "No, I don't read much."
+      ],
+      "correcta": 0,
+      "explicacion": "Te preguntan dónde está la librería: la respuesta da un lugar. Las demás repiten palabras (book, store) sin contestar."
+    },
+    {
+      "id": "l02",
+      "audio": "Would you like to join our study group tonight?",
+      "opciones": [
+        "I'd love to. What time does it start?",
+        "We studied all night.",
+        "The group has five members.",
+        "Yes, I joined it last year."
+      ],
+      "correcta": 0,
+      "explicacion": "Es una invitación: se acepta o se rechaza. «Joined it last year» está en pasado y no responde a hoy."
+    },
+    {
+      "id": "l03",
+      "audio": "I missed the lecture this morning.",
+      "opciones": [
+        "Don't worry, you can borrow my notes.",
+        "The lecture was in room 12.",
+        "Yes, the morning was sunny.",
+        "I'm glad you liked it."
+      ],
+      "correcta": 0,
+      "explicacion": "La persona tiene un problema: lo natural es ofrecer ayuda."
+    },
+    {
+      "id": "l04",
+      "audio": "How long does it take to get to the airport?",
+      "opciones": [
+        "About forty minutes by taxi.",
+        "It takes off at nine.",
+        "I got there last week.",
+        "The airport is very big."
+      ],
+      "correcta": 0,
+      "explicacion": "«How long» pregunta por tiempo: la respuesta da una duración."
+    },
+    {
+      "id": "l05",
+      "audio": "Why didn't you answer my email?",
+      "opciones": [
+        "Sorry, I didn't see it until now.",
+        "I sent it on Monday.",
+        "Because it's a long address.",
+        "Yes, I answered the phone."
+      ],
+      "correcta": 0,
+      "explicacion": "«Why» pide una razón, y quien no contestó se disculpa y explica."
+    },
+    {
+      "id": "l06",
+      "audio": "The printer isn't working again.",
+      "opciones": [
+        "Let's call the technician.",
+        "I printed it again.",
+        "It works at the office.",
+        "It's printing in color."
+      ],
+      "correcta": 0,
+      "explicacion": "Te cuentan un problema: la respuesta propone una solución."
+    },
+    {
+      "id": "l07",
+      "audio": "Could you turn down the music, please?",
+      "opciones": [
+        "Oh, sorry. Is this better?",
+        "I turned left at the corner.",
+        "The music was by a famous band.",
+        "Please, it's my pleasure."
+      ],
+      "correcta": 0,
+      "explicacion": "«Turn down» es bajar el volumen. Se responde haciéndolo y preguntando si así está bien."
+    },
+    {
+      "id": "l08",
+      "audio": "What did you think of the movie?",
+      "opciones": [
+        "It was a little too long for me.",
+        "I think it starts at seven.",
+        "We watched it on Saturday.",
+        "I didn't know it was a movie."
+      ],
+      "correcta": 0,
+      "explicacion": "Piden una opinión: la respuesta da una opinión. «I think it starts» repite think con otro sentido."
+    },
+    {
+      "id": "l09",
+      "audio": "Are you going to take the bus or walk?",
+      "opciones": [
+        "I'll walk. It's a nice day.",
+        "Yes, I am.",
+        "The bus was very full.",
+        "I walked to school as a child."
+      ],
+      "correcta": 0,
+      "explicacion": "Una pregunta con «or» no se contesta con sí o no: se elige una de las dos."
+    },
+    {
+      "id": "l10",
+      "audio": "Is it okay if I sit here?",
+      "opciones": [
+        "Sure, nobody is using that seat.",
+        "Yes, I sat there yesterday.",
+        "It's okay, thank you.",
+        "The seat is made of wood."
+      ],
+      "correcta": 0,
+      "explicacion": "Piden permiso: se da y, si se puede, se explica por qué no hay problema."
+    }
+  ],
+  "repetir": [
+    {
+      "id": "r01",
+      "titulo": "Primer día en el campus",
+      "situacion": "Una guía te muestra la universidad. Escucha cada frase y repítela igual.",
+      "frases": [
+        {
+          "en": "Welcome to the campus.",
+          "es": "Bienvenidos al campus."
+        },
+        {
+          "en": "The library is on your left.",
+          "es": "La biblioteca está a su izquierda."
+        },
+        {
+          "en": "You need your student card to enter.",
+          "es": "Necesitan su credencial de estudiante para entrar."
+        },
+        {
+          "en": "The cafeteria opens at seven in the morning.",
+          "es": "La cafetería abre a las siete de la mañana."
+        },
+        {
+          "en": "Science classes are in the building next to the parking lot.",
+          "es": "Las clases de ciencias están en el edificio junto al estacionamiento."
+        },
+        {
+          "en": "If you get lost, ask anyone wearing a blue shirt for help.",
+          "es": "Si se pierden, pidan ayuda a cualquiera con camisa azul."
+        },
+        {
+          "en": "Before you leave today, please pick up your schedule at the main office.",
+          "es": "Antes de irse hoy, por favor recojan su horario en la oficina principal."
+        }
+      ]
+    },
+    {
+      "id": "r02",
+      "titulo": "Reglas del laboratorio",
+      "situacion": "Un compañero te explica cómo trabajar en el laboratorio. Escucha cada frase y repítela igual.",
+      "frases": [
+        {
+          "en": "Please wash your hands.",
+          "es": "Por favor lávate las manos."
+        },
+        {
+          "en": "Always wear your safety glasses.",
+          "es": "Usa siempre tus lentes de seguridad."
+        },
+        {
+          "en": "The gloves are in the second drawer.",
+          "es": "Los guantes están en el segundo cajón."
+        },
+        {
+          "en": "Write the date on every sample you collect.",
+          "es": "Escribe la fecha en cada muestra que tomes."
+        },
+        {
+          "en": "Turn off the equipment when you finish your experiment.",
+          "es": "Apaga el equipo cuando termines tu experimento."
+        },
+        {
+          "en": "Put used materials in the red container, not in the trash.",
+          "es": "Pon los materiales usados en el contenedor rojo, no en la basura."
+        },
+        {
+          "en": "If something breaks, tell the teacher immediately so nobody gets hurt.",
+          "es": "Si algo se rompe, avísale al maestro de inmediato para que nadie se lastime."
+        }
+      ]
+    }
+  ],
+  "diaria": [
+    {
+      "id": "d01",
+      "formato": "aviso",
+      "titulo": "Library Hours Change",
+      "texto": [
+        "Starting Monday, March 3, the Central Library will close at 8:00 p.m. instead of 10:00 p.m. on weekdays. Weekend hours will not change.",
+        "The study rooms on the second floor must be booked online at least one day in advance.",
+        "Students can still return books at any time using the drop box next to the main entrance."
+      ],
+      "preguntas": [
+        {
+          "id": "q1",
+          "tipo": "detalle",
+          "pregunta": "What time will the library close on weekdays starting March 3?",
+          "opciones": [
+            "8:00 p.m.",
+            "10:00 p.m.",
+            "It will not close",
+            "It depends on the weekend"
+          ],
+          "correcta": 0,
+          "explicacion": "El aviso dice que entre semana cerrará a las 8 en lugar de las 10.",
+          "evidencia": "the Central Library will close at 8:00 p.m. instead of 10:00 p.m. on weekdays."
+        },
+        {
+          "id": "q2",
+          "tipo": "detalle",
+          "pregunta": "What must students do to use a study room?",
+          "opciones": [
+            "Book it online the day before or earlier",
+            "Ask at the main entrance",
+            "Arrive before 8:00 p.m.",
+            "Use the drop box"
+          ],
+          "correcta": 0,
+          "explicacion": "Las salas se reservan en línea con al menos un día de anticipación.",
+          "evidencia": "The study rooms on the second floor must be booked online at least one day in advance."
+        },
+        {
+          "id": "q3",
+          "tipo": "inferencia",
+          "pregunta": "What can a student do at 11:00 p.m. on a Tuesday?",
+          "opciones": [
+            "Return a book",
+            "Study on the second floor",
+            "Borrow a new book",
+            "Book a room at the front desk"
+          ],
+          "correcta": 0,
+          "explicacion": "A esa hora la biblioteca está cerrada, pero el buzón recibe libros a cualquier hora.",
+          "evidencia": "Students can still return books at any time using the drop box next to the main entrance."
+        }
+      ]
+    },
+    {
+      "id": "d02",
+      "formato": "correo",
+      "titulo": "Tomorrow's meeting",
+      "encabezado": "From: Laura Méndez · To: Project team",
+      "texto": [
+        "Hi everyone,",
+        "I'm sorry, but I need to move tomorrow's meeting from 10:00 a.m. to 2:00 p.m. The client called this morning and can only join in the afternoon. We will meet in Room B, not in my office, because we expect more people.",
+        "Please bring the latest version of the budget. If you can't come at the new time, send me your updates by noon.",
+        "Thanks,",
+        "Laura"
+      ],
+      "preguntas": [
+        {
+          "id": "q1",
+          "tipo": "idea_principal",
+          "pregunta": "Why did Laura write this email?",
+          "opciones": [
+            "To change the time of a meeting",
+            "To cancel the project",
+            "To introduce a new client",
+            "To ask for a bigger office"
+          ],
+          "correcta": 0,
+          "explicacion": "Todo el correo gira en torno al cambio de hora de la reunión; lo demás son detalles.",
+          "evidencia": "I need to move tomorrow's meeting from 10:00 a.m. to 2:00 p.m."
+        },
+        {
+          "id": "q2",
+          "tipo": "detalle",
+          "pregunta": "Why will the meeting be in Room B?",
+          "opciones": [
+            "More people are expected",
+            "Laura's office is closed",
+            "The client prefers Room B",
+            "Room B has the budget"
+          ],
+          "correcta": 0,
+          "explicacion": "Cambian de sala porque esperan a más gente.",
+          "evidencia": "We will meet in Room B, not in my office, because we expect more people."
+        },
+        {
+          "id": "q3",
+          "tipo": "inferencia",
+          "pregunta": "What should a team member with a doctor's appointment at 2:00 p.m. do?",
+          "opciones": [
+            "Send Laura their updates before noon",
+            "Go to Laura's office at 10:00 a.m.",
+            "Call the client in the morning",
+            "Bring the budget to Room B at 2:00 p.m."
+          ],
+          "correcta": 0,
+          "explicacion": "Quien no pueda ir a la nueva hora debe mandar sus avances antes del mediodía.",
+          "evidencia": "If you can't come at the new time, send me your updates by noon."
+        }
+      ]
+    },
+    {
+      "id": "d03",
+      "formato": "mensaje",
+      "titulo": "Lost notebook",
+      "texto": [
+        "Ana (5:42 p.m.): Hey! Are you still at the lab?",
+        "Tom (5:44 p.m.): Yes, but I'm leaving in 10 minutes. Why?",
+        "Ana (5:45 p.m.): I think I left my blue notebook on the table near the window. Can you check?",
+        "Tom (5:47 p.m.): Found it! I'll give it to you in class tomorrow.",
+        "Ana (5:48 p.m.): Thank you!! I need it for the quiz in the morning, so can you bring it early?"
+      ],
+      "preguntas": [
+        {
+          "id": "q1",
+          "tipo": "detalle",
+          "pregunta": "What did Ana leave at the lab?",
+          "opciones": [
+            "A notebook",
+            "A blue jacket",
+            "Her phone",
+            "Her quiz"
+          ],
+          "correcta": 0,
+          "explicacion": "Ana dice que dejó su cuaderno azul en la mesa.",
+          "evidencia": "I think I left my blue notebook on the table near the window."
+        },
+        {
+          "id": "q2",
+          "tipo": "inferencia",
+          "pregunta": "What will Tom probably do tomorrow?",
+          "opciones": [
+            "Arrive early to give Ana the notebook",
+            "Stay at the lab all morning",
+            "Take the quiz for Ana",
+            "Look for the notebook again"
+          ],
+          "correcta": 0,
+          "explicacion": "Ana le pide que lo lleve temprano porque tiene examen en la mañana.",
+          "evidencia": "I need it for the quiz in the morning, so can you bring it early?"
+        },
+        {
+          "id": "q3",
+          "tipo": "vocabulario",
+          "pregunta": "In Tom's message, \"Found it!\" means that he…",
+          "opciones": [
+            "saw the notebook",
+            "is still looking for it",
+            "lost his notebook too",
+            "bought a new notebook"
+          ],
+          "correcta": 0,
+          "explicacion": "«Found it!» es «¡Lo encontré!»: ya tiene el cuaderno.",
+          "evidencia": "Found it! I'll give it to you in class tomorrow."
+        }
+      ]
+    },
+    {
+      "id": "d04",
+      "formato": "aviso",
+      "titulo": "Water Service Interruption",
+      "texto": [
+        "Dear residents:",
+        "The water will be turned off on Thursday from 9:00 a.m. to 1:00 p.m. while workers repair a pipe in the basement. Please fill a few bottles with water the night before.",
+        "The elevator will work normally, but the laundry room will be closed all day on Thursday. We apologize for the inconvenience.",
+        "Building Management"
+      ],
+      "preguntas": [
+        {
+          "id": "q1",
+          "tipo": "detalle",
+          "pregunta": "Why will the water be turned off?",
+          "opciones": [
+            "Workers will repair a pipe",
+            "The elevator is broken",
+            "The laundry room is new",
+            "Residents used too much water"
+          ],
+          "correcta": 0,
+          "explicacion": "Cortan el agua mientras reparan una tubería del sótano.",
+          "evidencia": "while workers repair a pipe in the basement."
+        },
+        {
+          "id": "q2",
+          "tipo": "inferencia",
+          "pregunta": "What are residents asked to do?",
+          "opciones": [
+            "Save some water on Wednesday night",
+            "Use the elevator less",
+            "Leave the building on Thursday",
+            "Call the workers"
+          ],
+          "correcta": 0,
+          "explicacion": "Piden llenar botellas la noche anterior al jueves, es decir, el miércoles.",
+          "evidencia": "Please fill a few bottles with water the night before."
+        },
+        {
+          "id": "q3",
+          "tipo": "inferencia",
+          "pregunta": "When can residents use the laundry room again?",
+          "opciones": [
+            "On Friday",
+            "On Thursday after 1:00 p.m.",
+            "On Thursday morning",
+            "Never again"
+          ],
+          "correcta": 0,
+          "explicacion": "La lavandería cierra todo el jueves, aunque el agua vuelva a la 1.",
+          "evidencia": "the laundry room will be closed all day on Thursday."
+        }
+      ]
+    },
+    {
+      "id": "d05",
+      "formato": "correo",
+      "titulo": "Your registration",
+      "encabezado": "From: Student Services · To: Carlos Ruiz",
+      "texto": [
+        "Dear Carlos,",
+        "Thank you for registering for Introduction to Biology. Classes begin on September 8.",
+        "Your registration is not complete yet: we have not received your payment. Please pay before September 1, or your place will go to a student on the waiting list.",
+        "You can pay online or at the Student Services office, which is open from 9:00 a.m. to 5:00 p.m., Monday to Friday.",
+        "Best regards,",
+        "Student Services"
+      ],
+      "preguntas": [
+        {
+          "id": "q1",
+          "tipo": "idea_principal",
+          "pregunta": "What is the main purpose of the email?",
+          "opciones": [
+            "To remind Carlos to pay for a course",
+            "To tell Carlos that the class is full",
+            "To describe the biology program",
+            "To announce new office hours"
+          ],
+          "correcta": 0,
+          "explicacion": "El correo existe porque falta el pago; el resto explica cómo y cuándo pagar.",
+          "evidencia": "Your registration is not complete yet: we have not received your payment."
+        },
+        {
+          "id": "q2",
+          "tipo": "detalle",
+          "pregunta": "What will happen if Carlos does not pay by September 1?",
+          "opciones": [
+            "He will lose his place in the class",
+            "He will pay a higher price",
+            "Classes will begin later",
+            "He will have to register again online"
+          ],
+          "correcta": 0,
+          "explicacion": "Su lugar pasará a alguien de la lista de espera.",
+          "evidencia": "or your place will go to a student on the waiting list."
+        },
+        {
+          "id": "q3",
+          "tipo": "inferencia",
+          "pregunta": "When can Carlos pay in person?",
+          "opciones": [
+            "On a Tuesday at 10:00 a.m.",
+            "On a Saturday morning",
+            "On a Monday at 7:00 p.m.",
+            "Only on September 8"
+          ],
+          "correcta": 0,
+          "explicacion": "La oficina abre de lunes a viernes de 9 a 5; solo el martes a las 10 cae en ese horario.",
+          "evidencia": "open from 9:00 a.m. to 5:00 p.m., Monday to Friday."
+        }
+      ]
+    },
+    {
+      "id": "d06",
+      "formato": "anuncio",
+      "titulo": "Apartment for Rent",
+      "texto": [
+        "FOR RENT: Small apartment, 10 minutes from the university on foot.",
+        "One bedroom, a kitchen, and a bathroom with a shower. Furniture included.",
+        "$650 per month. Internet and water are included, but electricity is not. No pets.",
+        "Available from August 1. Call Mrs. Park after 6:00 p.m. at 555-0142."
+      ],
+      "preguntas": [
+        {
+          "id": "q1",
+          "tipo": "detalle",
+          "pregunta": "What is NOT included in the rent?",
+          "opciones": [
+            "Electricity",
+            "Internet",
+            "Water",
+            "Furniture"
+          ],
+          "correcta": 0,
+          "explicacion": "El anuncio dice que la electricidad no está incluida.",
+          "evidencia": "Internet and water are included, but electricity is not."
+        },
+        {
+          "id": "q2",
+          "tipo": "inferencia",
+          "pregunta": "Who probably can NOT rent this apartment?",
+          "opciones": [
+            "A student with a dog",
+            "A student who walks to class",
+            "A person without furniture",
+            "A person who needs internet"
+          ],
+          "correcta": 0,
+          "explicacion": "No se aceptan mascotas, así que alguien con perro no puede rentarlo.",
+          "evidencia": "No pets."
+        },
+        {
+          "id": "q3",
+          "tipo": "inferencia",
+          "pregunta": "When is the best time to call Mrs. Park?",
+          "opciones": [
+            "In the evening",
+            "Early in the morning",
+            "At lunchtime",
+            "Only on August 1"
+          ],
+          "correcta": 0,
+          "explicacion": "Hay que llamar después de las 6 de la tarde, es decir, en la noche.",
+          "evidencia": "Call Mrs. Park after 6:00 p.m. at 555-0142."
+        }
+      ]
+    }
+  ]
+}

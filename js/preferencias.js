@@ -14,7 +14,8 @@ export const POR_DEFECTO = {
   velocidadVoz: 0.9,
   tamanoTexto: 'normal',
   tema: 'auto',
-  ultimoRespaldo: null
+  ultimoRespaldo: null,
+  respaldoPospuesto: null
 };
 
 const ESPEJO_LOCAL = { tema: 'guia-ingles-tema', tamanoTexto: 'guia-ingles-texto' };

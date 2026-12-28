@@ -149,8 +149,8 @@ const ordenar = (ej, alResponder, aleatorio) => {
 
   return {
     elemento: crear('div', {},
-      crear('p', { clase: 'nota' }, 'Ordena las palabras para decir:'),
-      crear('p', { clase: 'traduccion' }, ej.traduccion),
+      crear('p', { clase: 'nota' }, ej.instruccion || 'Ordena las palabras para decir:'),
+      ej.traduccion ? crear('p', { clase: 'traduccion' }, ej.traduccion) : null,
       respuesta,
       banco,
       crear('div', { clase: 'acciones' }, revisar, borrar),
