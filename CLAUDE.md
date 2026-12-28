@@ -108,3 +108,9 @@ Gramática por nivel (sección 3.1): en **A2+** no usar presente perfecto, voz p
 - Los resultados se suman en el ajuste `practicaToefl` (`{ tarea: { aciertos, total } }`). La práctica no crea tarjetas ni cuenta para el nivel, y la app no calcula un puntaje TOEFL.
 
 Las tarjetas de quiz tienen id `quiz:<lecturaId>:<preguntaId>` y leen la pregunta del JSON al mostrarse: corregir una pregunta corrige también su tarjeta. No cambies el id de una pregunta publicada.
+
+## Contenido completo (Fase 9)
+
+- Hay 36 lecturas (12 por tema; 4 por nivel en cada tema), 20 consejos, 178 irregulares (mazos 1 y 2 de 60), 120 regulares y 12 situaciones de 10 frases. Las pruebas fijan estos números: al agregar contenido, actualízalas.
+- Antes de publicar contenido: `node tools/verificar.js`, `node --test` y `node tools/revisar-lecturas.js` (avisos de gramática A2+ y de respuestas que se delatan por el largo).
+- `tests/verbos.test.js` comprueba el sonido de -ed por la escritura; si un verbo se pronuncia distinto de como se escribe (close, use), agrégalo a `EXCEPCIONES`.

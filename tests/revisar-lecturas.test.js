@@ -36,3 +36,9 @@ test('revisar-lecturas: correcta delatora, opciones repetidas y "all of the abov
 test('ninguna lectura delata su respuesta correcta por el largo', () => {
   lecturas.forEach((l) => l.preguntas.forEach((p) => assert.equal(correctaDelatora(p), false, `${l.id} ${p.id}`)));
 });
+
+test('36 lecturas: 4 por nivel en cada tema (sección 3)', () => {
+  assert.equal(lecturas.length, 36);
+  ['ciencia', 'cuentos', 'medio_ambiente'].forEach((tema) => ['A2+', 'B1', 'B1+'].forEach((nivel) =>
+    assert.equal(lecturas.filter((l) => l.tema === tema && l.nivel === nivel).length, 4, `${tema} ${nivel}`)));
+});
