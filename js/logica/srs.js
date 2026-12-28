@@ -62,7 +62,14 @@ export const registrarError = (existente, id, tipo, hoy, datos) => {
 };
 
 const porVencimiento = (a, b) => (a.proximoRepaso < b.proximoRepaso ? -1 : a.proximoRepaso > b.proximoRepaso ? 1 : a.caja - b.caja);
-const porCreacion = (a, b) => ((a.creada || '') < (b.creada || '') ? -1 : (a.creada || '') > (b.creada || '') ? 1 : 0);
+// Mismo día de creación: manda datos.orden (los verbos de un mazo entran del más usado al menos usado).
+const ordenDe = (t) => (t.datos && Number.isFinite(t.datos.orden) ? t.datos.orden : Infinity);
+const porCreacion = (a, b) => {
+  if ((a.creada || '') !== (b.creada || '')) return (a.creada || '') < (b.creada || '') ? -1 : 1;
+  const oa = ordenDe(a);
+  const ob = ordenDe(b);
+  return oa === ob ? 0 : oa < ob ? -1 : 1;
+};
 
 // RN-06: tarjetas para la sesión de hoy. Primero los repasos vencidos
 // (los más atrasados antes), después las nuevas hasta el límite del día.

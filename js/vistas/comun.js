@@ -25,6 +25,12 @@ export const agregar = (contenedor, ...hijos) => {
   return contenedor;
 };
 
+// Como contenedor.replaceChildren(), pero ignora null, undefined y false.
+export const reemplazar = (contenedor, ...hijos) => {
+  contenedor.replaceChildren();
+  return agregar(contenedor, ...hijos);
+};
+
 // Tarjeta para un módulo que llega en una fase posterior.
 export const proximamente = (titulo, descripcion, fase) => crear('section', { clase: 'tarjeta' },
   crear('h2', {}, titulo),

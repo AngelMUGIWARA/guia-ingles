@@ -5,7 +5,7 @@ import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 import {
   revisarAsincronia, revisarPackage, revisarRutas, revisarPrecache, extraerPrecache,
-  validarLectura, validarVerbosIrregulares, verificarProyecto, contarPalabras
+  validarLectura, validarVerbosIrregulares, validarVerbosRegulares, revisarMazos, verificarProyecto, contarPalabras
 } from '../tools/verificar.js';
 
 const aqui = path.dirname(fileURLToPath(import.meta.url));
@@ -120,12 +120,54 @@ test('detecta explicaciones que nombran la opción por letra', () => {
   assert.ok(validarLectura(l).some((e) => e.includes('letra')));
 });
 
+const verboValido = (cambios) => Object.assign({
+  base: 'get', pasado: ['got'], participio: ['got', 'gotten'], patron: 'ABB',
+  significado: 'obtener', ejemplo: 'I got your email yesterday.', mazo: 0
+}, cambios);
+
+test('verbos irregulares: un verbo completo pasa', () => {
+  assert.deepEqual(validarVerbosIrregulares([verboValido()]), []);
+});
+
 test('verbos irregulares: detecta repetidos y patrones inválidos', () => {
   const verbos = [
-    { base: 'get', pasado: ['got'], participio: ['got', 'gotten'], patron: 'ABB' },
-    { base: 'get', pasado: ['got'], participio: ['got'], patron: 'ABB' },
-    { base: 'cut', pasado: [], participio: ['cut'], patron: 'XYZ' }
+    verboValido(),
+    verboValido(),
+    verboValido({ base: 'cut', pasado: [], participio: ['cut'], patron: 'XYZ', ejemplo: 'I cut it.' })
   ];
   const errores = validarVerbosIrregulares(verbos);
-  assert.equal(errores.length, 3);
+  assert.equal(errores.length, 3, errores.join('\n'));
+});
+
+test('verbos irregulares: patrón incoherente, ejemplo sin pasado, mazo y comparación', () => {
+  const errores = validarVerbosIrregulares([
+    verboValido({ patron: 'ABC' }),
+    verboValido({ base: 'go', pasado: ['went'], participio: ['gone'], patron: 'ABC', ejemplo: 'I go to school.' }),
+    verboValido({ base: 'see', pasado: ['saw'], participio: ['seen'], patron: 'ABC', ejemplo: 'I saw it yesterday.', mazo: 3 }),
+    verboValido({ base: 'buy', pasado: ['bought'], participio: ['bought'], patron: 'ABB', ejemplo: 'I bought it.', comparaCon: 'purchase' })
+  ], 'v.json', [{ base: 'work' }]);
+  assert.ok(errores.some((e) => e.includes('get') && e.includes('ABB')));
+  assert.ok(errores.some((e) => e.includes('go') && e.includes('ejemplo')));
+  assert.ok(errores.some((e) => e.includes('see') && e.includes('mazo')));
+  assert.ok(errores.some((e) => e.includes('purchase')));
+});
+
+test('verbos irregulares: cada mazo debe tener 60 verbos', () => {
+  const errores = revisarMazos([verboValido({ mazo: 1 })]);
+  assert.equal(errores.length, 2, 'mazo 1 con 1 y mazo 2 con 0');
+  assert.ok(errores.some((e) => e.includes('mazo 1') && e.includes('60')));
+});
+
+test('verbos regulares: sonido, regla y ejemplo', () => {
+  assert.deepEqual(validarVerbosRegulares([
+    { base: 'study', pasado: 'studied', sonido: 'd', regla: 'y_ied', significado: 'estudiar', ejemplo: 'She studied a lot.' }
+  ]), []);
+  const errores = validarVerbosRegulares([
+    { base: 'stop', pasado: 'stoped', sonido: 't', regla: 'doble', significado: 'parar', ejemplo: 'It stoped.' },
+    { base: 'want', pasado: 'wanted', sonido: 'x', regla: 'ed', significado: 'querer', ejemplo: 'I want it.' }
+  ], 'r.json', [{ base: 'want' }]);
+  assert.ok(errores.some((e) => e.includes('stopped')));
+  assert.ok(errores.some((e) => e.includes('sonido')));
+  assert.ok(errores.some((e) => e.includes('"wanted"')));
+  assert.ok(errores.some((e) => e.includes('irregulares')));
 });

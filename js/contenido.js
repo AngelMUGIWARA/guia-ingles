@@ -19,6 +19,12 @@ const cargarJson = (ruta) => {
 
 export const cargarIndice = () => cargarJson('./data/lecturas/indice.json');
 
+// Verbos irregulares y regulares, en una sola promesa.
+export const cargarVerbos = () => Promise.all([
+  cargarJson('./data/verbos-irregulares.json'),
+  cargarJson('./data/verbos-regulares.json')
+]).then(([irregulares, regulares]) => ({ irregulares, regulares }));
+
 export const cargarLectura = (id) => {
   if (!/^[a-z0-9-]+$/.test(id)) return Promise.reject(new Error('Lectura no válida'));
   return cargarJson(`./data/lecturas/${id}.json`);

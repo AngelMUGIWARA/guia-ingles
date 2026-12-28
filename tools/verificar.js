@@ -12,6 +12,7 @@ import fs from 'node:fs';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { generarIndice } from './indice.js';
+import { patronDe, pasadoRegular, formaEnEjemplo, SONIDOS_ED, REGLAS_ESCRITURA, PATRONES as PATRONES_VERBOS } from '../js/logica/verbos.js';
 
 // Las palabras se arman por partes para que el verificador no se detecte a sí mismo.
 const PROHIBIDAS = ['as' + 'ync', 'aw' + 'ait'];
@@ -33,7 +34,9 @@ export const NIVELES = {
 export const TEMAS = ['ciencia', 'cuentos', 'medio_ambiente'];
 export const TIPOS_PREGUNTA = ['idea_principal', 'detalle', 'vocabulario', 'inferencia', 'referencia', 'gramatica'];
 export const TIPOS_OBLIGATORIOS = ['idea_principal', 'inferencia', 'gramatica'];
-export const PATRONES = ['AAA', 'ABB', 'ABA', 'ABC'];
+export const PATRONES = Object.keys(PATRONES_VERBOS); // AAA, ABB, ABA, ABC y AAB (beat)
+export const VERBOS_POR_MAZO = 60;
+export const MAZOS = [0, 1, 2]; // 0 = lista de consulta
 
 // ---------- utilidades ----------
 
@@ -292,11 +295,12 @@ export const validarLectura = (lectura, nombre = 'lectura') => {
   return errores;
 };
 
-export const validarVerbosIrregulares = (verbos, nombre = 'verbos-irregulares.json') => {
+export const validarVerbosIrregulares = (verbos, nombre = 'verbos-irregulares.json', regulares = null) => {
   if (!Array.isArray(verbos)) return [`${nombre}: debe ser una lista`];
   const errores = [];
   const bases = new Set();
   const listaValida = (v) => Array.isArray(v) && v.length > 0 && v.every(esTextoNoVacio);
+  const basesRegulares = regulares ? new Set(regulares.map((r) => r && r.base)) : null;
   verbos.forEach((v, i) => {
     const donde = `${nombre}: ${v && v.base ? v.base : '#' + (i + 1)}`;
     if (!v || !esTextoNoVacio(v.base)) {
@@ -305,9 +309,57 @@ export const validarVerbosIrregulares = (verbos, nombre = 'verbos-irregulares.js
     }
     if (bases.has(v.base)) errores.push(`${nombre}: verbo repetido "${v.base}"`);
     bases.add(v.base);
-    if (!listaValida(v.pasado)) errores.push(`${donde}: "pasado" debe ser una lista no vacía`);
-    if (!listaValida(v.participio)) errores.push(`${donde}: "participio" debe ser una lista no vacía`);
+    const pasadoOk = listaValida(v.pasado);
+    const participioOk = listaValida(v.participio);
+    if (!pasadoOk) errores.push(`${donde}: "pasado" debe ser una lista no vacía`);
+    if (!participioOk) errores.push(`${donde}: "participio" debe ser una lista no vacía`);
+    if (pasadoOk && new Set(v.pasado).size !== v.pasado.length) errores.push(`${donde}: "pasado" tiene formas repetidas`);
+    if (participioOk && new Set(v.participio).size !== v.participio.length) errores.push(`${donde}: "participio" tiene formas repetidas`);
     if (!PATRONES.includes(v.patron)) errores.push(`${donde}: patrón "${v.patron}" no válido`);
+    else if (pasadoOk && participioOk && patronDe(v.base, v.pasado[0], v.participio[0]) !== v.patron) {
+      errores.push(`${donde}: el patrón debe ser ${patronDe(v.base, v.pasado[0], v.participio[0])} según la primera forma de cada lista`);
+    }
+    if (!esTextoNoVacio(v.significado)) errores.push(`${donde}: falta "significado"`);
+    if (!esTextoNoVacio(v.ejemplo)) errores.push(`${donde}: falta "ejemplo"`);
+    else if (pasadoOk && !formaEnEjemplo(v)) errores.push(`${donde}: el ejemplo debe usar una forma del pasado`);
+    if (!MAZOS.includes(v.mazo)) errores.push(`${donde}: "mazo" debe ser 1, 2 o 0 (consulta)`);
+    if (v.comparaCon !== undefined && basesRegulares && !basesRegulares.has(v.comparaCon)) {
+      errores.push(`${donde}: comparaCon "${v.comparaCon}" no está en verbos-regulares.json`);
+    }
+    if (v.distractores !== undefined && pasadoOk) {
+      if (!listaValida(v.distractores) || v.distractores.length < 3) errores.push(`${donde}: "distractores" necesita al menos 3 formas`);
+      else if (v.distractores.some((d) => d.toLowerCase() === formaEnEjemplo(v))) errores.push(`${donde}: un distractor es la respuesta correcta`);
+    }
+  });
+  return errores;
+};
+
+// Mazo 1: los 60 más usados; mazo 2: los 60 siguientes (PLAN.md, Fase 4).
+export const revisarMazos = (verbos, nombre = 'verbos-irregulares.json') => MAZOS.filter((m) => m > 0)
+  .map((m) => [m, verbos.filter((v) => v && v.mazo === m).length])
+  .filter(([, n]) => n !== VERBOS_POR_MAZO)
+  .map(([m, n]) => `${nombre}: el mazo ${m} tiene ${n} verbos (deben ser ${VERBOS_POR_MAZO})`);
+
+export const validarVerbosRegulares = (verbos, nombre = 'verbos-regulares.json', irregulares = null) => {
+  if (!Array.isArray(verbos)) return [`${nombre}: debe ser una lista`];
+  const errores = [];
+  const bases = new Set();
+  const basesIrregulares = irregulares ? new Set(irregulares.map((v) => v && v.base)) : new Set();
+  verbos.forEach((v, i) => {
+    const donde = `${nombre}: ${v && v.base ? v.base : '#' + (i + 1)}`;
+    if (!v || !esTextoNoVacio(v.base)) {
+      errores.push(`${donde}: falta "base"`);
+      return;
+    }
+    if (bases.has(v.base)) errores.push(`${nombre}: verbo repetido "${v.base}"`);
+    if (basesIrregulares.has(v.base)) errores.push(`${donde}: también está en verbos-irregulares.json`);
+    bases.add(v.base);
+    if (!Object.keys(SONIDOS_ED).includes(v.sonido)) errores.push(`${donde}: "sonido" debe ser t, d o id`);
+    if (!Object.keys(REGLAS_ESCRITURA).includes(v.regla)) errores.push(`${donde}: regla "${v.regla}" no válida`);
+    else if (v.pasado !== pasadoRegular(v.base, v.regla)) errores.push(`${donde}: con la regla "${v.regla}" el pasado es ${pasadoRegular(v.base, v.regla)}`);
+    if (!esTextoNoVacio(v.significado)) errores.push(`${donde}: falta "significado"`);
+    if (!esTextoNoVacio(v.ejemplo)) errores.push(`${donde}: falta "ejemplo"`);
+    else if (!(v.ejemplo.toLowerCase().match(/[a-z]+/g) || []).includes(v.pasado)) errores.push(`${donde}: el ejemplo debe usar "${v.pasado}"`);
   });
   return errores;
 };
@@ -341,12 +393,22 @@ export const revisarContenido = (archivos, leer) => {
       }
     });
 
+  const otros = {};
   archivos
     .filter((a) => a.startsWith('data/') && a.endsWith('.json') && !a.startsWith('data/lecturas/'))
     .forEach((ruta) => {
       const r = parsear(ruta);
-      if (r.ok && ruta === 'data/verbos-irregulares.json') errores.push(...validarVerbosIrregulares(r.valor, ruta));
+      if (r.ok) otros[ruta] = r.valor;
     });
+  const irregulares = otros['data/verbos-irregulares.json'];
+  const regulares = otros['data/verbos-regulares.json'];
+  if (irregulares !== undefined) {
+    errores.push(...validarVerbosIrregulares(irregulares, 'data/verbos-irregulares.json', Array.isArray(regulares) ? regulares : null));
+    if (Array.isArray(irregulares)) errores.push(...revisarMazos(irregulares, 'data/verbos-irregulares.json'));
+  }
+  if (regulares !== undefined) {
+    errores.push(...validarVerbosRegulares(regulares, 'data/verbos-regulares.json', Array.isArray(irregulares) ? irregulares : null));
+  }
   if (archivos.includes('data/lecturas/indice.json')) {
     const r = parsear('data/lecturas/indice.json');
     if (r.ok) errores.push(...revisarIndice(r.valor, lecturasLeidas));

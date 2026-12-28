@@ -63,4 +63,15 @@ Cada archivo nuevo en `js/`, `css/`, `icons/` o `data/` debe agregarse a `PRECAC
 
 Gramática por nivel (sección 3.1): en **A2+** no usar presente perfecto, voz pasiva (tampoco "is called"), condicionales ni oraciones de relativo (who/which/that). Las palabras del glosario deben aparecer en el texto; también marcan sus formas derivadas ("current" marca "currents").
 
+## Verbos (Fase 4)
+
+- `data/verbos-irregulares.json`: formas tomadas de `english-verbs-irregular` (ver `CREDITOS.md`); lo demás es propio. `mazo`: 1 (60 más usados), 2 (60 siguientes) o 0 (lista de consulta). El orden del archivo es el orden de uso: las tarjetas nuevas de un mazo entran en ese orden (`datos.orden`).
+- La primera forma de `pasado` y de `participio` define el `patron` (AAA, ABB, ABA, ABC o AAB, solo *beat*); el verificador lo comprueba.
+- Cada `ejemplo` está en pasado simple **con marcador de tiempo** (yesterday, last week, in 2015…): así, en "elegir la forma", *makes* o *think* no son también correctas. Si los distractores automáticos fallan, el verbo lleva `distractores` propios.
+- Campos opcionales: `comparaCon` (debe existir en `verbos-regulares.json`), `nota`, `pronunciacion` y `audio` (lo que dice la voz: el pasado de *read* se lee "red").
+- `data/verbos-regulares.json`: `sonido` (`t`, `d`, `id`) y `regla` (`ed`, `d`, `y_ied`, `y_ed`, `doble`); el verificador comprueba que `pasado` siga la regla.
+- `js/logica/verbos.js` es pura: RN-10 (`revisarFormas`), RN-09 (`estaDominado`), búsqueda y distractores. Tarjetas `verbo:<base>`, tipo `verbo`; en el repaso se escriben las dos formas y solo un acierto completo marca `escritaBien`.
+- La práctica de la pestaña Verbos no guarda nada; solo el repaso mueve tarjetas.
+- Usa `reemplazar()` de `comun.js` en vez de `replaceChildren()` cuando algún hijo pueda ser `null`.
+
 Las tarjetas de quiz tienen id `quiz:<lecturaId>:<preguntaId>` y leen la pregunta del JSON al mostrarse: corregir una pregunta corrige también su tarjeta. No cambies el id de una pregunta publicada.

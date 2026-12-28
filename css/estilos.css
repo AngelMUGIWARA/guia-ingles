@@ -581,7 +581,7 @@ input[type="range"] {
   cursor: pointer;
 }
 
-.boton-audio {
+.parrafo > .boton-audio {
   position: absolute;
   top: 0;
   right: 0;
@@ -850,4 +850,211 @@ a.boton {
 /* El foco se mueve aquí por código, para lectores de pantalla; no necesita contorno. */
 .marcador:focus {
   outline: none;
+}
+
+/* ---------- Verbos ---------- */
+
+.buscador-verbos {
+  margin-bottom: 1rem;
+}
+
+.etiqueta-campo {
+  display: block;
+  margin-bottom: 0.375rem;
+  font-weight: 600;
+}
+
+.buscador-verbos input,
+.campo-forma input {
+  width: 100%;
+  min-height: var(--toque);
+  padding: 0.5rem 0.75rem;
+  border: 1px solid var(--borde);
+  border-radius: 12px;
+  background: var(--superficie);
+  color: var(--texto);
+  font: inherit;
+  font-size: 1.0625rem;
+}
+
+.item-verbo .item-titulo {
+  font-size: 1rem;
+}
+
+.etiqueta-patron {
+  font-family: ui-monospace, "SFMono-Regular", Consolas, monospace;
+  font-weight: 700;
+  letter-spacing: 0.05em;
+}
+
+.etiqueta-dominado {
+  background: var(--acento);
+  color: var(--acento-texto);
+}
+
+.tarjeta-mazo h3 {
+  font-size: 1.0625rem;
+}
+
+.lista-patrones {
+  margin: 0 0 1rem;
+  padding: 0;
+  list-style: none;
+  display: grid;
+  gap: 0.5rem;
+}
+
+.cabecera-verbo {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.cabecera-verbo h2,
+.tarjeta .verbo-pregunta {
+  font-size: 1.75rem;
+  margin: 0;
+}
+
+.significado {
+  margin: 0.25rem 0 0.75rem;
+  color: var(--suave);
+}
+
+.tabla-formas {
+  width: 100%;
+  border-collapse: collapse;
+  margin: 0.5rem 0;
+}
+
+.tabla-formas th,
+.tabla-formas td {
+  padding: 0.25rem 0.25rem;
+  border-bottom: 1px solid var(--borde);
+  text-align: left;
+}
+
+.tabla-formas th {
+  width: 6.5rem;
+  font-weight: normal;
+  color: var(--suave);
+}
+
+.forma {
+  font-size: 1.125rem;
+  font-weight: 600;
+}
+
+.ipa {
+  font-weight: normal;
+  color: var(--suave);
+}
+
+.celda-audio {
+  width: var(--toque);
+}
+
+.nota-verbo {
+  padding: 0.5rem 0.75rem;
+  border-radius: 10px;
+  background: var(--aviso-fondo);
+  color: var(--aviso);
+}
+
+.ejemplo {
+  font-style: italic;
+}
+
+.ejemplo .boton-audio {
+  vertical-align: middle;
+  font-style: normal;
+}
+
+.comparacion {
+  margin-top: 1rem;
+  padding-top: 0.75rem;
+  border-top: 1px solid var(--borde);
+}
+
+.comparacion h3 {
+  font-size: 1rem;
+}
+
+.columnas-comparacion {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 0.75rem;
+}
+
+.columna-comparacion {
+  padding: 0.75rem;
+  border-radius: 12px;
+  background: var(--superficie-2);
+}
+
+.columna-comparacion h4 {
+  margin: 0 0 0.25rem;
+  font-size: 0.875rem;
+  color: var(--suave);
+}
+
+.columna-comparacion .forma {
+  margin: 0;
+}
+
+.ejercicio-escribir {
+  display: grid;
+  gap: 0.75rem;
+}
+
+.campo-forma {
+  display: grid;
+  gap: 0.25rem;
+}
+
+.campo-bien input {
+  border: 2px solid var(--exito);
+}
+
+.campo-mal input {
+  border: 2px solid var(--peligro);
+}
+
+.forma-completa {
+  font-size: 1.125rem;
+  font-weight: 600;
+}
+
+.oracion-hueco {
+  font-size: 1.125rem;
+}
+
+.lista-regulares,
+.lista-reglas,
+.lista-falladas {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.item-regular {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 0.5rem;
+  padding: 0.5rem 0;
+  border-bottom: 1px solid var(--borde);
+}
+
+.item-regular .ejemplo {
+  margin: 0.25rem 0 0;
+}
+
+.lista-reglas li,
+.lista-falladas li {
+  padding: 0.375rem 0;
+}
+
+.opcion-patron {
+  display: grid;
 }

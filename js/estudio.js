@@ -4,7 +4,8 @@
 import { transaccion, obtener, guardar, obtenerTodos, pedirPersistencia } from './db-helper.js';
 import { fechaLocal } from './logica/fechas.js';
 import { calificar, idTarjetaDePregunta } from './logica/quiz.js';
-import { registrarError, responder, esNueva } from './logica/srs.js';
+import { registrarError, responder, esNueva, nuevaTarjeta } from './logica/srs.js';
+import { idTarjetaDeVerbo } from './logica/verbos.js';
 
 // ---------- borradores (RN-11) ----------
 
@@ -111,6 +112,32 @@ export const registrarRepaso = (tarjeta, acierto, opciones) => {
     return valor;
   });
 };
+
+// ---------- verbos (RN-09) ----------
+
+// Agrega al repaso los verbos que todavía no tienen tarjeta, en el orden dado
+// (el de la lista, por uso). Las que ya existen no se tocan. Resuelve con cuántas se crearon.
+export const agregarVerbosAlRepaso = (verbos) => {
+  const hoy = fechaLocal();
+  return transaccion(['tarjetas'], 'readwrite', (tx, r) => {
+    const tarjetas = tx.objectStore('tarjetas');
+    r.valor = 0;
+    verbos.forEach((v) => {
+      const id = idTarjetaDeVerbo(v.base);
+      const req = tarjetas.get(id);
+      req.onsuccess = () => {
+        if (req.result) return;
+        tarjetas.put(nuevaTarjeta(id, 'verbo', hoy, { base: v.base, orden: v.orden }));
+        r.valor += 1;
+      };
+    });
+  });
+};
+
+// Tarjetas de verbos por base: Map('buy' → tarjeta).
+export const tarjetasDeVerbos = () => obtenerTodos('tarjetas').then((todas) => new Map(
+  todas.filter((t) => t.tipo === 'verbo' && t.datos && t.datos.base).map((t) => [t.datos.base, t])
+));
 
 // Todo lo que necesita la pantalla Hoy, en una sola lectura.
 export const datosDeHoy = () => transaccion(['tarjetas', 'actividad', 'intentos', 'borradores'], 'readonly', (tx, r) => {

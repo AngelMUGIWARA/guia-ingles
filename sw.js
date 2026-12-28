@@ -3,7 +3,7 @@
 // Sube VERSION en cada cambio publicado: así se descarga un precaché nuevo
 // y la app muestra "Hay una actualización".
 
-const VERSION = '0.3.0';
+const VERSION = '0.4.0';
 const PREFIJO = 'guia-ingles-';
 const CACHE_SHELL = PREFIJO + 'shell-' + VERSION;
 const CACHE_API = PREFIJO + 'api';
@@ -28,6 +28,7 @@ const PRECACHE = [
   './js/logica/formato-respaldo.js',
   './js/logica/quiz.js',
   './js/logica/texto.js',
+  './js/logica/verbos.js',
   './js/vistas/comun.js',
   './js/vistas/hoy.js',
   './js/vistas/lecturas.js',
@@ -35,6 +36,8 @@ const PRECACHE = [
   './js/vistas/quiz.js',
   './js/vistas/repaso.js',
   './js/vistas/verbos.js',
+  './js/vistas/tarjeta-verbo.js',
+  './js/vistas/practica-verbos.js',
   './js/vistas/practica.js',
   './js/vistas/gramatica.js',
   './js/vistas/frases.js',
@@ -46,6 +49,8 @@ const PRECACHE = [
   './icons/icon-512.png',
   './icons/icon-512-maskable.png',
   './icons/apple-touch-icon.png',
+  './data/verbos-irregulares.json',
+  './data/verbos-regulares.json',
   './data/lecturas/indice.json',
   './data/lecturas/sci-01.json',
   './data/lecturas/sci-02.json',

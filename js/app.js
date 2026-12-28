@@ -8,7 +8,8 @@ import { vista as hoy } from './vistas/hoy.js';
 import { vista as lecturas, vistaLectura } from './vistas/lecturas.js';
 import { vista as quiz } from './vistas/quiz.js';
 import { vista as repaso } from './vistas/repaso.js';
-import { vista as verbos } from './vistas/verbos.js';
+import { vista as verbos, vistaLista as listaVerbos, vistaRegulares, vistaVerbo } from './vistas/verbos.js';
+import { vista as practicaVerbos } from './vistas/practica-verbos.js';
 import { vista as practica } from './vistas/practica.js';
 import { vista as gramatica } from './vistas/gramatica.js';
 import { vista as frases } from './vistas/frases.js';
@@ -26,6 +27,10 @@ export const RUTAS = [
   { patron: 'lecturas/:id', vista: vistaLectura },
   { patron: 'lecturas/:id/quiz', vista: quiz },
   { patron: 'verbos', vista: verbos },
+  { patron: 'verbos/lista/:grupo', vista: listaVerbos },
+  { patron: 'verbos/regulares', vista: vistaRegulares },
+  { patron: 'verbos/v/:base', vista: vistaVerbo },
+  { patron: 'verbos/practicar/:modo/:grupo', vista: practicaVerbos },
   { patron: 'practica', vista: practica },
   { patron: 'practica/gramatica', vista: gramatica },
   { patron: 'practica/frases', vista: frases },

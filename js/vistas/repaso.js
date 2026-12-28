@@ -4,12 +4,13 @@
 
 import { crear, agregar, volver } from './comun.js';
 import { datosDeHoy, registrarRepaso } from '../estudio.js';
-import { cargarLectura } from '../contenido.js';
+import { cargarLectura, cargarVerbos } from '../contenido.js';
 import { cargarAjustes } from '../preferencias.js';
 import { armarSesion, crearSesion, responderEnSesion, actualDeSesion, sesionTerminada } from '../logica/srs.js';
 import { leerIdTarjeta, ordenMezclado, generador, nuevaSemilla } from '../logica/quiz.js';
 import { fechaLocal } from '../logica/fechas.js';
 import { enlace } from '../router.js';
+import { ejercicioEscribir } from './tarjeta-verbo.js';
 
 // Cada tipo de tarjeta sabe cargar su contenido. Las fases siguientes agregan más tipos.
 const CARGADORES = {
@@ -20,7 +21,28 @@ const CARGADORES = {
       const pregunta = lectura.preguntas.find((p) => p.id === ids.preguntaId);
       return pregunta ? { lectura, pregunta } : null;
     }).catch(() => null);
+  },
+  // Tarjeta verbo:<base>. El verbo se lee del JSON al mostrarse.
+  verbo: (tarjeta) => {
+    const base = tarjeta.datos && tarjeta.datos.base;
+    if (!base) return Promise.resolve(null);
+    return cargarVerbos()
+      .then(({ irregulares }) => {
+        const verbo = irregulares.find((v) => v.base === base);
+        return verbo ? { verbo } : null;
+      })
+      .catch(() => null);
   }
+};
+
+// RN-09: solo cuenta como escrita bien si se escribieron las dos formas.
+const pintarTarjetaVerbo = (zona, { verbo }, alResponder) => {
+  const ejercicio = ejercicioEscribir(verbo, alResponder);
+  zona.replaceChildren(
+    crear('p', { clase: 'nota' }, crear('a', { href: enlace('verbos', 'v', verbo.base) }, 'Verbo irregular')),
+    ejercicio.elemento
+  );
+  ejercicio.enfocar();
 };
 
 const pintarTarjetaQuiz = (zona, { lectura, pregunta }, alResponder) => {
@@ -72,8 +94,10 @@ export const vista = {
           volver('#/hoy', 'Hoy'),
           crear('section', { clase: 'tarjeta' },
             crear('h2', {}, 'No tienes repasos pendientes'),
-            crear('p', {}, 'Cuando falles una pregunta, aparecerá aquí para repasarla en los días siguientes.'),
-            crear('div', { clase: 'acciones' }, crear('a', { href: '#/lecturas', clase: 'boton' }, 'Ir a lecturas'))
+            crear('p', {}, 'Cuando falles una pregunta o agregues verbos al repaso, aparecerán aquí en los días siguientes.'),
+            crear('div', { clase: 'acciones' },
+              crear('a', { href: '#/lecturas', clase: 'boton' }, 'Ir a lecturas'),
+              crear('a', { href: '#/verbos', clase: 'boton boton-secundario' }, 'Ir a verbos'))
           )
         );
         return;
@@ -120,13 +144,14 @@ export const vista = {
             mostrarActual();
             return;
           }
-          pintarTarjetaQuiz(zona, contenido, (acierto) => {
+          const pintar = tarjeta.tipo === 'verbo' ? pintarTarjetaVerbo : pintarTarjetaQuiz;
+          pintar(zona, contenido, (acierto, opciones) => {
             const r = responderEnSesion(sesion, acierto);
             sesion = r.sesion;
             if (r.primera) {
               respondidas += 1;
               if (acierto) primerasBien += 1;
-              registrarRepaso(tarjeta, acierto)
+              registrarRepaso(tarjeta, acierto, opciones)
                 .then((actualizada) => tarjetas.set(id, actualizada))
                 .catch((e) => console.error('No se guardó el repaso', e));
             }
