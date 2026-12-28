@@ -1,7 +1,9 @@
 import { crear, menu, agregar } from './comun.js';
 import { crearTarjetaInstalacion } from '../instalacion.js';
 import { datosDeHoy } from '../estudio.js';
-import { cargarIndice, TEMAS } from '../contenido.js';
+import { cargarIndice, cargarFrases, TEMAS } from '../contenido.js';
+import { tarjetaFrase } from './frases.js';
+import { todasLasFrases, fraseDelDia } from '../logica/frases.js';
 import { cargarAjustes } from '../preferencias.js';
 import { armarSesion, esNueva } from '../logica/srs.js';
 import { sugerirLectura, resumenPorLectura } from '../logica/quiz.js';
@@ -58,6 +60,18 @@ const tarjetaRepaso = (sesion) => {
   );
 };
 
+// Frase del día: la misma todo el día local.
+const seccionFraseDelDia = (situaciones, hoy) => {
+  const frase = fraseDelDia(todasLasFrases(situaciones), hoy);
+  if (!frase) return null;
+  const situacion = situaciones.find((s) => s.id === frase.situacion);
+  return crear('section', { clase: 'frase-del-dia' },
+    crear('h2', { clase: 'subtitulo' }, 'Frase del día'),
+    tarjetaFrase(frase),
+    crear('p', { clase: 'nota' }, 'De ', crear('a', { href: enlace('practica', 'frases', frase.situacion) }, situacion.titulo))
+  );
+};
+
 const tarjetaLectura = (sugerida, resumen) => {
   if (!sugerida) return null;
   const previo = resumen[sugerida.id];
@@ -88,7 +102,7 @@ export const vista = {
       ])
     );
 
-    Promise.all([datosDeHoy(), cargarIndice(), cargarAjustes()]).then(([datos, indice, ajustes]) => {
+    Promise.all([datosDeHoy(), cargarIndice(), cargarAjustes(), cargarFrases().catch(() => [])]).then(([datos, indice, ajustes, situaciones]) => {
       if (!activa) return;
       const hoy = fechaLocal();
       const actividadHoy = datos.actividad.find((a) => a.fecha === hoy) || {};
@@ -103,7 +117,8 @@ export const vista = {
           : null,
         tarjetaQuizAMedias(datos.borradores, indice),
         tarjetaRepaso(sesion),
-        tarjetaLectura(sugerirLectura(indice, intentos), resumenPorLectura(intentos))
+        tarjetaLectura(sugerirLectura(indice, intentos), resumenPorLectura(intentos)),
+        seccionFraseDelDia(situaciones, hoy)
       );
     }).catch((error) => {
       console.error(error);

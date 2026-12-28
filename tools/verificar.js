@@ -13,6 +13,7 @@ import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { generarIndice } from './indice.js';
 import { TIPOS_EJERCICIO, HUECO, FINALES } from '../js/logica/gramatica.js';
+import { TONOS, MAX_PALABRAS_ORDENAR, partirFrase, vecesClave } from '../js/logica/frases.js';
 import { patronDe, pasadoRegular, formaEnEjemplo, SONIDOS_ED, REGLAS_ESCRITURA, PATRONES as PATRONES_VERBOS } from '../js/logica/verbos.js';
 
 // Las palabras se arman por partes para que el verificador no se detecte a sí mismo.
@@ -466,6 +467,59 @@ export const revisarEnlacesLecturas = (lecturas, consejos, irregulares) => {
   return errores;
 };
 
+// ---------- frases de trabajo ----------
+
+export const FRASES_POR_SITUACION = 10; // sección 3.4
+
+export const validarFrases = (situaciones, nombre = 'frases.json') => {
+  if (!Array.isArray(situaciones)) return [`${nombre}: debe ser una lista`];
+  const errores = [];
+  const idsSituacion = new Set();
+  const idsFrase = new Set();
+  const respuestas = new Map();
+  situaciones.forEach((s, i) => {
+    const donde = `${nombre}: ${s && s.id ? s.id : '#' + (i + 1)}`;
+    if (!s || !/^[a-z]+$/.test(s.id || '')) {
+      errores.push(`${donde}: el id debe ser una palabra en minúsculas`);
+      return;
+    }
+    if (s.id === 'favoritas' || s.id === 'todas') errores.push(`${donde}: "${s.id}" está reservado`);
+    if (idsSituacion.has(s.id)) errores.push(`${donde}: id repetido`);
+    idsSituacion.add(s.id);
+    if (!esTextoNoVacio(s.titulo)) errores.push(`${donde}: falta "titulo"`);
+    if (!esTextoNoVacio(s.descripcion)) errores.push(`${donde}: falta "descripcion"`);
+    if (!Array.isArray(s.frases) || s.frases.length !== FRASES_POR_SITUACION) {
+      errores.push(`${donde}: necesita ${FRASES_POR_SITUACION} frases`);
+      return;
+    }
+    s.frases.forEach((f, j) => {
+      const dondeF = `${donde} ${f && f.id ? f.id : '#' + (j + 1)}`;
+      const e = (msg) => errores.push(`${dondeF}: ${msg}`);
+      if (!f || !esTextoNoVacio(f.id)) {
+        errores.push(`${dondeF}: falta "id"`);
+        return;
+      }
+      if (idsFrase.has(f.id)) e('id repetido (debe ser único en todo el archivo)');
+      idsFrase.add(f.id);
+      ['en', 'es', 'cuando', 'respuesta', 'clave'].forEach((campo) => { if (!esTextoNoVacio(f[campo])) e(`falta "${campo}"`); });
+      if (!Object.keys(TONOS).includes(f.tono)) e(`tono "${f.tono}" no válido (formal, neutral o informal)`);
+      if (esTextoNoVacio(f.en)) {
+        if (!/[.?!]$/.test(f.en)) e('"en" debe terminar en . ? o !');
+        const n = partirFrase(f.en).palabras.length;
+        if (n < 2 || n > MAX_PALABRAS_ORDENAR) e(`"en" tiene ${n} palabras; para ordenarla debe tener de 2 a ${MAX_PALABRAS_ORDENAR}`);
+        if (esTextoNoVacio(f.clave) && vecesClave(f.en, f.clave) !== 1) e(`la clave "${f.clave}" debe aparecer una sola vez, como palabra completa`);
+      }
+      if (!Array.isArray(f.distractores) || f.distractores.length !== 2 || !f.distractores.every(esTextoNoVacio)) e('necesita 2 "distractores"');
+      else if (f.distractores.includes(f.respuesta)) e('un distractor es igual a la respuesta');
+      if (esTextoNoVacio(f.respuesta)) {
+        if (respuestas.has(f.respuesta)) e(`la respuesta repite la de ${respuestas.get(f.respuesta)}`);
+        respuestas.set(f.respuesta, f.id);
+      }
+    });
+  });
+  return errores;
+};
+
 // Revisa todos los JSON de data/. leer(ruta) devuelve el texto de un archivo.
 export const revisarContenido = (archivos, leer) => {
   const errores = [];
@@ -508,6 +562,7 @@ export const revisarContenido = (archivos, leer) => {
     errores.push(...validarVerbosIrregulares(irregulares, 'data/verbos-irregulares.json', Array.isArray(regulares) ? regulares : null));
     if (Array.isArray(irregulares)) errores.push(...revisarMazos(irregulares, 'data/verbos-irregulares.json'));
   }
+  if (otros['data/frases.json'] !== undefined) errores.push(...validarFrases(otros['data/frases.json'], 'data/frases.json'));
   const consejos = otros['data/gramatica.json'];
   if (consejos !== undefined) errores.push(...validarGramatica(consejos, 'data/gramatica.json'));
   errores.push(...revisarEnlacesLecturas(lecturasLeidas,

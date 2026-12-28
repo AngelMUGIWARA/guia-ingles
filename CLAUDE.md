@@ -81,4 +81,11 @@ Gramática por nivel (sección 3.1): en **A2+** no usar presente perfecto, voz p
 - Un ejercicio fallado crea la tarjeta `gramatica:<consejo>:<ejercicio>` (RN-04). No cambies el id de un ejercicio publicado.
 - Una pregunta de gramática de una lectura puede llevar `"consejo": "g03"` o `"verbo": "give"`; al fallarla, el resultado enlaza ahí. El verificador comprueba que existan.
 
+## Frases de trabajo (Fase 6)
+
+- `data/frases.json`: situaciones (`id` en minúsculas; `favoritas` y `todas` están reservados) con 10 frases cada una. Ids de frase únicos en todo el archivo (`p01`, `r01`…): las favoritas los guardan en el ajuste `frasesFavoritas`.
+- Cada frase: `en` (termina en . ? o !, de 2 a 12 palabras para poder ordenarla), `es`, `tono` (`formal`, `neutral`, `informal`), `cuando`, `respuesta` (única en el archivo), 2 `distractores` (respuestas que no vienen al caso) y `clave` (palabra que aparece una sola vez en `en`; es el hueco de "completar").
+- Los modos ordenar, completar y diálogo convierten la frase en un ejercicio de gramática (`js/logica/frases.js`) y usan `ejercicio-gramatica.js`. "Escuchar y repetir" es autoevaluado.
+- Cada primera respuesta de una sesión suma 1 a `actividad.frases`. Las frases no crean tarjetas y no cuentan para la racha (RN-12).
+
 Las tarjetas de quiz tienen id `quiz:<lecturaId>:<preguntaId>` y leen la pregunta del JSON al mostrarse: corregir una pregunta corrige también su tarjeta. No cambies el id de una pregunta publicada.

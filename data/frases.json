@@ -1,0 +1,270 @@
+[
+  {
+    "id": "presentarse",
+    "titulo": "Saludar y presentarse",
+    "descripcion": "Para el primer día, para conocer a alguien y para presentar a otros.",
+    "frases": [
+      {
+        "id": "p01", "en": "Nice to meet you.", "es": "Mucho gusto.", "tono": "neutral",
+        "cuando": "Después de que alguien se presenta.", "clave": "meet",
+        "respuesta": "Nice to meet you too.",
+        "distractores": ["Yes, I finished it yesterday.", "It's on the second floor."]
+      },
+      {
+        "id": "p02", "en": "Let me introduce myself.", "es": "Permítanme presentarme.", "tono": "formal",
+        "cuando": "Al empezar a hablar frente a personas que no te conocen.", "clave": "introduce",
+        "respuesta": "Of course. We're happy to have you here.",
+        "distractores": ["No, it costs twenty dollars.", "I think it will rain later."]
+      },
+      {
+        "id": "p03", "en": "I work in the marketing department.", "es": "Trabajo en el departamento de marketing.", "tono": "neutral",
+        "cuando": "Para decir en qué área trabajas.", "clave": "department",
+        "respuesta": "Oh, then you must know Sarah!",
+        "distractores": ["Sorry, I can't hear you.", "Yes, please close the door."]
+      },
+      {
+        "id": "p04", "en": "I'm in charge of customer support.", "es": "Estoy a cargo de atención al cliente.", "tono": "neutral",
+        "cuando": "Para explicar tu responsabilidad principal.", "clave": "charge",
+        "respuesta": "Great, I'll send my questions to you then.",
+        "distractores": ["It was a very long movie.", "No, thanks. I already ate."]
+      },
+      {
+        "id": "p05", "en": "I've been with the company for three years.", "es": "Llevo tres años en la empresa.", "tono": "neutral",
+        "cuando": "Para decir cuánto tiempo llevas trabajando ahí.", "clave": "been",
+        "respuesta": "That's a long time! You must know everyone.",
+        "distractores": ["Turn left at the bank.", "I don't like coffee very much."]
+      },
+      {
+        "id": "p06", "en": "How long have you worked here?", "es": "¿Cuánto tiempo llevas trabajando aquí?", "tono": "neutral",
+        "cuando": "Para hacer plática con un compañero.", "clave": "long",
+        "respuesta": "About six months.",
+        "distractores": ["About six kilometers.", "Yes, I work here."]
+      },
+      {
+        "id": "p07", "en": "This is my colleague, David.", "es": "Él es mi colega, David.", "tono": "neutral",
+        "cuando": "Para presentar a otra persona.", "clave": "colleague",
+        "respuesta": "Hi David, it's a pleasure to meet you.",
+        "distractores": ["Hi David, see you yesterday.", "Thanks, I'll fix it now."]
+      },
+      {
+        "id": "p08", "en": "Good morning, everyone.", "es": "Buenos días a todos.", "tono": "neutral",
+        "cuando": "Al llegar a la oficina o al empezar una reunión temprano.", "clave": "everyone",
+        "respuesta": "Good morning! How was your weekend?",
+        "distractores": ["Good night, see you tomorrow.", "I'm sorry for your loss."]
+      },
+      {
+        "id": "p09", "en": "Feel free to contact me if you need anything.", "es": "Con confianza, escríbeme si necesitas algo.", "tono": "neutral",
+        "cuando": "Al terminar una presentación o un primer correo.", "clave": "contact",
+        "respuesta": "Thanks, that's very kind of you.",
+        "distractores": ["No, I didn't see the game.", "It's too expensive for me."]
+      },
+      {
+        "id": "p10", "en": "Hey, how's it going?", "es": "¿Qué tal? ¿Cómo va todo?", "tono": "informal",
+        "cuando": "Saludo casual con compañeros de confianza.", "clave": "going",
+        "respuesta": "Pretty good, thanks. And you?",
+        "distractores": ["I'm going to the bank.", "It's going by bus."]
+      }
+    ]
+  },
+  {
+    "id": "reuniones",
+    "titulo": "Reuniones",
+    "descripcion": "Para empezar, opinar, organizar temas y cerrar una reunión.",
+    "frases": [
+      {
+        "id": "r01", "en": "Let's get started.", "es": "Empecemos.", "tono": "neutral",
+        "cuando": "Para iniciar la reunión cuando ya llegaron todos.", "clave": "started",
+        "respuesta": "Sure, I'll share my screen.",
+        "distractores": ["See you next week.", "I started in 2019."]
+      },
+      {
+        "id": "r02", "en": "The purpose of this meeting is to plan the launch.", "es": "El objetivo de esta reunión es planear el lanzamiento.", "tono": "formal",
+        "cuando": "Al explicar para qué es la reunión.", "clave": "purpose",
+        "respuesta": "Great, I have a few ideas about the date.",
+        "distractores": ["I'm sorry, the store is closed.", "My brother is a doctor."]
+      },
+      {
+        "id": "r03", "en": "Can everyone hear me?", "es": "¿Todos me escuchan?", "tono": "neutral",
+        "cuando": "Al empezar a hablar en una videollamada.", "clave": "hear",
+        "respuesta": "Yes, we can hear you fine.",
+        "distractores": ["Yes, I can see the mountains.", "No, I don't have a car."]
+      },
+      {
+        "id": "r04", "en": "I'd like to add something.", "es": "Me gustaría agregar algo.", "tono": "formal",
+        "cuando": "Para pedir la palabra con amabilidad.", "clave": "add",
+        "respuesta": "Sure, what would you like to add?",
+        "distractores": ["Sure, two plus two is four.", "No, I'd like a coffee."]
+      },
+      {
+        "id": "r05", "en": "What do you think about this idea?", "es": "¿Qué opinas de esta idea?", "tono": "neutral",
+        "cuando": "Para pedir la opinión de alguien.", "clave": "think",
+        "respuesta": "I like it, but it might be expensive.",
+        "distractores": ["I think it's Tuesday.", "It's at the end of the hall."]
+      },
+      {
+        "id": "r06", "en": "I agree with you.", "es": "Estoy de acuerdo contigo.", "tono": "neutral",
+        "cuando": "Para apoyar lo que dijo otra persona.", "clave": "agree",
+        "respuesta": "Thanks, I'm glad we're on the same page.",
+        "distractores": ["You're welcome, it was nothing.", "I'm from Guadalajara."]
+      },
+      {
+        "id": "r07", "en": "I see your point, but I have a different idea.", "es": "Entiendo tu punto, pero tengo otra idea.", "tono": "formal",
+        "cuando": "Para no estar de acuerdo con amabilidad.", "clave": "point",
+        "respuesta": "Okay, tell us more about it.",
+        "distractores": ["Okay, the point is at the top.", "Yes, I see the bus."]
+      },
+      {
+        "id": "r08", "en": "Let's move on to the next topic.", "es": "Pasemos al siguiente tema.", "tono": "neutral",
+        "cuando": "Para cambiar de tema en la agenda.", "clave": "next",
+        "respuesta": "Sounds good. Next is the budget.",
+        "distractores": ["We moved to a new house last year.", "I'm fine, thank you."]
+      },
+      {
+        "id": "r09", "en": "Who is going to take care of this?", "es": "¿Quién se va a encargar de esto?", "tono": "neutral",
+        "cuando": "Para asignar una tarea.", "clave": "care",
+        "respuesta": "I can do it this week.",
+        "distractores": ["Take care, see you soon.", "It's my sister's dog."]
+      },
+      {
+        "id": "r10", "en": "Let's wrap up for today.", "es": "Terminemos por hoy.", "tono": "informal",
+        "cuando": "Para cerrar la reunión.", "clave": "wrap",
+        "respuesta": "Thanks, everyone. See you tomorrow.",
+        "distractores": ["I'll wrap the gift tonight.", "Good morning, nice to meet you."]
+      }
+    ]
+  },
+  {
+    "id": "aclaracion",
+    "titulo": "Pedir aclaración",
+    "descripcion": "Para cuando no escuchaste, no entendiste o quieres confirmar algo.",
+    "frases": [
+      {
+        "id": "a01", "en": "Sorry, could you repeat that?", "es": "Perdón, ¿podrías repetir eso?", "tono": "neutral",
+        "cuando": "Cuando no escuchaste o no entendiste.", "clave": "repeat",
+        "respuesta": "Sure. I said the meeting is at four.",
+        "distractores": ["Sure, I'll eat it later.", "No, I've never been there."]
+      },
+      {
+        "id": "a02", "en": "Could you speak a little more slowly, please?", "es": "¿Podrías hablar un poco más despacio, por favor?", "tono": "formal",
+        "cuando": "Cuando alguien habla muy rápido.", "clave": "slowly",
+        "respuesta": "Of course, sorry about that.",
+        "distractores": ["Yes, the train is very slow.", "I'd like the chicken, please."]
+      },
+      {
+        "id": "a03", "en": "What do you mean by that?", "es": "¿A qué te refieres con eso?", "tono": "neutral",
+        "cuando": "Cuando entendiste las palabras, pero no la idea.", "clave": "mean",
+        "respuesta": "I mean we need more time for testing.",
+        "distractores": ["It's a big brown dog.", "I'll be there by six."]
+      },
+      {
+        "id": "a04", "en": "Just to be clear, the deadline is Friday?", "es": "Para que quede claro, ¿la fecha límite es el viernes?", "tono": "neutral",
+        "cuando": "Para confirmar un dato importante.", "clave": "clear",
+        "respuesta": "Yes, that's right. Friday at noon.",
+        "distractores": ["Yes, the sky is very clear.", "No, I prefer tea."]
+      },
+      {
+        "id": "a05", "en": "Could you give me an example?", "es": "¿Me podrías dar un ejemplo?", "tono": "neutral",
+        "cuando": "Cuando una explicación es muy general.", "clave": "example",
+        "respuesta": "Sure. Imagine a client calls on a Sunday.",
+        "distractores": ["Sure, here is your change.", "I gave it to Maria yesterday."]
+      },
+      {
+        "id": "a06", "en": "How do you spell your last name?", "es": "¿Cómo se escribe tu apellido?", "tono": "neutral",
+        "cuando": "Para escribir bien un nombre.", "clave": "spell",
+        "respuesta": "It's G-A-R-C-I-A.",
+        "distractores": ["My last job was in Monterrey.", "It's very well, thanks."]
+      },
+      {
+        "id": "a07", "en": "Sorry, I didn't catch that.", "es": "Perdón, no te entendí.", "tono": "informal",
+        "cuando": "Cuando no alcanzaste a escuchar algo.", "clave": "catch",
+        "respuesta": "No problem, I'll say it again.",
+        "distractores": ["Don't worry, the bus comes at nine.", "Yes, I caught a fish."]
+      },
+      {
+        "id": "a08", "en": "Do you mean the report or the presentation?", "es": "¿Te refieres al reporte o a la presentación?", "tono": "neutral",
+        "cuando": "Para elegir entre dos opciones posibles.", "clave": "report",
+        "respuesta": "The presentation for the client.",
+        "distractores": ["Yes, I do.", "I mean it's very hot today."]
+      },
+      {
+        "id": "a09", "en": "Could you send me the details by email?", "es": "¿Me podrías mandar los detalles por correo?", "tono": "formal",
+        "cuando": "Para tener la información por escrito.", "clave": "details",
+        "respuesta": "Sure, I'll send them after lunch.",
+        "distractores": ["Sure, my email is broken.", "I sent a postcard from Paris."]
+      },
+      {
+        "id": "a10", "en": "Let me check if I understood correctly.", "es": "Déjame ver si entendí bien.", "tono": "neutral",
+        "cuando": "Antes de resumir lo que te explicaron.", "clave": "understood",
+        "respuesta": "Okay, tell me what you understood.",
+        "distractores": ["Okay, the check is on the table.", "I understood Japanese as a child."]
+      }
+    ]
+  },
+  {
+    "id": "avances",
+    "titulo": "Dar avances",
+    "descripcion": "Para contar cómo va tu trabajo, avisar de un retraso y decir qué sigue.",
+    "frases": [
+      {
+        "id": "v01", "en": "I'm almost done with the report.", "es": "Ya casi termino el reporte.", "tono": "neutral",
+        "cuando": "Para decir que te falta poco.", "clave": "almost",
+        "respuesta": "Great, send it to me when it's ready.",
+        "distractores": ["Great, I'm almost hungry.", "It was done in 1990."]
+      },
+      {
+        "id": "v02", "en": "We're on track to finish by Friday.", "es": "Vamos bien para terminar el viernes.", "tono": "neutral",
+        "cuando": "Cuando el proyecto va según el plan.", "clave": "track",
+        "respuesta": "Excellent news, thank you.",
+        "distractores": ["The train is on track three.", "No, I don't run on Fridays."]
+      },
+      {
+        "id": "v03", "en": "I'm still working on it.", "es": "Todavía estoy trabajando en eso.", "tono": "informal",
+        "cuando": "Cuando te preguntan por algo que no has terminado.", "clave": "still",
+        "respuesta": "Okay, let me know if you need help.",
+        "distractores": ["Okay, it's still raining.", "I work in a bank."]
+      },
+      {
+        "id": "v04", "en": "I've finished the first part.", "es": "Ya terminé la primera parte.", "tono": "neutral",
+        "cuando": "Para reportar un avance concreto.", "clave": "finished",
+        "respuesta": "Good job! What's next?",
+        "distractores": ["The first part of the movie was boring.", "I'm sorry, we're finished."]
+      },
+      {
+        "id": "v05", "en": "We had a problem with the server, but we fixed it.", "es": "Tuvimos un problema con el servidor, pero lo arreglamos.", "tono": "neutral",
+        "cuando": "Para contar un problema que ya está resuelto.", "clave": "fixed",
+        "respuesta": "Good to hear it's working again.",
+        "distractores": ["The server brought our food.", "Yes, I have a problem with my car."]
+      },
+      {
+        "id": "v06", "en": "We're running a little behind schedule.", "es": "Vamos un poco atrasados.", "tono": "formal",
+        "cuando": "Para avisar de un retraso.", "clave": "behind",
+        "respuesta": "How much more time do you need?",
+        "distractores": ["I run every morning.", "It's behind the school."]
+      },
+      {
+        "id": "v07", "en": "I need two more days to finish it.", "es": "Necesito dos días más para terminarlo.", "tono": "neutral",
+        "cuando": "Para pedir más tiempo.", "clave": "more",
+        "respuesta": "That's fine, the client can wait until Thursday.",
+        "distractores": ["I need two more coffees.", "Two days ago I was sick."]
+      },
+      {
+        "id": "v08", "en": "I'll keep you posted.", "es": "Te mantengo al tanto.", "tono": "neutral",
+        "cuando": "Al terminar de dar una actualización.", "clave": "posted",
+        "respuesta": "Thanks, I appreciate it.",
+        "distractores": ["I posted a photo yesterday.", "Keep the change."]
+      },
+      {
+        "id": "v09", "en": "The next step is to test the new app.", "es": "El siguiente paso es probar la nueva app.", "tono": "neutral",
+        "cuando": "Para explicar lo que sigue.", "clave": "step",
+        "respuesta": "Who is going to test it?",
+        "distractores": ["Watch your step, the floor is wet.", "My test was very easy."]
+      },
+      {
+        "id": "v10", "en": "Everything is going well so far.", "es": "Hasta ahora todo va bien.", "tono": "neutral",
+        "cuando": "Para dar un resumen rápido y positivo.", "clave": "far",
+        "respuesta": "Great, keep up the good work.",
+        "distractores": ["The airport is very far.", "Everything costs ten dollars."]
+      }
+    ]
+  }
+]

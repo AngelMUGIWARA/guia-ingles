@@ -5,7 +5,7 @@ import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 import {
   revisarAsincronia, revisarPackage, revisarRutas, revisarPrecache, extraerPrecache,
-  validarLectura, validarVerbosIrregulares, validarVerbosRegulares, revisarMazos, validarGramatica, revisarEnlacesLecturas, verificarProyecto, contarPalabras
+  validarLectura, validarVerbosIrregulares, validarVerbosRegulares, revisarMazos, validarGramatica, revisarEnlacesLecturas, validarFrases, verificarProyecto, contarPalabras
 } from '../tools/verificar.js';
 
 const aqui = path.dirname(fileURLToPath(import.meta.url));
@@ -213,4 +213,37 @@ test('lecturas: consejo y verbo enlazados deben existir', () => {
   const lecturas = [{ id: 'x-01', preguntas: [{ id: 'q6', consejo: 'g09' }, { id: 'q7', verbo: 'buy' }, { id: 'q8', verbo: 'flyy' }] }];
   const errores = revisarEnlacesLecturas(lecturas, [{ id: 'g01' }], [{ base: 'buy' }]);
   assert.equal(errores.length, 2, errores.join('\n'));
+});
+
+const situacionValida = () => ({
+  id: 'prueba', titulo: 'T', descripcion: 'D',
+  frases: Array.from({ length: 10 }, (_, i) => ({
+    id: `x${i}`, en: `Nice to meet you ${i}.`, es: 'Mucho gusto.', tono: 'neutral', cuando: 'C', clave: 'meet',
+    respuesta: `Reply ${i}.`, distractores: [`No ${i}.`, `Never ${i}.`]
+  }))
+});
+
+test('frases: una situación completa pasa', () => {
+  assert.deepEqual(validarFrases([situacionValida()]), []);
+});
+
+test('frases: tono, clave, puntuación, distractores, respuestas repetidas y largo', () => {
+  const s = situacionValida();
+  s.frases[0].tono = 'amable';
+  s.frases[1].clave = 'see';
+  s.frases[2].en = 'Nice to meet you';
+  s.frases[3].distractores = ['Reply 3.', 'No.'];
+  s.frases[4].respuesta = 'Reply 5.';
+  s.frases[6].en = 'One two three four five six seven eight nine ten eleven twelve meet.';
+  const errores = validarFrases([s]);
+  ['tono', 'clave', 'terminar', 'distractor', 'repite', 'palabras'].forEach((t) => assert.ok(errores.some((e) => e.includes(t)), t + '\n' + errores.join('\n')));
+});
+
+test('frases: 10 por situación y ids reservados', () => {
+  const s = situacionValida();
+  s.id = 'todas';
+  s.frases.pop();
+  const errores = validarFrases([s]);
+  assert.ok(errores.some((e) => e.includes('reservado')));
+  assert.ok(errores.some((e) => e.includes('10 frases')));
 });

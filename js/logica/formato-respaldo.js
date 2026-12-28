@@ -61,7 +61,7 @@ const VALIDADORES = {
   },
   actividad: (r) => {
     if (!esFechaValida(r.fecha)) return '"fecha" no es válida';
-    if (!['quizzes', 'tarjetas', 'nuevas'].every((c) => r[c] === undefined || esEnteroNoNegativo(r[c]))) return 'contadores no válidos';
+    if (!['quizzes', 'tarjetas', 'nuevas', 'frases'].every((c) => r[c] === undefined || esEnteroNoNegativo(r[c]))) return 'contadores no válidos';
     return '';
   },
   ajustes: (r) => (esTexto(r.clave) ? '' : 'falta "clave"')

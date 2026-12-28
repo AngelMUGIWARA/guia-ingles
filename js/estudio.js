@@ -159,6 +159,34 @@ export const registrarErrorGramatica = (consejoId, ejercicioId) => {
   });
 };
 
+// ---------- frases de trabajo ----------
+
+// Suma una frase practicada a la actividad del día (solo la primera respuesta de cada frase).
+export const registrarFrase = () => {
+  const hoy = fechaLocal();
+  return transaccion(['actividad'], 'readwrite', (tx) => {
+    sumarActividad(tx.objectStore('actividad'), hoy, { frases: 1 });
+  }).then(() => {
+    pedirPersistenciaUnaVez();
+  });
+};
+
+const CLAVE_FAVORITAS = 'frasesFavoritas';
+
+export const leerFavoritas = () => obtener('ajustes', CLAVE_FAVORITAS)
+  .then((r) => (r && Array.isArray(r.valor) ? r.valor : []));
+
+// Agrega o quita una frase de favoritas en una sola transacción. Resuelve con la lista nueva.
+export const cambiarFavorita = (id) => transaccion(['ajustes'], 'readwrite', (tx, r) => {
+  const store = tx.objectStore('ajustes');
+  const req = store.get(CLAVE_FAVORITAS);
+  req.onsuccess = () => {
+    const actual = req.result && Array.isArray(req.result.valor) ? req.result.valor : [];
+    r.valor = actual.includes(id) ? actual.filter((x) => x !== id) : actual.concat(id);
+    store.put({ clave: CLAVE_FAVORITAS, valor: r.valor });
+  };
+});
+
 // Todo lo que necesita la pantalla Hoy, en una sola lectura.
 export const datosDeHoy = () => transaccion(['tarjetas', 'actividad', 'intentos', 'borradores'], 'readonly', (tx, r) => {
   r.valor = {};

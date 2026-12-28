@@ -28,6 +28,9 @@ export const cargarVerbos = () => Promise.all([
 // Consejos de estructura (gramática).
 export const cargarGramatica = () => cargarJson('./data/gramatica.json');
 
+// Frases de trabajo por situación.
+export const cargarFrases = () => cargarJson('./data/frases.json');
+
 export const cargarLectura = (id) => {
   if (!/^[a-z0-9-]+$/.test(id)) return Promise.reject(new Error('Lectura no válida'));
   return cargarJson(`./data/lecturas/${id}.json`);
