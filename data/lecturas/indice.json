@@ -262,5 +262,29 @@
     "titulo": "A Warmer World",
     "minutos": 4,
     "enfoqueGramatical": "Presente perfecto, voz pasiva y conectores"
+  },
+  {
+    "id": "env-10",
+    "tema": "medio_ambiente",
+    "nivel": "B1+",
+    "titulo": "When Forests Burn",
+    "minutos": 4,
+    "enfoqueGramatical": "Voz pasiva, condicionales y modales"
+  },
+  {
+    "id": "env-11",
+    "tema": "medio_ambiente",
+    "nivel": "B1+",
+    "titulo": "Getting Around Without Smoke",
+    "minutos": 4,
+    "enfoqueGramatical": "Comparativos, conectores y modales"
+  },
+  {
+    "id": "env-12",
+    "tema": "medio_ambiente",
+    "nivel": "B1+",
+    "titulo": "The Rainforests of the Sea",
+    "minutos": 4,
+    "enfoqueGramatical": "Presente perfecto, voz pasiva y oraciones de relativo"
   }
 ]

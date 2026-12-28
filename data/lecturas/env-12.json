@@ -1,0 +1,98 @@
+{
+  "id": "env-12",
+  "tema": "medio_ambiente",
+  "nivel": "B1+",
+  "titulo": "The Rainforests of the Sea",
+  "minutos": 4,
+  "enfoqueGramatical": "Presente perfecto, voz pasiva y oraciones de relativo",
+  "parrafos": [
+    "Coral reefs cover less than one percent of the ocean floor, yet they are home to roughly a quarter of all known marine species. Because of this incredible variety of life, they are often called the rainforests of the sea. They also protect coasts from waves and storms, provide food for hundreds of millions of people and attract tourists from all over the world.",
+    "Although corals look like colorful rocks or plants, they are actually animals. A reef is built by millions of tiny creatures called polyps, which produce a hard skeleton of limestone. Over thousands of years, these skeletons pile up and form huge structures. Inside the polyps live microscopic algae, which use sunlight to make food and share it with the coral. The algae are also what give corals their bright colors.",
+    "This partnership, however, is very sensitive to temperature. When the water stays even one or two degrees warmer than normal for several weeks, the stressed corals expel the algae and turn white. This is known as bleaching. Bleached corals are not dead, but they are starving, and if the water doesn't cool down soon, many of them die. Since the 1990s, the world has experienced several mass bleaching events, and the most recent one, which began in 2023, has affected reefs in dozens of countries.",
+    "Mexico shares the Mesoamerican Reef, the second-longest barrier reef in the world, which stretches about 1,000 kilometers from the coast of Quintana Roo to Honduras. Besides warmer water, it has suffered from pollution from hotels and towns, overfishing and large amounts of seaweed that arrive on its beaches.",
+    "People have found creative ways to protect it. In 2019, a section of the reef near Puerto Morelos became one of the first natural areas in the world to be protected by an insurance policy: if a strong hurricane damages it, money is paid out quickly to repair it. Teams of trained divers, called reef brigades, reattach broken pieces of coral after storms, and some scientists grow small corals in nurseries and plant them on damaged reefs.",
+    "Visitors can help as well. Choosing sunscreen that is safe for reefs, never touching or standing on corals and not buying souvenirs made from them all make a difference. Ultimately, though, the future of reefs depends on limiting global warming."
+  ],
+  "glosario": [
+    { "palabra": "polyp", "significado": "pólipo" },
+    { "palabra": "limestone", "significado": "piedra caliza" },
+    { "palabra": "expel", "significado": "expulsar" },
+    { "palabra": "bleaching", "significado": "blanqueamiento" },
+    { "palabra": "reattach", "significado": "volver a fijar" }
+  ],
+  "preguntas": [
+    {
+      "id": "q1",
+      "tipo": "idea_principal",
+      "pregunta": "What is the text mainly about?",
+      "opciones": ["How to become a professional diver and explore the reefs", "Why coral reefs are important, what threatens them and how people protect them", "The history of hurricanes and tourism in Quintana Roo", "How tiny algae produce food from sunlight in the ocean"],
+      "correcta": 1,
+      "explicacion": "El texto explica el valor de los arrecifes, las amenazas (calentamiento, contaminación) y las formas de protegerlos.",
+      "evidencia": "People have found creative ways to protect it."
+    },
+    {
+      "id": "q2",
+      "tipo": "detalle",
+      "pregunta": "What are corals?",
+      "opciones": ["Colorful rocks", "Sea plants", "Animals", "A kind of algae"],
+      "correcta": 2,
+      "explicacion": "Aunque parecen rocas o plantas, los corales son animales.",
+      "evidencia": "Although corals look like colorful rocks or plants, they are actually animals."
+    },
+    {
+      "id": "q3",
+      "tipo": "detalle",
+      "pregunta": "What happens during bleaching?",
+      "opciones": ["Corals grow much faster than usual", "Stressed corals expel their algae and turn white", "The water around the reef becomes colder", "Hungry fish eat the coral skeletons"],
+      "correcta": 1,
+      "explicacion": "Con el agua demasiado caliente, los corales expulsan las algas y se ponen blancos.",
+      "evidencia": "the stressed corals expel the algae and turn white."
+    },
+    {
+      "id": "q4",
+      "tipo": "vocabulario",
+      "pregunta": "The word \"stretches\" in paragraph 4 is closest in meaning to:",
+      "opciones": ["extends", "breaks", "moves", "shrinks"],
+      "correcta": 0,
+      "explicacion": "\"Stretch\" aquí es extenderse: el arrecife abarca unos 1000 km.",
+      "evidencia": "which stretches about 1,000 kilometers from the coast of Quintana Roo to Honduras."
+    },
+    {
+      "id": "q5",
+      "tipo": "referencia",
+      "pregunta": "In paragraph 2, what does \"it\" refer to in \"share it with the coral\"?",
+      "opciones": ["the sunlight", "the food", "the skeleton", "the reef"],
+      "correcta": 1,
+      "explicacion": "Las algas producen alimento con la luz del sol y lo comparten con el coral.",
+      "evidencia": "which use sunlight to make food and share it with the coral."
+    },
+    {
+      "id": "q6",
+      "tipo": "inferencia",
+      "pregunta": "Why are bleached corals described as \"starving\"?",
+      "opciones": ["Because fish eat all their food", "Because they have lost the algae that gave them food", "Because they cannot catch small fish", "Because the water has no salt"],
+      "correcta": 1,
+      "explicacion": "Las algas les daban alimento; al expulsarlas, el coral se queda sin esa fuente.",
+      "evidencia": "Bleached corals are not dead, but they are starving"
+    },
+    {
+      "id": "q7",
+      "tipo": "inferencia",
+      "pregunta": "What is the purpose of the insurance policy for the reef?",
+      "opciones": ["To pay tourists who are injured while diving on the reef", "To get money quickly to repair the reef after a hurricane", "To stop new hotels from being built near the beach", "To pay fishermen who stop fishing during the storm season"],
+      "correcta": 1,
+      "explicacion": "El seguro paga rápido si un huracán daña el arrecife, para poder repararlo.",
+      "evidencia": "if a strong hurricane damages it, money is paid out quickly to repair it."
+    },
+    {
+      "id": "q8",
+      "tipo": "gramatica",
+      "consejo": "g16",
+      "pregunta": "Choose the correct sentence.",
+      "opciones": ["A reef builds by millions of tiny creatures.", "A reef is built by millions of tiny creatures.", "A reef is build by millions of tiny creatures.", "A reef are built by millions of tiny creatures."],
+      "correcta": 1,
+      "explicacion": "Pasiva en presente: is + participio irregular (built) + by.",
+      "evidencia": "A reef is built by millions of tiny creatures called polyps"
+    }
+  ]
+}

@@ -3,7 +3,7 @@
 // Sube VERSION en cada cambio publicado: así se descarga un precaché nuevo
 // y la app muestra "Hay una actualización".
 
-const VERSION = '0.9.6';
+const VERSION = '0.9.7';
 const PREFIJO = 'guia-ingles-';
 const CACHE_SHELL = PREFIJO + 'shell-' + VERSION;
 const CACHE_API = PREFIJO + 'api';
@@ -97,7 +97,10 @@ const PRECACHE = [
   './data/lecturas/env-06.json',
   './data/lecturas/env-07.json',
   './data/lecturas/env-08.json',
-  './data/lecturas/env-09.json'
+  './data/lecturas/env-09.json',
+  './data/lecturas/env-10.json',
+  './data/lecturas/env-11.json',
+  './data/lecturas/env-12.json'
 ];
 
 // cache: 'reload' evita guardar copias viejas de la caché HTTP del navegador.

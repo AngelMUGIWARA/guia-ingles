@@ -1,0 +1,98 @@
+{
+  "id": "env-10",
+  "tema": "medio_ambiente",
+  "nivel": "B1+",
+  "titulo": "When Forests Burn",
+  "minutos": 4,
+  "enfoqueGramatical": "Voz pasiva, condicionales y modales",
+  "parrafos": [
+    "Every spring, when the dry season reaches its peak, columns of smoke rise over the forests and hills of Mexico. Wildfires are a natural part of many ecosystems, but in recent decades they have become larger, more frequent and harder to control in many parts of the world.",
+    "A fire needs three things to start and keep burning: heat, fuel and oxygen. Firefighters call this the fire triangle. If one of the three is removed, the fire goes out. Dry grass, fallen leaves and dead branches are perfect fuel, and wind supplies extra oxygen while it pushes the flames forward. On a hot, windy afternoon, a fire can advance faster than a person can run.",
+    "Surprisingly, lightning is not the main cause. In Mexico, the great majority of forest fires are started by people. Some are caused on purpose, for example when farmers burn their fields to clean them and lose control of the flames. Others begin by accident: a campfire that was not put out properly, a cigarette thrown from a car, or trash burned in the open.",
+    "Climate change is making the problem worse. Higher temperatures dry out plants and soil, and longer dry seasons give fires more time to spread. In 2019 and 2020, during what Australians called the Black Summer, fires burned more than 17 million hectares in that country, and smoke traveled all the way across the Pacific Ocean.",
+    "Not all fire is bad, however. Some pine forests depend on small, low fires that clear the ground and help certain seeds open. In fact, when every small fire is stopped for many years, dead wood accumulates, and the next fire can be much more destructive. For this reason, some forest services now carry out controlled burns under safe conditions.",
+    "Everyone can help prevent dangerous wildfires. Campers should never leave a fire unattended, and they must pour water on it until the ashes are cold. Trash should be taken to proper collection points, never burned. And if you see smoke in a forest, you should report it immediately: a fire that is found early can often be stopped before it becomes a disaster."
+  ],
+  "glosario": [
+    { "palabra": "peak", "significado": "punto máximo" },
+    { "palabra": "fuel", "significado": "combustible" },
+    { "palabra": "lightning", "significado": "rayo, relámpago" },
+    { "palabra": "accumulate", "significado": "acumularse" },
+    { "palabra": "unattended", "significado": "sin vigilancia" }
+  ],
+  "preguntas": [
+    {
+      "id": "q1",
+      "tipo": "idea_principal",
+      "pregunta": "What is the text mainly about?",
+      "opciones": ["How firefighters are trained in Mexico", "What causes wildfires, why they are getting worse and how to prevent them", "Why pine forests are the most beautiful forests", "The history of the Black Summer in Australia"],
+      "correcta": 1,
+      "explicacion": "El texto explica cómo empieza un incendio, quién los causa, por qué empeoran y cómo prevenirlos.",
+      "evidencia": "Everyone can help prevent dangerous wildfires."
+    },
+    {
+      "id": "q2",
+      "tipo": "detalle",
+      "pregunta": "What are the three parts of the fire triangle?",
+      "opciones": ["Heat, fuel and oxygen", "Wind, water and smoke", "Grass, leaves and branches", "Lightning, rain and sun"],
+      "correcta": 0,
+      "explicacion": "El triángulo del fuego es calor, combustible y oxígeno.",
+      "evidencia": "A fire needs three things to start and keep burning: heat, fuel and oxygen."
+    },
+    {
+      "id": "q3",
+      "tipo": "detalle",
+      "pregunta": "What is the main cause of forest fires in Mexico?",
+      "opciones": ["Lightning", "Volcanoes", "People", "Hot sunlight on dry grass"],
+      "correcta": 2,
+      "explicacion": "La gran mayoría los provocan las personas, a propósito o por accidente.",
+      "evidencia": "In Mexico, the great majority of forest fires are started by people."
+    },
+    {
+      "id": "q4",
+      "tipo": "vocabulario",
+      "pregunta": "The word \"unattended\" in paragraph 6 is closest in meaning to:",
+      "opciones": ["without anyone watching it", "very large", "full of water", "far from the forest"],
+      "correcta": 0,
+      "explicacion": "\"Unattended\" es sin vigilancia: nadie lo está cuidando.",
+      "evidencia": "Campers should never leave a fire unattended"
+    },
+    {
+      "id": "q5",
+      "tipo": "referencia",
+      "pregunta": "In paragraph 2, what does \"it\" refer to in \"while it pushes the flames forward\"?",
+      "opciones": ["the fuel", "the wind", "the oxygen", "the fire triangle"],
+      "correcta": 1,
+      "explicacion": "Lo que empuja las llamas es el viento, el sujeto de esa parte de la oración.",
+      "evidencia": "wind supplies extra oxygen while it pushes the flames forward."
+    },
+    {
+      "id": "q6",
+      "tipo": "inferencia",
+      "pregunta": "Why can stopping every small fire for many years be a problem?",
+      "opciones": ["Because firefighters get tired", "Because dead wood builds up and feeds a bigger fire later", "Because small fires are good for tourism", "Because the trees stop growing"],
+      "correcta": 1,
+      "explicacion": "Si nunca hay fuegos pequeños, la madera muerta se acumula y el siguiente incendio tiene mucho más combustible.",
+      "evidencia": "dead wood accumulates, and the next fire can be much more destructive."
+    },
+    {
+      "id": "q7",
+      "tipo": "inferencia",
+      "pregunta": "Why does the author say you should report smoke immediately?",
+      "opciones": ["Because reporting it is required by law everywhere", "Because fires are easier to stop when they are small", "Because smoke is dangerous to breathe", "Because firefighters need practice"],
+      "correcta": 1,
+      "explicacion": "Un incendio detectado a tiempo puede apagarse antes de crecer.",
+      "evidencia": "a fire that is found early can often be stopped before it becomes a disaster."
+    },
+    {
+      "id": "q8",
+      "tipo": "gramatica",
+      "consejo": "g16",
+      "pregunta": "Choose the correct sentence.",
+      "opciones": ["Most fires start by people.", "Most fires are started by people.", "Most fires are start by people.", "Most fires is started by people."],
+      "correcta": 1,
+      "explicacion": "Pasiva en presente: are (fires es plural) + participio (started) + by.",
+      "evidencia": "the great majority of forest fires are started by people."
+    }
+  ]
+}

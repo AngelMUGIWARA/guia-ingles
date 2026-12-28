@@ -1,0 +1,97 @@
+{
+  "id": "env-11",
+  "tema": "medio_ambiente",
+  "nivel": "B1+",
+  "titulo": "Getting Around Without Smoke",
+  "minutos": 4,
+  "enfoqueGramatical": "Comparativos, conectores y modales",
+  "parrafos": [
+    "Think about how you traveled this week: by car, bus, metro, bicycle or on foot? These everyday choices matter more than most people realize. Transport produces roughly a quarter of the carbon dioxide that comes from using energy worldwide, and most of it comes from cars and trucks that burn gasoline or diesel. In big cities, exhaust fumes are also one of the main causes of air pollution, which damages the lungs and the heart.",
+    "One part of the solution is cleaner vehicles. An electric car has no exhaust pipe, so it doesn't pollute the street where it drives. It is also much more efficient: an electric motor turns most of its energy into movement, while a gasoline engine wastes the majority of it as heat. Nevertheless, an electric car is only as clean as the electricity that charges it, and building its battery requires mining and a lot of energy. That is why experts say that electric cars help, but they are not enough on their own.",
+    "The other part of the solution is moving more people with less energy. A full bus can replace dozens of cars, and a metro line can carry tens of thousands of passengers per hour without adding a single car to the traffic. Trains are far more efficient than planes for medium distances, and in several countries fast trains have replaced many short flights.",
+    "Cycling and walking are the cleanest options of all, and they are also good for your health. Cities such as Amsterdam and Copenhagen have shown that, when safe bike lanes are built, people use them. In Mexico City, the public bicycle system Ecobici has been operating since 2010, and thousands of people use it every day to get to work or school.",
+    "Of course, the best option depends on where you live. In a small town without public transport, a car may be necessary. Even so, sharing rides, combining trips and keeping tires properly inflated can reduce fuel use. And sometimes the cleanest trip is the one you don't need to make at all: a video call can save hours on the road."
+  ],
+  "glosario": [
+    { "palabra": "exhaust fumes", "significado": "gases del escape" },
+    { "palabra": "efficient", "significado": "eficiente" },
+    { "palabra": "waste", "significado": "desperdiciar" },
+    { "palabra": "bike lane", "significado": "ciclovía, carril para bicicletas" },
+    { "palabra": "inflated", "significado": "inflado" }
+  ],
+  "preguntas": [
+    {
+      "id": "q1",
+      "tipo": "idea_principal",
+      "pregunta": "What is the main idea of the text?",
+      "opciones": ["Electric cars will solve all transport problems", "There are several ways to travel with less pollution", "People in small towns should sell their cars", "Amsterdam has the best bike lanes in the world"],
+      "correcta": 1,
+      "explicacion": "El texto presenta varias opciones (vehículos eléctricos, transporte público, bicicleta, caminar, viajar menos) para reducir la contaminación.",
+      "evidencia": "These everyday choices matter more than most people realize."
+    },
+    {
+      "id": "q2",
+      "tipo": "detalle",
+      "pregunta": "Why is an electric motor more efficient than a gasoline engine?",
+      "opciones": ["It turns most of its energy into movement", "It uses less electricity at night", "It is smaller and lighter", "It never needs a battery"],
+      "correcta": 0,
+      "explicacion": "El motor eléctrico convierte la mayor parte de su energía en movimiento; el de gasolina pierde la mayoría como calor.",
+      "evidencia": "an electric motor turns most of its energy into movement"
+    },
+    {
+      "id": "q3",
+      "tipo": "detalle",
+      "pregunta": "Since when has Ecobici been operating in Mexico City?",
+      "opciones": ["Since 1990", "Since 2000", "Since 2010", "Since 2020"],
+      "correcta": 2,
+      "explicacion": "Ecobici funciona desde 2010.",
+      "evidencia": "the public bicycle system Ecobici has been operating since 2010"
+    },
+    {
+      "id": "q4",
+      "tipo": "vocabulario",
+      "pregunta": "The word \"replace\" in paragraph 3 is closest in meaning to:",
+      "opciones": ["take the place of", "repair", "follow", "compete with"],
+      "correcta": 0,
+      "explicacion": "\"Replace\" aquí es reemplazar, ocupar el lugar de: un autobús lleno sustituye a decenas de coches.",
+      "evidencia": "A full bus can replace dozens of cars"
+    },
+    {
+      "id": "q5",
+      "tipo": "referencia",
+      "pregunta": "In paragraph 4, what does \"them\" refer to in \"people use them\"?",
+      "opciones": ["the cities", "safe bike lanes", "Amsterdam and Copenhagen", "the bicycles"],
+      "correcta": 1,
+      "explicacion": "Lo que la gente usa cuando se construyen son las ciclovías seguras.",
+      "evidencia": "when safe bike lanes are built, people use them."
+    },
+    {
+      "id": "q6",
+      "tipo": "inferencia",
+      "pregunta": "Why does the author say electric cars \"are not enough on their own\"?",
+      "opciones": ["Because they are too slow to drive safely on highways", "Because their electricity and batteries also have an environmental cost", "Because most people in big cities do not want to buy them", "Because they make too much noise in quiet neighborhoods"],
+      "correcta": 1,
+      "explicacion": "Dependen de cómo se genera la electricidad, y fabricar la batería requiere minería y energía.",
+      "evidencia": "an electric car is only as clean as the electricity that charges it"
+    },
+    {
+      "id": "q7",
+      "tipo": "inferencia",
+      "pregunta": "What does the author suggest about people in small towns?",
+      "opciones": ["They should never use cars", "They can still reduce fuel use even if they need a car", "They pollute more than people in big cities", "They should move to big cities"],
+      "correcta": 1,
+      "explicacion": "El autor acepta que el coche puede ser necesario, pero propone compartirlo, combinar viajes y cuidar las llantas.",
+      "evidencia": "Even so, sharing rides, combining trips and keeping tires properly inflated can reduce fuel use."
+    },
+    {
+      "id": "q8",
+      "tipo": "gramatica",
+      "consejo": "g11",
+      "pregunta": "Choose the correct sentence.",
+      "opciones": ["Trains are more efficient that planes.", "Trains are more efficient than planes.", "Trains are efficienter than planes.", "Trains are the more efficient than planes."],
+      "correcta": 1,
+      "explicacion": "Efficient es largo: more efficient than (con than, no that).",
+      "evidencia": "Trains are far more efficient than planes for medium distances"
+    }
+  ]
+}
