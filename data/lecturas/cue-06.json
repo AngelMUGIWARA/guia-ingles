@@ -1,0 +1,88 @@
+{
+  "id": "cue-06",
+  "tema": "cuentos",
+  "nivel": "B1",
+  "titulo": "The Fisherman and His Wife",
+  "minutos": 3,
+  "enfoqueGramatical": "Segundo condicional y deseos",
+  "parrafos": [
+    "Once upon a time, a poor fisherman lived with his wife in a small, dirty hut near the sea. One morning he caught a huge golden fish. To his surprise, the fish spoke. \"Please let me go,\" it said. \"I am not a real fish. I am an enchanted prince.\" The kind fisherman put the fish back in the water and went home with nothing.",
+    "When his wife heard the story, she was furious. \"You didn't ask for anything? If I were you, I would ask for a nice cottage. Go back and ask the fish!\" The fisherman didn't want to, but he went. The sea was green and calm, and the fish granted the wish. When he got home, his wife was standing in front of a pretty cottage with a garden.",
+    "For two weeks she was happy. Then she said, \"This cottage is too small. I want to live in a stone castle.\" The fisherman went back to the sea, which was now dark blue and gray. Again the fish granted the wish.",
+    "But the wife was never satisfied. She wanted to be a queen, and then an empress, and each time the sea became darker and wilder. Finally she said, \"I want to be like God and control the sun and the moon.\" The poor man walked to the shore in a terrible storm. The waves were as high as churches.",
+    "\"What does she want now?\" asked the fish. When the fisherman told him, the fish answered, \"Go home. She is sitting in her old hut again.\" And there they live to this day."
+  ],
+  "glosario": [
+    { "palabra": "hut", "significado": "choza" },
+    { "palabra": "enchanted", "significado": "encantado, hechizado" },
+    { "palabra": "cottage", "significado": "casita de campo" },
+    { "palabra": "grant", "significado": "conceder" },
+    { "palabra": "satisfied", "significado": "satisfecho" }
+  ],
+  "preguntas": [
+    {
+      "id": "q1",
+      "tipo": "idea_principal",
+      "pregunta": "What is the main idea of the story?",
+      "opciones": ["Fishing is a dangerous job during storms", "Wanting more and more can make you lose everything", "Enchanted princes always live in the sea", "Castles are better homes than cottages"],
+      "correcta": 1,
+      "explicacion": "La esposa pide cada vez más, nunca está satisfecha y termina de nuevo en la choza.",
+      "evidencia": "But the wife was never satisfied."
+    },
+    {
+      "id": "q2",
+      "tipo": "detalle",
+      "pregunta": "Why did the fisherman let the fish go?",
+      "opciones": ["The fish said it was an enchanted prince", "The fish was too small to eat", "His wife told him to let it go", "The fish gave him money"],
+      "correcta": 0,
+      "explicacion": "El pez le dijo que era un príncipe encantado y le pidió que lo soltara.",
+      "evidencia": "I am not a real fish. I am an enchanted prince."
+    },
+    {
+      "id": "q3",
+      "tipo": "vocabulario",
+      "pregunta": "The word \"furious\" in paragraph 2 is closest in meaning to:",
+      "opciones": ["very calm", "very angry", "very sad", "very sleepy"],
+      "correcta": 1,
+      "explicacion": "\"Furious\" es furiosa, muy enojada: su esposo no pidió nada.",
+      "evidencia": "When his wife heard the story, she was furious."
+    },
+    {
+      "id": "q4",
+      "tipo": "detalle",
+      "pregunta": "What was the wife's first wish?",
+      "opciones": ["A stone castle", "To be a queen", "A nice cottage", "To control the sun"],
+      "correcta": 2,
+      "explicacion": "Lo primero que pidió fue una casita bonita.",
+      "evidencia": "If I were you, I would ask for a nice cottage."
+    },
+    {
+      "id": "q5",
+      "tipo": "referencia",
+      "pregunta": "In paragraph 3, what does \"which\" refer to in \"which was now dark blue and gray\"?",
+      "opciones": ["the castle", "the cottage", "the sea", "the wish"],
+      "correcta": 2,
+      "explicacion": "\"Which\" se refiere a lo que se nombra justo antes: el mar.",
+      "evidencia": "The fisherman went back to the sea, which was now dark blue and gray."
+    },
+    {
+      "id": "q6",
+      "tipo": "inferencia",
+      "pregunta": "What does the change in the sea suggest?",
+      "opciones": ["The weather was getting better every day", "The fish was getting angrier with each wish", "The fisherman was getting stronger", "The castle was near the shore"],
+      "correcta": 1,
+      "explicacion": "El mar pasa de verde y tranquilo a oscuro y con tormenta a medida que los deseos son más grandes: refleja el enojo creciente.",
+      "evidencia": "each time the sea became darker and wilder."
+    },
+    {
+      "id": "q7",
+      "tipo": "gramatica",
+      "consejo": "g14",
+      "pregunta": "Choose the correct sentence.",
+      "opciones": ["If I am you, I would ask for a cottage.", "If I were you, I would ask for a cottage.", "If I were you, I will ask for a cottage.", "If I would be you, I ask for a cottage."],
+      "correcta": 1,
+      "explicacion": "Para dar un consejo imaginando estar en el lugar del otro: If I were you, I would + verbo.",
+      "evidencia": "If I were you, I would ask for a nice cottage."
+    }
+  ]
+}

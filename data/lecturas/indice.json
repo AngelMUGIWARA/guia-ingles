@@ -118,5 +118,53 @@
     "titulo": "The Invisible Force of Magnets",
     "minutos": 2,
     "enfoqueGramatical": "Presente perfecto y voz pasiva"
+  },
+  {
+    "id": "sci-08",
+    "tema": "ciencia",
+    "nivel": "B1",
+    "titulo": "The Moon and the Tides",
+    "minutos": 3,
+    "enfoqueGramatical": "Condicionales cero y primero"
+  },
+  {
+    "id": "cue-05",
+    "tema": "cuentos",
+    "nivel": "B1",
+    "titulo": "The Boy Who Cried Wolf",
+    "minutos": 3,
+    "enfoqueGramatical": "Pasado continuo y pasado simple"
+  },
+  {
+    "id": "cue-06",
+    "tema": "cuentos",
+    "nivel": "B1",
+    "titulo": "The Fisherman and His Wife",
+    "minutos": 3,
+    "enfoqueGramatical": "Segundo condicional y deseos"
+  },
+  {
+    "id": "cue-07",
+    "tema": "cuentos",
+    "nivel": "B1",
+    "titulo": "The Ugly Duckling",
+    "minutos": 3,
+    "enfoqueGramatical": "Verbo con -ing o con to"
+  },
+  {
+    "id": "cue-08",
+    "tema": "cuentos",
+    "nivel": "B1",
+    "titulo": "The Legend of the Two Volcanoes",
+    "minutos": 3,
+    "enfoqueGramatical": "Pasado simple, pasado continuo y voz pasiva"
+  },
+  {
+    "id": "env-05",
+    "tema": "medio_ambiente",
+    "nivel": "B1",
+    "titulo": "A Thirsty Planet",
+    "minutos": 3,
+    "enfoqueGramatical": "Contables e incontables y presente perfecto"
   }
 ]

@@ -1,0 +1,87 @@
+{
+  "id": "sci-08",
+  "tema": "ciencia",
+  "nivel": "B1",
+  "titulo": "The Moon and the Tides",
+  "minutos": 3,
+  "enfoqueGramatical": "Condicionales cero y primero",
+  "parrafos": [
+    "If you spend a whole day on a beach, you will notice that the sea does not stay in the same place. In the morning the water might reach the rocks, and a few hours later there is a wide strip of wet sand. These daily changes in the level of the sea are called tides, and the main cause is the Moon.",
+    "The Moon and the Earth pull on each other with a force called gravity. The Moon's pull is strongest on the side of the Earth that faces it, so the ocean there rises a little toward the Moon. On the opposite side, the Moon pulls the solid Earth more than the water, and the water bulges out there too. As the Earth turns, most coasts pass through both bulges, so they usually get two high tides and two low tides about every 24 hours and 50 minutes.",
+    "The Sun also affects the tides, although its effect is only about half as strong as the Moon's. When the Sun, the Moon and the Earth are in a line, at new moon and full moon, their forces work together and the tides are higher than usual. These are called spring tides, even though they have nothing to do with the season. When the Sun and the Moon pull at right angles, the difference between high and low tide is smaller.",
+    "In some places the shape of the coast makes tides enormous. In the Bay of Fundy, in Canada, the water can rise more than 15 meters. If you visit at low tide, you can walk on the sea floor; if you stay too long, the sea will come back faster than you expect."
+  ],
+  "glosario": [
+    { "palabra": "tide", "significado": "marea" },
+    { "palabra": "strip", "significado": "franja" },
+    { "palabra": "bulge", "significado": "abultamiento; abultarse" },
+    { "palabra": "coast", "significado": "costa" },
+    { "palabra": "enormous", "significado": "enorme" }
+  ],
+  "preguntas": [
+    {
+      "id": "q1",
+      "tipo": "idea_principal",
+      "pregunta": "What is the text mainly about?",
+      "opciones": ["Why people enjoy spending time on beaches", "What causes tides and why they change", "How to walk safely on the sea floor", "Why the Moon is smaller than the Sun"],
+      "correcta": 1,
+      "explicacion": "El texto explica la causa de las mareas (la gravedad de la Luna, y en menor medida la del Sol) y por qué varían. Las playas y Fundy son ejemplos.",
+      "evidencia": "These daily changes in the level of the sea are called tides, and the main cause is the Moon."
+    },
+    {
+      "id": "q2",
+      "tipo": "detalle",
+      "pregunta": "How many high tides do most coasts get in about one day?",
+      "opciones": ["One", "Two", "Four", "Twelve"],
+      "correcta": 1,
+      "explicacion": "Al girar la Tierra, la mayoría de las costas pasan por los dos abultamientos: dos mareas altas y dos bajas.",
+      "evidencia": "so they usually get two high tides and two low tides about every 24 hours and 50 minutes."
+    },
+    {
+      "id": "q3",
+      "tipo": "detalle",
+      "pregunta": "When do spring tides happen?",
+      "opciones": ["Only in the spring season", "When the Sun and the Moon pull at right angles", "At new moon and full moon", "When there is a storm at sea"],
+      "correcta": 2,
+      "explicacion": "Las mareas vivas ocurren cuando el Sol, la Luna y la Tierra están alineados, en luna nueva y luna llena. El nombre no tiene que ver con la primavera.",
+      "evidencia": "at new moon and full moon, their forces work together and the tides are higher than usual."
+    },
+    {
+      "id": "q4",
+      "tipo": "vocabulario",
+      "pregunta": "The word \"affects\" in paragraph 3 is closest in meaning to:",
+      "opciones": ["has an influence on", "stops completely", "is far away from", "is the same as"],
+      "correcta": 0,
+      "explicacion": "\"Affect\" es influir en algo o cambiarlo: el Sol también influye en las mareas.",
+      "evidencia": "The Sun also affects the tides"
+    },
+    {
+      "id": "q5",
+      "tipo": "referencia",
+      "pregunta": "In paragraph 2, what does \"it\" refer to in \"the side of the Earth that faces it\"?",
+      "opciones": ["the ocean", "the Moon", "the Sun", "the coast"],
+      "correcta": 1,
+      "explicacion": "Es el lado de la Tierra que mira hacia la Luna: \"it\" retoma a la Luna, que aparece al inicio de la oración (\"The Moon's pull\").",
+      "evidencia": "The Moon's pull is strongest on the side of the Earth that faces it"
+    },
+    {
+      "id": "q6",
+      "tipo": "inferencia",
+      "pregunta": "What can we infer about visiting the Bay of Fundy at low tide?",
+      "opciones": ["It is never possible to walk there", "Visitors need to watch the time carefully", "The water there is always warm", "The tides there are weaker than in other places"],
+      "correcta": 1,
+      "explicacion": "El texto advierte que el mar regresa más rápido de lo que uno espera: quien camina en el fondo debe estar pendiente de la hora.",
+      "evidencia": "if you stay too long, the sea will come back faster than you expect."
+    },
+    {
+      "id": "q7",
+      "tipo": "gramatica",
+      "consejo": "g14",
+      "pregunta": "Choose the correct sentence.",
+      "opciones": ["If you will visit at low tide, you can walk on the sea floor.", "If you visit at low tide, you can walk on the sea floor.", "If you visited at low tide, you can walk on the sea floor.", "If you visit at low tide, you would walk on the sea floor."],
+      "correcta": 1,
+      "explicacion": "En la parte con if va presente aunque se hable del futuro; en la otra parte puede ir can o will.",
+      "evidencia": "If you visit at low tide, you can walk on the sea floor"
+    }
+  ]
+}

@@ -1,0 +1,88 @@
+{
+  "id": "cue-07",
+  "tema": "cuentos",
+  "nivel": "B1",
+  "titulo": "The Ugly Duckling",
+  "minutos": 3,
+  "enfoqueGramatical": "Verbo con -ing o con to",
+  "parrafos": [
+    "One summer, a mother duck was sitting on her eggs near a lake. One by one, the eggs cracked, and little yellow ducklings came out. But the biggest egg took longer to open. When it finally cracked, out came a large, gray, clumsy bird. \"How ugly he is!\" said the other ducks.",
+    "From that day, life was hard for the gray duckling. His brothers and sisters refused to play with him, the hens pecked him, and even the girl who fed the animals kicked him. At last he decided to run away. He spent the autumn alone in a marsh, trying to avoid hunters and dogs.",
+    "One evening he saw a group of beautiful white birds flying south. They had long, elegant necks and wide wings. The duckling couldn't stop looking at them, and he felt a strange love for them, although he didn't know their name.",
+    "The winter was long and terribly cold. Once the duckling was nearly frozen in the ice of a pond. A farmer found him and took him home, but the children wanted to play with him and he was so scared that he flew into the milk. He escaped again and survived the rest of the winter among the reeds.",
+    "When spring arrived, he spread his wings and noticed that they were strong. He flew to a lake where three white birds were swimming. \"They will probably attack me,\" he thought, \"but I prefer dying here to living alone.\" He bowed his head and saw his reflection in the water. He was not a gray duckling anymore. He was a swan, and the other swans welcomed him."
+  ],
+  "glosario": [
+    { "palabra": "duckling", "significado": "patito" },
+    { "palabra": "clumsy", "significado": "torpe" },
+    { "palabra": "marsh", "significado": "pantano" },
+    { "palabra": "reed", "significado": "junco, carrizo" },
+    { "palabra": "swan", "significado": "cisne" }
+  ],
+  "preguntas": [
+    {
+      "id": "q1",
+      "tipo": "idea_principal",
+      "pregunta": "What is the story mainly about?",
+      "opciones": ["A duck that learns to swim in a lake", "A bird that suffers for being different and discovers who he is", "A farmer who saves animals in the winter", "A family of ducks that flies south"],
+      "correcta": 1,
+      "explicacion": "El patito es rechazado por ser distinto, sufre todo el invierno y al final descubre que es un cisne.",
+      "evidencia": "He was not a gray duckling anymore. He was a swan"
+    },
+    {
+      "id": "q2",
+      "tipo": "detalle",
+      "pregunta": "Why did the duckling run away?",
+      "opciones": ["The other animals treated him badly", "He wanted to see the ocean", "His mother told him to leave", "He was looking for food"],
+      "correcta": 0,
+      "explicacion": "Lo rechazaban sus hermanos, lo picaban las gallinas y hasta lo pateaban: por eso huyó.",
+      "evidencia": "His brothers and sisters refused to play with him"
+    },
+    {
+      "id": "q3",
+      "tipo": "vocabulario",
+      "pregunta": "The word \"clumsy\" in paragraph 1 is closest in meaning to:",
+      "opciones": ["moving in an awkward way", "very fast and strong", "beautiful and elegant", "small and quiet"],
+      "correcta": 0,
+      "explicacion": "\"Clumsy\" es torpe: se mueve sin gracia, lo contrario de elegante.",
+      "evidencia": "out came a large, gray, clumsy bird."
+    },
+    {
+      "id": "q4",
+      "tipo": "detalle",
+      "pregunta": "Where did the duckling spend the rest of the winter?",
+      "opciones": ["In the farmer's house", "Among the reeds", "In a warm country in the south", "With his mother"],
+      "correcta": 1,
+      "explicacion": "Escapó de la casa del granjero y pasó el resto del invierno entre los juncos.",
+      "evidencia": "He escaped again and survived the rest of the winter among the reeds."
+    },
+    {
+      "id": "q5",
+      "tipo": "referencia",
+      "pregunta": "In paragraph 3, who does \"them\" refer to in \"couldn't stop looking at them\"?",
+      "opciones": ["the hunters", "the white birds", "the dogs", "his brothers and sisters"],
+      "correcta": 1,
+      "explicacion": "\"Them\" retoma a las aves blancas que volaban al sur.",
+      "evidencia": "One evening he saw a group of beautiful white birds flying south."
+    },
+    {
+      "id": "q6",
+      "tipo": "inferencia",
+      "pregunta": "Why did the duckling feel a strange love for the white birds?",
+      "opciones": ["Because they gave him food", "Because, without knowing it, he was one of them", "Because they were flying to his mother", "Because they were afraid of hunters"],
+      "correcta": 1,
+      "explicacion": "El texto no lo dice en ese momento, pero el final revela que él también era un cisne: por eso sentía esa atracción.",
+      "evidencia": "he felt a strange love for them, although he didn't know their name."
+    },
+    {
+      "id": "q7",
+      "tipo": "gramatica",
+      "consejo": "g13",
+      "pregunta": "Choose the correct sentence.",
+      "opciones": ["He decided running away.", "He decided to run away.", "He decided run away.", "He decided for run away."],
+      "correcta": 1,
+      "explicacion": "Decide va seguido de to + verbo.",
+      "evidencia": "At last he decided to run away."
+    }
+  ]
+}

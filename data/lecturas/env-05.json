@@ -1,0 +1,87 @@
+{
+  "id": "env-05",
+  "tema": "medio_ambiente",
+  "nivel": "B1",
+  "titulo": "A Thirsty Planet",
+  "minutos": 3,
+  "enfoqueGramatical": "Contables e incontables y presente perfecto",
+  "parrafos": [
+    "From space, the Earth looks like a blue planet, and about 70 percent of its surface is covered by water. So why do millions of people not have enough to drink? The answer is that almost all of that water is salty. Only about 2.5 percent of the water on Earth is fresh, and most of it is frozen in glaciers or hidden deep underground. Less than one percent is easy for people to use.",
+    "At the same time, the demand for water has grown quickly. Farms use about 70 percent of the fresh water that people take from rivers and wells, mainly to grow food. Cities have also become much bigger, and factories need large amounts of water to make clothes, phones and cars.",
+    "In many places, people are taking water from underground faster than rain can replace it. Mexico City is a well-known example. It has pumped so much water from under the ground that parts of the city have sunk several meters over the last century. In 2018, the city of Cape Town, in South Africa, almost reached \"Day Zero\", the day when the taps would stop working. People there had to use no more than 50 liters each per day.",
+    "There are many ways to save water. Farmers can use drip irrigation, which gives each plant only the water it needs. Cities can repair leaking pipes and collect rainwater. At home, a shorter shower or a full washing machine can make a real difference."
+  ],
+  "glosario": [
+    { "palabra": "fresh water", "significado": "agua dulce" },
+    { "palabra": "glacier", "significado": "glaciar" },
+    { "palabra": "well", "significado": "pozo" },
+    { "palabra": "sunk", "significado": "hundido (participio de sink, hundirse)" },
+    { "palabra": "leak", "significado": "tener una fuga, gotear" }
+  ],
+  "preguntas": [
+    {
+      "id": "q1",
+      "tipo": "idea_principal",
+      "pregunta": "What is the text mainly about?",
+      "opciones": ["Why the Earth looks blue from space", "Why fresh water is limited and how to save it", "How glaciers are made in the mountains", "The history of Mexico City and Cape Town"],
+      "correcta": 1,
+      "explicacion": "El texto explica por qué hay poca agua dulce disponible, por qué crece la demanda y cómo ahorrarla.",
+      "evidencia": "So why do millions of people not have enough to drink?"
+    },
+    {
+      "id": "q2",
+      "tipo": "detalle",
+      "pregunta": "How much of the water on Earth is fresh?",
+      "opciones": ["About 70 percent", "About 50 percent", "About 2.5 percent", "Exactly one percent"],
+      "correcta": 2,
+      "explicacion": "Solo cerca del 2.5 % del agua es dulce; el 70 % es la superficie cubierta por agua.",
+      "evidencia": "Only about 2.5 percent of the water on Earth is fresh"
+    },
+    {
+      "id": "q3",
+      "tipo": "detalle",
+      "pregunta": "Who uses most of the fresh water that people take?",
+      "opciones": ["Factories", "Farms", "Homes", "Swimming pools"],
+      "correcta": 1,
+      "explicacion": "Las granjas usan cerca del 70 % del agua dulce que se extrae.",
+      "evidencia": "Farms use about 70 percent of the fresh water that people take from rivers and wells"
+    },
+    {
+      "id": "q4",
+      "tipo": "vocabulario",
+      "pregunta": "The word \"replace\" in paragraph 3 is closest in meaning to:",
+      "opciones": ["put back", "make dirty", "send away", "measure"],
+      "correcta": 0,
+      "explicacion": "\"Replace\" aquí es reponer: la lluvia no alcanza a devolver el agua que se saca.",
+      "evidencia": "faster than rain can replace it."
+    },
+    {
+      "id": "q5",
+      "tipo": "referencia",
+      "pregunta": "In paragraph 3, what does \"It\" refer to in \"It has pumped so much water\"?",
+      "opciones": ["Cape Town", "the rain", "Mexico City", "the underground"],
+      "correcta": 2,
+      "explicacion": "\"It\" retoma a la Ciudad de México, que se menciona justo antes.",
+      "evidencia": "Mexico City is a well-known example."
+    },
+    {
+      "id": "q6",
+      "tipo": "inferencia",
+      "pregunta": "Why have parts of Mexico City sunk?",
+      "opciones": ["Because of earthquakes", "Because too much water was taken from under the ground", "Because the city has too many tall buildings", "Because of heavy rain every summer"],
+      "correcta": 1,
+      "explicacion": "El texto une las dos ideas con \"so much… that\": se sacó tanta agua del subsuelo que el suelo bajó.",
+      "evidencia": "It has pumped so much water from under the ground that parts of the city have sunk several meters"
+    },
+    {
+      "id": "q7",
+      "tipo": "gramatica",
+      "consejo": "g10",
+      "pregunta": "Choose the correct sentence.",
+      "opciones": ["Factories need many water.", "Factories need a lot of water.", "Factories need a few water.", "Factories need waters."],
+      "correcta": 1,
+      "explicacion": "Water es incontable: no lleva many ni a few. Con afirmativos suena natural a lot of.",
+      "evidencia": "factories need large amounts of water to make clothes, phones and cars."
+    }
+  ]
+}

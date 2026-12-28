@@ -1,0 +1,88 @@
+{
+  "id": "cue-08",
+  "tema": "cuentos",
+  "nivel": "B1",
+  "titulo": "The Legend of the Two Volcanoes",
+  "minutos": 3,
+  "enfoqueGramatical": "Pasado simple, pasado continuo y voz pasiva",
+  "parrafos": [
+    "Southeast of Mexico City, two volcanoes rise side by side. One is a mountain with a perfect cone, and it often sends smoke into the sky. The other one is long and white, and many people say that it looks like a woman lying down. Their names are Popocatépetl and Iztaccíhuatl, and an old legend explains why they are together.",
+    "Many centuries ago, a powerful chief had a daughter called Iztaccíhuatl, which means \"white woman\" in Nahuatl. She was in love with Popocatépetl, a brave young warrior. When a war started, the chief made a promise: if Popocatépetl came back victorious, he could marry Iztaccíhuatl.",
+    "The warrior left, and the princess waited for him day after day. But another man, who was jealous, brought her false news. He told her that Popocatépetl had died in battle. Iztaccíhuatl was so sad that she became ill and died a few days later.",
+    "Soon after, Popocatépetl returned with the victory. When he learned what had happened, his heart was broken. He carried her body to the top of the mountains and laid her on a bed of flowers. Then he knelt beside her with a burning torch, so that she would never be in the dark.",
+    "The gods were moved by his love, and they covered both of them with snow and turned them into volcanoes. According to the legend, when Popocatépetl throws out smoke, the warrior is still crying for his princess."
+  ],
+  "glosario": [
+    { "palabra": "cone", "significado": "cono" },
+    { "palabra": "chief", "significado": "jefe, cacique" },
+    { "palabra": "warrior", "significado": "guerrero" },
+    { "palabra": "jealous", "significado": "celoso" },
+    { "palabra": "torch", "significado": "antorcha" }
+  ],
+  "preguntas": [
+    {
+      "id": "q1",
+      "tipo": "idea_principal",
+      "pregunta": "What does the legend explain?",
+      "opciones": ["How the Aztec army won a war", "Why two volcanoes stand side by side", "How to climb a volcano safely", "Why snow falls in the mountains"],
+      "correcta": 1,
+      "explicacion": "La leyenda explica por qué el Popocatépetl y el Iztaccíhuatl están juntos.",
+      "evidencia": "an old legend explains why they are together."
+    },
+    {
+      "id": "q2",
+      "tipo": "detalle",
+      "pregunta": "What does \"Iztaccíhuatl\" mean in Nahuatl?",
+      "opciones": ["Smoking mountain", "Brave warrior", "White woman", "Sleeping princess"],
+      "correcta": 2,
+      "explicacion": "El texto da la traducción: mujer blanca.",
+      "evidencia": "which means \"white woman\" in Nahuatl."
+    },
+    {
+      "id": "q3",
+      "tipo": "detalle",
+      "pregunta": "Why did Iztaccíhuatl become ill?",
+      "opciones": ["A man told her that Popocatépetl was dead", "She was very cold in the mountains", "Her father did not let her marry", "She fought in the war"],
+      "correcta": 0,
+      "explicacion": "Un hombre celoso le llevó la noticia falsa de que Popocatépetl había muerto.",
+      "evidencia": "He told her that Popocatépetl had died in battle."
+    },
+    {
+      "id": "q4",
+      "tipo": "vocabulario",
+      "pregunta": "The word \"victorious\" in paragraph 2 is closest in meaning to:",
+      "opciones": ["having lost the fight", "having won", "very tired", "badly hurt"],
+      "correcta": 1,
+      "explicacion": "\"Victorious\" es victorioso: que ganó. Más adelante el texto dice que regresó \"with the victory\".",
+      "evidencia": "if Popocatépetl came back victorious, he could marry Iztaccíhuatl."
+    },
+    {
+      "id": "q5",
+      "tipo": "referencia",
+      "pregunta": "In paragraph 4, who does \"her\" refer to in \"laid her on a bed of flowers\"?",
+      "opciones": ["the chief's wife", "Iztaccíhuatl", "a goddess", "the mountain"],
+      "correcta": 1,
+      "explicacion": "Popocatépetl llevó el cuerpo de la princesa, Iztaccíhuatl.",
+      "evidencia": "He carried her body to the top of the mountains and laid her on a bed of flowers."
+    },
+    {
+      "id": "q6",
+      "tipo": "inferencia",
+      "pregunta": "According to the legend, what does the smoke from Popocatépetl represent?",
+      "opciones": ["The warrior's sadness that never ends", "The fire of the war", "The anger of the gods", "The torch of the jealous man"],
+      "correcta": 0,
+      "explicacion": "La leyenda relaciona el humo con el guerrero que sigue llorando: su tristeza no se acaba.",
+      "evidencia": "the warrior is still crying for his princess."
+    },
+    {
+      "id": "q7",
+      "tipo": "gramatica",
+      "consejo": "g16",
+      "pregunta": "Choose the correct sentence.",
+      "opciones": ["The gods moved by his love.", "The gods were moved by his love.", "The gods were move by his love.", "The gods was moved by his love."],
+      "correcta": 1,
+      "explicacion": "Voz pasiva en pasado: were (gods es plural) + participio (moved).",
+      "evidencia": "The gods were moved by his love"
+    }
+  ]
+}

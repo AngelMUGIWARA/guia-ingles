@@ -1,0 +1,87 @@
+{
+  "id": "cue-05",
+  "tema": "cuentos",
+  "nivel": "B1",
+  "titulo": "The Boy Who Cried Wolf",
+  "minutos": 3,
+  "enfoqueGramatical": "Pasado continuo y pasado simple",
+  "parrafos": [
+    "Long ago, in a small village in the mountains, there lived a shepherd boy named Peter. Every day he took the village sheep up the hill and watched them while they were eating grass. The work was quiet and lonely, and Peter often felt bored.",
+    "One afternoon, while he was sitting under a tree, he had an idea. He ran toward the village and shouted, \"Wolf! Wolf! A wolf is attacking the sheep!\" The farmers, who were working in the fields, dropped their tools and ran up the hill to help. When they arrived, there was no wolf. Peter was laughing so hard that he could barely stand. The farmers were annoyed, and they went back down the hill without a word.",
+    "A week later, Peter played the same trick. Again the farmers came running, and again they found the sheep eating peacefully. \"If you lie to us again,\" said the oldest farmer, \"nobody will believe you.\"",
+    "Some days later, as the sun was going down, Peter saw something move between the trees. It was a real wolf, and it was coming toward the sheep. Peter ran to the village and shouted as loudly as he could, \"Wolf! Wolf! Please help me!\" This time, the farmers looked at each other and shook their heads. \"He is playing his game again,\" they said, and they continued their work.",
+    "That evening, Peter returned to the village in tears. The wolf had scattered the flock, and many sheep were lost. The oldest farmer put a hand on his shoulder. \"Nobody believes a liar,\" he said gently, \"even when he is telling the truth.\""
+  ],
+  "glosario": [
+    { "palabra": "shepherd", "significado": "pastor" },
+    { "palabra": "bored", "significado": "aburrido" },
+    { "palabra": "trick", "significado": "broma, engaño" },
+    { "palabra": "scatter", "significado": "dispersar" },
+    { "palabra": "flock", "significado": "rebaño" }
+  ],
+  "preguntas": [
+    {
+      "id": "q1",
+      "tipo": "idea_principal",
+      "pregunta": "What is the main lesson of the story?",
+      "opciones": ["Wolves are dangerous animals in the mountains", "Shepherds should never work alone", "People stop believing someone who lies often", "Farmers are too busy to help others"],
+      "correcta": 2,
+      "explicacion": "Lo dice el granjero al final: nadie le cree a un mentiroso, ni siquiera cuando dice la verdad.",
+      "evidencia": "Nobody believes a liar,\" he said gently, \"even when he is telling the truth."
+    },
+    {
+      "id": "q2",
+      "tipo": "detalle",
+      "pregunta": "What were the farmers doing when Peter shouted the first time?",
+      "opciones": ["They were sleeping in their houses", "They were working in the fields", "They were eating with their families", "They were watching the sheep"],
+      "correcta": 1,
+      "explicacion": "Los granjeros trabajaban en los campos y soltaron sus herramientas para subir.",
+      "evidencia": "The farmers, who were working in the fields, dropped their tools"
+    },
+    {
+      "id": "q3",
+      "tipo": "vocabulario",
+      "pregunta": "The word \"annoyed\" in paragraph 2 is closest in meaning to:",
+      "opciones": ["a little angry", "very happy", "very hungry", "a little scared"],
+      "correcta": 0,
+      "explicacion": "\"Annoyed\" es molesto o fastidiado, un poco enojado: subieron corriendo para nada.",
+      "evidencia": "The farmers were annoyed, and they went back down the hill without a word."
+    },
+    {
+      "id": "q4",
+      "tipo": "referencia",
+      "pregunta": "In the last paragraph, who does \"he\" refer to in \"even when he is telling the truth\"?",
+      "opciones": ["the oldest farmer", "the wolf", "any liar", "a sheep"],
+      "correcta": 2,
+      "explicacion": "La frase es general: \"he\" se refiere a cualquier mentiroso (\"a liar\"), no a una persona concreta.",
+      "evidencia": "Nobody believes a liar,\" he said gently, \"even when he is telling the truth."
+    },
+    {
+      "id": "q5",
+      "tipo": "inferencia",
+      "pregunta": "Why did Peter shout \"Wolf!\" the first time?",
+      "opciones": ["Because he saw a wolf near the sheep", "Because he was bored and wanted some fun", "Because the farmers asked him to shout", "Because he wanted to sell the sheep"],
+      "correcta": 1,
+      "explicacion": "El texto dice que se aburría y que se reía sin poder pararse: lo hizo para divertirse.",
+      "evidencia": "The work was quiet and lonely, and Peter often felt bored."
+    },
+    {
+      "id": "q6",
+      "tipo": "detalle",
+      "pregunta": "What did the farmers do the third time Peter shouted?",
+      "opciones": ["They ran up the hill with their tools", "They continued their work", "They called the police", "They went to sleep"],
+      "correcta": 1,
+      "explicacion": "Esa vez no le creyeron y siguieron trabajando.",
+      "evidencia": "they continued their work."
+    },
+    {
+      "id": "q7",
+      "tipo": "gramatica",
+      "pregunta": "Choose the correct sentence.",
+      "opciones": ["While he sat under a tree, he was having an idea.", "While he was sitting under a tree, he had an idea.", "While he was sit under a tree, he had an idea.", "While he sitting under a tree, he had an idea."],
+      "correcta": 1,
+      "explicacion": "La acción larga va en pasado continuo (was sitting) y la acción corta que la interrumpe en pasado simple (had).",
+      "evidencia": "One afternoon, while he was sitting under a tree, he had an idea."
+    }
+  ]
+}
