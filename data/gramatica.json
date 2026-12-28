@@ -463,5 +463,237 @@
         "explicacion": "Dentro de un edificio y de una ciudad se usa in: in an office, in London."
       }
     ]
+  },
+  {
+    "id": "g09",
+    "numero": 9,
+    "titulo": "Artículos a, an y the (y cuándo no van)",
+    "regla": "A/an presenta algo por primera vez o uno cualquiera; the habla de algo ya conocido o único. Con cosas en general (plural o incontable) no va artículo.",
+    "formula": "a + sonido de consonante · an + sonido de vocal · the + algo conocido · Ø + plural o incontable en general",
+    "ejemplos": [
+      { "en": "I saw a dog in the park. The dog was very big.", "es": "Vi un perro en el parque. El perro era muy grande." },
+      { "en": "She is an engineer.", "es": "Ella es ingeniera." },
+      { "en": "Dogs are friendly animals.", "es": "Los perros son animales amigables." }
+    ],
+    "errores": [
+      { "mal": "She is engineer.", "bien": "She is an engineer.", "explicacion": "Las profesiones llevan a o an; en español no se pone artículo, en inglés sí." },
+      { "mal": "The life is beautiful.", "bien": "Life is beautiful.", "explicacion": "Cuando hablas de algo en general (la vida, el amor, los perros) no se usa the." }
+    ],
+    "ejercicios": [
+      {
+        "id": "e1",
+        "tipo": "elegir",
+        "pregunta": "Choose the correct sentence.",
+        "opciones": ["I need a umbrella.", "I need an umbrella.", "I need the umbrella of any kind.", "I need umbrella."],
+        "correcta": 1,
+        "explicacion": "Umbrella empieza con sonido de vocal, así que lleva an."
+      },
+      {
+        "id": "e2",
+        "tipo": "elegir",
+        "pregunta": "Choose the correct sentence.",
+        "opciones": ["The cats sleep a lot, in general.", "Cats sleep a lot.", "A cats sleep a lot.", "The cat sleep a lot."],
+        "correcta": 1,
+        "explicacion": "Para hablar de los gatos en general se usa el plural sin artículo."
+      },
+      {
+        "id": "e3",
+        "tipo": "completar",
+        "instruccion": "Escribe a, an o the.",
+        "oracion": "I bought a book and ___ jacket. The book was cheap.",
+        "respuestas": ["a"],
+        "explicacion": "Es la primera vez que se menciona la chaqueta y jacket empieza con consonante: a."
+      },
+      {
+        "id": "e4",
+        "tipo": "completar",
+        "instruccion": "Escribe a, an o the.",
+        "oracion": "Look at ___ moon tonight!",
+        "respuestas": ["the"],
+        "explicacion": "Solo hay una luna: algo único lleva the."
+      },
+      {
+        "id": "e5",
+        "tipo": "ordenar",
+        "traduccion": "Mi hermano es médico.",
+        "palabras": ["My", "brother", "is", "a", "doctor"],
+        "final": ".",
+        "explicacion": "Las profesiones llevan a o an: is a doctor."
+      }
+    ]
+  },
+  {
+    "id": "g10",
+    "numero": 10,
+    "titulo": "Contables e incontables: much, many, a few, a little",
+    "regla": "Lo que se cuenta (apples, books) usa many y a few; lo que no se cuenta (water, money, time) usa much y a little. Lots of / a lot of sirve para los dos.",
+    "formula": "many / a few + plural contable · much / a little + incontable · a lot of + los dos",
+    "ejemplos": [
+      { "en": "How many eggs do we need?", "es": "¿Cuántos huevos necesitamos?" },
+      { "en": "There isn't much time.", "es": "No hay mucho tiempo." },
+      { "en": "I have a few friends and a little money.", "es": "Tengo unos cuantos amigos y un poco de dinero." }
+    ],
+    "errores": [
+      { "mal": "I have many money.", "bien": "I have a lot of money.", "explicacion": "Money es incontable: no lleva many. En afirmativo suena natural a lot of." },
+      { "mal": "Can you give me an advice?", "bien": "Can you give me some advice?", "explicacion": "Advice (consejo) es incontable en inglés: no lleva a/an ni plural. Para uno: a piece of advice." }
+    ],
+    "ejercicios": [
+      {
+        "id": "e1",
+        "tipo": "elegir",
+        "pregunta": "Choose the correct question.",
+        "opciones": ["How much people came?", "How many people came?", "How many peoples came?", "How much peoples came?"],
+        "correcta": 1,
+        "explicacion": "People es plural contable: how many people."
+      },
+      {
+        "id": "e2",
+        "tipo": "elegir",
+        "pregunta": "Choose the correct sentence.",
+        "opciones": ["We have a few milk.", "We have a little milk.", "We have a few milks.", "We have little milks."],
+        "correcta": 1,
+        "explicacion": "Milk es incontable: a little milk."
+      },
+      {
+        "id": "e3",
+        "tipo": "completar",
+        "instruccion": "Escribe much o many.",
+        "oracion": "There aren't ___ cars on the road today.",
+        "respuestas": ["many"],
+        "explicacion": "Cars es plural contable: many."
+      },
+      {
+        "id": "e4",
+        "tipo": "completar",
+        "instruccion": "Escribe much o many.",
+        "oracion": "How ___ water do you drink every day?",
+        "respuestas": ["much"],
+        "explicacion": "Water es incontable: how much."
+      },
+      {
+        "id": "e5",
+        "tipo": "ordenar",
+        "traduccion": "Necesito un poco de ayuda.",
+        "palabras": ["I", "need", "a", "little", "help"],
+        "final": ".",
+        "explicacion": "Help es incontable, así que lleva a little."
+      }
+    ]
+  },
+  {
+    "id": "g11",
+    "numero": 11,
+    "titulo": "Comparativos y superlativos",
+    "regla": "Adjetivos cortos: -er que / the -est. Adjetivos largos: more que / the most. Good, bad y far son irregulares.",
+    "formula": "corto: taller than · the tallest · largo: more expensive than · the most expensive · good → better → the best · bad → worse → the worst",
+    "ejemplos": [
+      { "en": "My sister is taller than me.", "es": "Mi hermana es más alta que yo." },
+      { "en": "This is the most interesting book in the library.", "es": "Este es el libro más interesante de la biblioteca." },
+      { "en": "Today is better than yesterday.", "es": "Hoy está mejor que ayer." }
+    ],
+    "errores": [
+      { "mal": "She is more tall than her brother.", "bien": "She is taller than her brother.", "explicacion": "Tall es corto: lleva -er, no more." },
+      { "mal": "It is the most good restaurant in town.", "bien": "It is the best restaurant in town.", "explicacion": "Good es irregular: good, better, the best." }
+    ],
+    "ejercicios": [
+      {
+        "id": "e1",
+        "tipo": "elegir",
+        "pregunta": "Choose the correct sentence.",
+        "opciones": ["Russia is bigger than Mexico.", "Russia is more big than Mexico.", "Russia is biggest than Mexico.", "Russia is more bigger than Mexico."],
+        "correcta": 0,
+        "explicacion": "Big es corto: bigger (se duplica la g) + than."
+      },
+      {
+        "id": "e2",
+        "tipo": "elegir",
+        "pregunta": "Choose the correct sentence.",
+        "opciones": ["This is the worse day of my life.", "This is the worst day of my life.", "This is the most bad day of my life.", "This is the baddest day of my life."],
+        "correcta": 1,
+        "explicacion": "Bad es irregular: bad, worse, the worst."
+      },
+      {
+        "id": "e3",
+        "tipo": "completar",
+        "instruccion": "Escribe el comparativo de expensive.",
+        "oracion": "A car is ___ expensive than a bike.",
+        "respuestas": ["more"],
+        "explicacion": "Expensive es largo: more expensive than."
+      },
+      {
+        "id": "e4",
+        "tipo": "completar",
+        "instruccion": "Escribe el superlativo de happy (una palabra).",
+        "oracion": "That was the ___ day of the year.",
+        "respuestas": ["happiest"],
+        "explicacion": "Happy termina en consonante + y: la y cambia a i y se agrega -est."
+      },
+      {
+        "id": "e5",
+        "tipo": "ordenar",
+        "traduccion": "Esta es la montaña más alta de México.",
+        "palabras": ["This", "is", "the", "highest", "mountain", "in", "Mexico"],
+        "final": ".",
+        "explicacion": "Superlativo: the + adjetivo -est. Con lugares se usa in: in Mexico."
+      }
+    ]
+  },
+  {
+    "id": "g12",
+    "numero": 12,
+    "titulo": "Modales: can, should, must, have to y might",
+    "regla": "Los modales van antes del verbo en forma base, sin to (salvo have to) y sin -s con he, she o it.",
+    "formula": "Sujeto + can / should / must / might + verbo base · Sujeto + have to / has to + verbo base",
+    "ejemplos": [
+      { "en": "You should drink more water.", "es": "Deberías tomar más agua." },
+      { "en": "She can speak three languages.", "es": "Ella puede hablar tres idiomas." },
+      { "en": "It might rain this afternoon.", "es": "Puede que llueva esta tarde." }
+    ],
+    "errores": [
+      { "mal": "He cans swim very well.", "bien": "He can swim very well.", "explicacion": "Los modales nunca llevan -s, ni siquiera con he, she o it." },
+      { "mal": "You must to wear a helmet.", "bien": "You must wear a helmet.", "explicacion": "Después de must, can, should y might no va to. La excepción es have to." }
+    ],
+    "ejercicios": [
+      {
+        "id": "e1",
+        "tipo": "elegir",
+        "pregunta": "Choose the best advice.",
+        "opciones": ["You should see a doctor.", "You should to see a doctor.", "You shoulds see a doctor.", "You should seeing a doctor."],
+        "correcta": 0,
+        "explicacion": "Should + verbo base, sin to y sin -s."
+      },
+      {
+        "id": "e2",
+        "tipo": "elegir",
+        "pregunta": "Choose the correct sentence.",
+        "opciones": ["She have to work on Saturday.", "She has to work on Saturday.", "She has work on Saturday to.", "She must to work on Saturday."],
+        "correcta": 1,
+        "explicacion": "Have to sí cambia con she: has to + verbo base."
+      },
+      {
+        "id": "e3",
+        "tipo": "completar",
+        "instruccion": "Escribe can o can't.",
+        "oracion": "I ___ hear you. The music is too loud.",
+        "respuestas": ["can't", "cannot", "can not"],
+        "explicacion": "Si la música está muy fuerte, no puedes oír: can't."
+      },
+      {
+        "id": "e4",
+        "tipo": "completar",
+        "instruccion": "Escribe should, must o might.",
+        "oracion": "Take an umbrella. It ___ rain later.",
+        "respuestas": ["might"],
+        "explicacion": "Might expresa algo posible pero no seguro."
+      },
+      {
+        "id": "e5",
+        "tipo": "ordenar",
+        "traduccion": "No tienes que venir mañana.",
+        "palabras": ["You", "don't", "have", "to", "come", "tomorrow"],
+        "final": ".",
+        "explicacion": "Don't have to significa que no es necesario; mustn't significaría que está prohibido."
+      }
+    ]
   }
 ]

@@ -11,8 +11,9 @@ import { registrarError, responder } from '../js/logica/srs.js';
 const consejos = JSON.parse(fs.readFileSync(new URL('../data/gramatica.json', import.meta.url), 'utf8'));
 const ejercicio = (consejo, id) => consejos.find((c) => c.id === consejo).ejercicios.find((e) => e.id === id);
 
-test('hay 8 consejos, cada uno con los tres tipos de ejercicio', () => {
-  assert.equal(consejos.length, 8);
+test('consejos numerados en orden, cada uno con los tres tipos de ejercicio', () => {
+  assert.equal(consejos.length, 12);
+  consejos.forEach((c, i) => assert.equal(c.id, `g${String(i + 1).padStart(2, '0')}`));
   consejos.forEach((c) => {
     assert.equal(c.ejercicios.length, 5, c.id);
     TIPOS_EJERCICIO.forEach((t) => assert.ok(c.ejercicios.some((e) => e.tipo === t), `${c.id}: ${t}`));
