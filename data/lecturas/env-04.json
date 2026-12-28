@@ -1,0 +1,76 @@
+{
+  "id": "env-04",
+  "tema": "medio_ambiente",
+  "nivel": "A2+",
+  "titulo": "Trees for Tomorrow",
+  "minutos": 2,
+  "enfoqueGramatical": "Futuro con going to y will",
+  "parrafos": [
+    "Every year, the world loses millions of hectares of forest. People cut down trees for wood, and they clear land for farms and cows. When the trees disappear, many animals lose their homes. The soil also gets weak, and heavy rain carries it away.",
+    "Trees are important for the air too. They take carbon dioxide from the air and keep it in their wood and leaves. When people burn or cut forests, this carbon goes back into the air and makes the planet warmer.",
+    "In a small town in Oaxaca, a group of students has a plan. Next month, they are going to plant five hundred trees on a hill near their school. Their teacher, Mr. Ramírez, is going to bring the young trees from a nursery. Each student is going to take care of five trees.",
+    "\"The trees will not grow fast,\" says Ana, one of the students. \"But in ten years, they will be taller than our school. Birds will come back, and the hill will be green again. It is going to be a lot of work, but it will be worth it.\""
+  ],
+  "glosario": [
+    { "palabra": "soil", "significado": "suelo, tierra" },
+    { "palabra": "hill", "significado": "cerro, colina" },
+    { "palabra": "nursery", "significado": "vivero" },
+    { "palabra": "worth", "significado": "que vale la pena" }
+  ],
+  "preguntas": [
+    {
+      "id": "q1",
+      "tipo": "idea_principal",
+      "pregunta": "What is the text mainly about?",
+      "opciones": ["Why forests are disappearing and how some students are going to help", "How the students are going to build a new school", "The life of Mr. Ramírez and his work as a teacher", "Why cows need big farms with a lot of land"],
+      "correcta": 0,
+      "explicacion": "La primera mitad explica por qué se pierden los bosques y la segunda, el plan de los estudiantes para plantar árboles.",
+      "evidencia": "Next month, they are going to plant five hundred trees on a hill near their school."
+    },
+    {
+      "id": "q2",
+      "tipo": "detalle",
+      "pregunta": "What do trees take from the air?",
+      "opciones": ["Water vapor", "Oxygen", "Carbon dioxide", "Smoke"],
+      "correcta": 2,
+      "explicacion": "Los árboles toman dióxido de carbono del aire y lo guardan en su madera y sus hojas.",
+      "evidencia": "They take carbon dioxide from the air and keep it in their wood and leaves."
+    },
+    {
+      "id": "q3",
+      "tipo": "vocabulario",
+      "pregunta": "In paragraph 3, a \"nursery\" is a place where…",
+      "opciones": ["people grow young plants", "people sell old books", "doctors work", "cows eat"],
+      "correcta": 0,
+      "explicacion": "En este texto, el maestro trae árboles jóvenes de un \"nursery\": un vivero, donde se cultivan plantas pequeñas.",
+      "evidencia": "is going to bring the young trees from a nursery."
+    },
+    {
+      "id": "q4",
+      "tipo": "detalle",
+      "pregunta": "How many trees is each student going to take care of?",
+      "opciones": ["Five hundred", "Ten", "Five", "One"],
+      "correcta": 2,
+      "explicacion": "Son quinientos árboles en total, pero cada estudiante cuida cinco.",
+      "evidencia": "Each student is going to take care of five trees."
+    },
+    {
+      "id": "q5",
+      "tipo": "inferencia",
+      "pregunta": "What does Ana think about the project?",
+      "opciones": ["It is easy and fast", "It is hard work, but the result is going to be good", "It is not important for the town", "It is going to fail"],
+      "correcta": 1,
+      "explicacion": "Ana reconoce que será mucho trabajo, pero dice que valdrá la pena: espera un buen resultado.",
+      "evidencia": "It is going to be a lot of work, but it will be worth it."
+    },
+    {
+      "id": "q6",
+      "tipo": "gramatica",
+      "pregunta": "Choose the correct sentence.",
+      "opciones": ["They going to plant trees next month.", "They are going to plant trees next month.", "They are going plant trees next month.", "They are go to plant trees next month."],
+      "correcta": 1,
+      "explicacion": "Para planes se usa be (are) + going to + verbo base. Faltan partes en las demás.",
+      "evidencia": "Next month, they are going to plant five hundred trees on a hill near their school."
+    }
+  ]
+}

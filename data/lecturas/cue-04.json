@@ -1,0 +1,79 @@
+{
+  "id": "cue-04",
+  "tema": "cuentos",
+  "nivel": "A2+",
+  "titulo": "The Fox and the Crow",
+  "minutos": 2,
+  "enfoqueGramatical": "Pasado simple",
+  "parrafos": [
+    "One sunny morning, a crow found a piece of cheese near a farmhouse. She picked it up with her beak and flew to the top of a tall tree. She wanted to eat her breakfast in peace.",
+    "A hungry fox walked under the tree and saw the crow with the cheese. He wanted the cheese very much, but he could not climb the tree. So he sat down and thought for a moment. Then he smiled and looked up.",
+    "\"Good morning, beautiful bird!\" he said. \"Your feathers are so shiny, and your eyes are so bright. You are the most beautiful bird in the forest. I am sure your voice is beautiful too. Please, sing a song for me!\"",
+    "The crow felt very proud. People never said nice things about her voice. She opened her beak and sang, \"Caw! Caw!\" At that moment, the cheese fell down. The fox caught it in his mouth and ate it quickly.",
+    "\"Thank you,\" said the fox. \"Your voice is not very good, but your cheese is delicious. Here is some free advice: do not trust sweet words from strangers.\" The crow was sad and hungry, but she learned an important lesson."
+  ],
+  "glosario": [
+    { "palabra": "beak", "significado": "pico" },
+    { "palabra": "climb", "significado": "trepar" },
+    { "palabra": "feather", "significado": "pluma" },
+    { "palabra": "proud", "significado": "orgulloso" },
+    { "palabra": "trust", "significado": "confiar" }
+  ],
+  "preguntas": [
+    {
+      "id": "q1",
+      "tipo": "idea_principal",
+      "pregunta": "What is the main lesson of the story?",
+      "opciones": ["Crows sing better than foxes", "Be careful with sweet words from strangers", "Always share your food", "Cheese is the best breakfast"],
+      "correcta": 1,
+      "explicacion": "La enseñanza la dice el zorro al final: no confíes en palabras bonitas de desconocidos. Las demás opciones usan elementos del cuento, pero no son su lección.",
+      "evidencia": "do not trust sweet words from strangers."
+    },
+    {
+      "id": "q2",
+      "tipo": "detalle",
+      "pregunta": "Why didn't the fox take the cheese from the tree?",
+      "opciones": ["He was not hungry", "He could not climb the tree", "The crow was too big", "He did not like cheese"],
+      "correcta": 1,
+      "explicacion": "El zorro quería el queso, pero no podía subir al árbol.",
+      "evidencia": "but he could not climb the tree."
+    },
+    {
+      "id": "q3",
+      "tipo": "vocabulario",
+      "pregunta": "The word \"proud\" in paragraph 4 is closest in meaning to:",
+      "opciones": ["very happy with herself", "very angry with the fox", "very tired after singing", "very scared of the fox"],
+      "correcta": 0,
+      "explicacion": "\"Proud\" es orgulloso: el cuervo se sintió muy contento consigo mismo por los halagos.",
+      "evidencia": "The crow felt very proud."
+    },
+    {
+      "id": "q4",
+      "tipo": "referencia",
+      "pregunta": "In paragraph 4, what does \"it\" refer to in \"The fox caught it in his mouth\"?",
+      "opciones": ["the beak", "the song", "the cheese", "the tree"],
+      "correcta": 2,
+      "explicacion": "Lo que cayó justo antes es el queso, y eso es lo que el zorro atrapó.",
+      "evidencia": "At that moment, the cheese fell down."
+    },
+    {
+      "id": "q5",
+      "tipo": "inferencia",
+      "pregunta": "Why did the fox say nice things to the crow?",
+      "opciones": ["Because he really loved her voice", "Because he wanted her to open her beak", "Because he wanted to be her friend", "Because he was sorry for her"],
+      "correcta": 1,
+      "explicacion": "El zorro no podía subir al árbol: con los halagos logró que el cuervo cantara y soltara el queso. Al final reconoce que su voz no es buena.",
+      "evidencia": "Please, sing a song for me!"
+    },
+    {
+      "id": "q6",
+      "tipo": "gramatica",
+      "verbo": "catch",
+      "pregunta": "Choose the correct sentence.",
+      "opciones": ["The fox catched the cheese.", "The fox caught the cheese.", "The fox catch the cheese yesterday.", "The fox was catch the cheese."],
+      "correcta": 1,
+      "explicacion": "Catch es irregular: catch, caught, caught. No se le agrega -ed.",
+      "evidencia": "The fox caught it in his mouth and ate it quickly."
+    }
+  ]
+}

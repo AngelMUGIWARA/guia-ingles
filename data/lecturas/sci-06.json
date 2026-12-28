@@ -1,0 +1,86 @@
+{
+  "id": "sci-06",
+  "tema": "ciencia",
+  "nivel": "B1",
+  "titulo": "How Vaccines Train the Body",
+  "minutos": 3,
+  "enfoqueGramatical": "Voz pasiva y oraciones de relativo",
+  "parrafos": [
+    "Every day, your body meets millions of germs. Most of them are harmless, but some, like the viruses that cause measles or the flu, can make you very sick. Your body has a defense team called the immune system. When a new germ enters, the immune system needs time to learn how to fight it, and during that time you can become ill.",
+    "A vaccine gives the immune system a chance to practice. It contains a weakened or dead germ, a small piece of one, or instructions that teach your cells to make that piece. These cannot cause the disease, but they look enough like the real germ. The body reacts by producing antibodies, special proteins that attack the germ, and memory cells that remember it for years.",
+    "If the real germ arrives later, the memory cells recognize it immediately. The body attacks it so quickly that the person usually doesn't get sick at all, or only gets a mild illness.",
+    "The first vaccine was developed by Edward Jenner, an English doctor, in 1796. He noticed that milkmaids with cowpox, a mild disease, did not get smallpox, a much more dangerous one. Thanks to vaccines, the World Health Organization announced in 1980 that smallpox was gone from the planet. When most people in a community are vaccinated, germs have fewer chances to spread, and this also protects babies and people who cannot receive certain vaccines."
+  ],
+  "glosario": [
+    { "palabra": "germ", "significado": "germen, microbio" },
+    { "palabra": "harmless", "significado": "inofensivo" },
+    { "palabra": "weakened", "significado": "debilitado" },
+    { "palabra": "spread", "significado": "propagarse" }
+  ],
+  "preguntas": [
+    {
+      "id": "q1",
+      "tipo": "idea_principal",
+      "pregunta": "What is the text mainly about?",
+      "opciones": ["Why germs are always dangerous", "The life of Edward Jenner", "How vaccines teach the body to fight diseases", "How to cure the flu at home"],
+      "correcta": 2,
+      "explicacion": "Todo el texto explica cómo la vacuna \"entrena\" al sistema inmunitario. Jenner aparece solo como parte de la historia.",
+      "evidencia": "A vaccine gives the immune system a chance to practice."
+    },
+    {
+      "id": "q2",
+      "tipo": "detalle",
+      "pregunta": "What do memory cells do?",
+      "opciones": ["They cause the disease", "They remember the germ for years", "They make new vaccines", "They clean the air"],
+      "correcta": 1,
+      "explicacion": "Las células de memoria recuerdan al germen durante años.",
+      "evidencia": "memory cells that remember it for years."
+    },
+    {
+      "id": "q3",
+      "tipo": "vocabulario",
+      "pregunta": "The word \"mild\" in paragraph 3 is closest in meaning to:",
+      "opciones": ["very serious", "not strong", "new", "long"],
+      "correcta": 1,
+      "explicacion": "\"Mild\" es leve: una enfermedad poco fuerte.",
+      "evidencia": "or only gets a mild illness."
+    },
+    {
+      "id": "q4",
+      "tipo": "referencia",
+      "pregunta": "In paragraph 2, what does \"These\" refer to in \"These cannot cause the disease\"?",
+      "opciones": ["the antibodies", "the cells of the body", "the things inside the vaccine", "the real germs"],
+      "correcta": 2,
+      "explicacion": "\"These\" retoma lo que contiene la vacuna: el germen debilitado o muerto, un pedazo, o las instrucciones.",
+      "evidencia": "These cannot cause the disease, but they look enough like the real germ."
+    },
+    {
+      "id": "q5",
+      "tipo": "detalle",
+      "pregunta": "What did Edward Jenner notice?",
+      "opciones": ["Milkmaids with cowpox did not get smallpox", "Cows never get sick", "Smallpox was a mild disease", "Children did not need vaccines"],
+      "correcta": 0,
+      "explicacion": "Jenner vio que las ordeñadoras que tenían viruela de las vacas no se enfermaban de viruela.",
+      "evidencia": "He noticed that milkmaids with cowpox, a mild disease, did not get smallpox"
+    },
+    {
+      "id": "q6",
+      "tipo": "inferencia",
+      "pregunta": "Why does vaccinating many people also protect babies?",
+      "opciones": ["Because babies receive the vaccine through the air", "Because germs have fewer chances to reach them", "Because babies have more memory cells", "Because babies never get sick"],
+      "correcta": 1,
+      "explicacion": "Si casi nadie se contagia, el germen tiene menos oportunidades de llegar a quien no puede vacunarse.",
+      "evidencia": "germs have fewer chances to spread"
+    },
+    {
+      "id": "q7",
+      "tipo": "gramatica",
+      "consejo": "g16",
+      "pregunta": "Choose the correct sentence.",
+      "opciones": ["The first vaccine developed Edward Jenner.", "The first vaccine was develop by Edward Jenner.", "The first vaccine was developed by Edward Jenner.", "The first vaccine is developed by Edward Jenner in 1796."],
+      "correcta": 2,
+      "explicacion": "Pasiva en pasado: was + participio (developed) + by + quién lo hizo.",
+      "evidencia": "The first vaccine was developed by Edward Jenner, an English doctor, in 1796."
+    }
+  ]
+}

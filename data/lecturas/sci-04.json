@@ -1,0 +1,77 @@
+{
+  "id": "sci-04",
+  "tema": "ciencia",
+  "nivel": "A2+",
+  "titulo": "The Busy Life of a Honey Bee",
+  "minutos": 2,
+  "enfoqueGramatical": "Presente simple",
+  "parrafos": [
+    "A honey bee colony is like a small city. Thousands of bees live together in one hive, and every bee has a job. There is only one queen. She is bigger than the other bees, and her job is to lay eggs. In summer, she can lay more than one thousand eggs in a day.",
+    "Most of the bees in the hive are workers, and they are all female. Young workers stay inside. They clean the hive, feed the babies and make wax. Older workers fly out of the hive and look for flowers. In summer, a worker bee lives for only five or six weeks, so the work never stops.",
+    "When a worker finds good flowers, she goes back to the hive and dances. Her dance shows the other bees the way to the flowers. Then they fly there and collect nectar, a sweet liquid inside the flowers. Back in the hive, they change the nectar into honey and keep it for the winter.",
+    "Bees are also important for people. When they move from flower to flower, they carry pollen. Plants need this pollen to make fruit. Many fruits, like apples and cherries, need bees. So the next time you eat an apple, remember the little workers in the hive."
+  ],
+  "glosario": [
+    { "palabra": "hive", "significado": "colmena" },
+    { "palabra": "lay", "significado": "poner (huevos)" },
+    { "palabra": "wax", "significado": "cera" },
+    { "palabra": "pollen", "significado": "polen" }
+  ],
+  "preguntas": [
+    {
+      "id": "q1",
+      "tipo": "idea_principal",
+      "pregunta": "What is the text mainly about?",
+      "opciones": ["How bees make candles from the wax in the hive", "How a bee colony works and why bees are important", "Why bees are dangerous for people and animals", "How to keep a hive of bees at home in the city"],
+      "correcta": 1,
+      "explicacion": "El texto describe quién hace qué dentro de la colmena y termina con la importancia de las abejas para las frutas. Las velas o el peligro no aparecen.",
+      "evidencia": "Thousands of bees live together in one hive, and every bee has a job."
+    },
+    {
+      "id": "q2",
+      "tipo": "detalle",
+      "pregunta": "What do young workers do?",
+      "opciones": ["They fly out to find flowers", "They lay eggs", "They clean the hive and feed the babies", "They dance for the queen"],
+      "correcta": 2,
+      "explicacion": "Las obreras jóvenes se quedan dentro: limpian, alimentan a las crías y hacen cera. Volar a buscar flores es trabajo de las mayores.",
+      "evidencia": "They clean the hive, feed the babies and make wax."
+    },
+    {
+      "id": "q3",
+      "tipo": "vocabulario",
+      "pregunta": "The word \"collect\" in paragraph 3 is closest in meaning to:",
+      "opciones": ["throw away on the ground", "take and bring together", "drink very slowly", "paint with bright colors"],
+      "correcta": 1,
+      "explicacion": "\"Collect\" es juntar o recoger: las abejas recogen néctar de muchas flores.",
+      "evidencia": "Then they fly there and collect nectar, a sweet liquid inside the flowers."
+    },
+    {
+      "id": "q4",
+      "tipo": "referencia",
+      "pregunta": "In paragraph 3, who does \"she\" refer to in \"she goes back to the hive and dances\"?",
+      "opciones": ["the queen", "a worker bee", "a flower", "a baby bee"],
+      "correcta": 1,
+      "explicacion": "\"She\" retoma el sujeto de la primera parte de la oración: a worker, la obrera que encontró flores.",
+      "evidencia": "When a worker finds good flowers, she goes back to the hive and dances."
+    },
+    {
+      "id": "q5",
+      "tipo": "inferencia",
+      "pregunta": "Why does the text say \"the work never stops\"?",
+      "opciones": ["Because worker bees live a short time and new bees take their place", "Because bees do not sleep at all during the cold winter", "Because the queen works all day and all night", "Because there are not many flowers in the summer"],
+      "correcta": 0,
+      "explicacion": "Si cada obrera vive pocas semanas, siempre hay abejas nuevas que siguen con el trabajo. El texto no lo dice así, pero lo da a entender con \"so\".",
+      "evidencia": "In summer, a worker bee lives for only five or six weeks, so the work never stops."
+    },
+    {
+      "id": "q6",
+      "tipo": "gramatica",
+      "consejo": "g02",
+      "pregunta": "Choose the correct sentence.",
+      "opciones": ["The queen lay eggs every day.", "The queen lays eggs every day.", "The queen laying eggs every day.", "The queen is lay eggs every day."],
+      "correcta": 1,
+      "explicacion": "En presente simple, con he, she o it el verbo lleva -s. \"The queen\" equivale a she, así que es \"lays\".",
+      "evidencia": "When a worker finds good flowers, she goes back to the hive and dances."
+    }
+  ]
+}

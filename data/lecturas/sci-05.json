@@ -1,0 +1,87 @@
+{
+  "id": "sci-05",
+  "tema": "ciencia",
+  "nivel": "B1",
+  "titulo": "A Pump That Never Rests",
+  "minutos": 3,
+  "enfoqueGramatical": "Presente perfecto y oraciones de relativo",
+  "parrafos": [
+    "Put your hand on the center of your chest, a little to the left, and you will feel it: your heart, a muscle about the size of your fist. It has been working since before you were born, and it will keep working every second of your life. In one day, it beats around 100,000 times.",
+    "The heart is a pump with four rooms, which are called chambers. The two upper chambers receive blood, and the two lower chambers push it out. The right side sends blood to the lungs, where it picks up oxygen. The left side, which is stronger, pumps this oxygen-rich blood to the rest of the body through tubes called arteries.",
+    "Blood that has delivered its oxygen returns to the heart through the veins, and the trip starts again. In an adult at rest, the whole journey takes about one minute. Doctors check how hard the heart is working by counting the beats per minute. For most adults at rest, a normal heart rate is between 60 and 100.",
+    "Like other muscles, the heart gets stronger with exercise. If you walk, swim or ride a bike regularly, your heart will be able to pump more blood with each beat, so it won't need to beat as fast. Sleeping well, eating vegetables and not smoking also help. Many studies have shown that people who stay active have fewer heart problems as they get older."
+  ],
+  "glosario": [
+    { "palabra": "chest", "significado": "pecho" },
+    { "palabra": "fist", "significado": "puño" },
+    { "palabra": "pump", "significado": "bomba; bombear" },
+    { "palabra": "beat", "significado": "latir; latido" },
+    { "palabra": "vein", "significado": "vena" }
+  ],
+  "preguntas": [
+    {
+      "id": "q1",
+      "tipo": "idea_principal",
+      "pregunta": "What is the text mainly about?",
+      "opciones": ["The history of heart surgery in hospitals", "How the heart works and how to keep it healthy", "Why doctors use machines to check the body", "How the lungs make oxygen for the blood"],
+      "correcta": 1,
+      "explicacion": "El texto explica cómo bombea el corazón, cómo viaja la sangre y qué lo mantiene sano. La cirugía o las máquinas no aparecen.",
+      "evidencia": "The heart is a pump with four rooms, which are called chambers."
+    },
+    {
+      "id": "q2",
+      "tipo": "detalle",
+      "pregunta": "Where does the right side of the heart send blood?",
+      "opciones": ["To the arms", "To the brain", "To the lungs", "To the legs"],
+      "correcta": 2,
+      "explicacion": "El lado derecho manda la sangre a los pulmones para que tome oxígeno.",
+      "evidencia": "The right side sends blood to the lungs, where it picks up oxygen."
+    },
+    {
+      "id": "q3",
+      "tipo": "detalle",
+      "pregunta": "What is a normal resting heart rate for most adults?",
+      "opciones": ["Between 10 and 50 beats per minute", "Between 60 and 100 beats per minute", "About 100,000 beats per minute", "More than 200 beats per minute"],
+      "correcta": 1,
+      "explicacion": "En reposo, lo normal para la mayoría de los adultos es de 60 a 100 latidos por minuto. Los 100,000 son latidos por día.",
+      "evidencia": "For most adults at rest, a normal heart rate is between 60 and 100."
+    },
+    {
+      "id": "q4",
+      "tipo": "vocabulario",
+      "pregunta": "The word \"delivered\" in paragraph 3 is closest in meaning to:",
+      "opciones": ["taken to the place where it is needed", "lost somewhere on the way back", "made again inside the heart", "cleaned by the lungs and the veins"],
+      "correcta": 0,
+      "explicacion": "\"Deliver\" es entregar o llevar algo a donde se necesita: la sangre ya entregó su oxígeno al cuerpo.",
+      "evidencia": "Blood that has delivered its oxygen returns to the heart through the veins"
+    },
+    {
+      "id": "q5",
+      "tipo": "referencia",
+      "pregunta": "In paragraph 2, what does \"it\" refer to in \"where it picks up oxygen\"?",
+      "opciones": ["the heart", "the blood", "the lung", "the chamber"],
+      "correcta": 1,
+      "explicacion": "Lo que viaja a los pulmones y toma oxígeno es la sangre.",
+      "evidencia": "The right side sends blood to the lungs, where it picks up oxygen."
+    },
+    {
+      "id": "q6",
+      "tipo": "inferencia",
+      "pregunta": "Why does the heart of an active person not need to beat as fast?",
+      "opciones": ["Because it is smaller", "Because it pumps more blood with each beat", "Because it stops at night", "Because active people have more veins"],
+      "correcta": 1,
+      "explicacion": "Si cada latido mueve más sangre, hacen falta menos latidos para mover la misma cantidad.",
+      "evidencia": "your heart will be able to pump more blood with each beat, so it won't need to beat as fast."
+    },
+    {
+      "id": "q7",
+      "tipo": "gramatica",
+      "consejo": "g07",
+      "pregunta": "Choose the correct sentence.",
+      "opciones": ["Your heart works since you were born.", "Your heart has been working since before you were born.", "Your heart is working since you born.", "Your heart worked since you are born."],
+      "correcta": 1,
+      "explicacion": "Para algo que empezó en el pasado y sigue hoy, con since, se usa el presente perfecto: has been working.",
+      "evidencia": "It has been working since before you were born"
+    }
+  ]
+}

@@ -1,0 +1,87 @@
+{
+  "id": "sci-07",
+  "tema": "ciencia",
+  "nivel": "B1",
+  "titulo": "The Invisible Force of Magnets",
+  "minutos": 2,
+  "enfoqueGramatical": "Presente perfecto y voz pasiva",
+  "parrafos": [
+    "More than two thousand years ago, people in ancient Greece and China discovered a strange black rock that could pull pieces of iron toward it. Today we call this rock magnetite. Over the centuries, people have learned to make magnets from iron and other metals, and now magnets are everywhere: in fridge doors, headphones, computers and electric cars.",
+    "Every magnet has two ends, called the north pole and the south pole. If you bring two magnets close together, opposite poles attract each other, while the same poles push each other away. This is why a magnet sticks to your fridge but jumps away from another magnet when you turn it around. Only a few metals, such as iron, nickel and cobalt, are attracted by magnets. Gold, copper and aluminum are not.",
+    "The Earth itself acts like a giant magnet because of the movement of hot liquid metal deep inside the planet. That is why the needle of a compass, which is a small magnet, always points north. Sailors have used compasses for about a thousand years to find their way at sea.",
+    "When electricity flows through a wire wrapped around a piece of iron, it creates an electromagnet, which can be turned on and off. Electromagnets are used in electric motors, in hospital scanners and in some very fast trains that float above the tracks."
+  ],
+  "glosario": [
+    { "palabra": "pull", "significado": "jalar, atraer" },
+    { "palabra": "pole", "significado": "polo" },
+    { "palabra": "needle", "significado": "aguja" },
+    { "palabra": "wire", "significado": "cable, alambre" },
+    { "palabra": "float", "significado": "flotar" }
+  ],
+  "preguntas": [
+    {
+      "id": "q1",
+      "tipo": "idea_principal",
+      "pregunta": "What is the text mainly about?",
+      "opciones": ["How to make a compass at home with a needle", "What magnets are, how they work and how people use them", "The history of sailors and ships in ancient Greece", "Why gold and copper are more expensive than iron"],
+      "correcta": 1,
+      "explicacion": "El texto va de la piedra imán a los polos, la Tierra como imán y los electroimanes: qué son, cómo funcionan y para qué se usan.",
+      "evidencia": "Every magnet has two ends, called the north pole and the south pole."
+    },
+    {
+      "id": "q2",
+      "tipo": "detalle",
+      "pregunta": "What happens when two north poles come close?",
+      "opciones": ["They attract each other", "They push each other away", "They become one magnet", "Nothing happens"],
+      "correcta": 1,
+      "explicacion": "Polos iguales se repelen; los opuestos se atraen.",
+      "evidencia": "while the same poles push each other away."
+    },
+    {
+      "id": "q3",
+      "tipo": "detalle",
+      "pregunta": "Which metal is attracted by a magnet?",
+      "opciones": ["Gold", "Copper", "Nickel", "Aluminum"],
+      "correcta": 2,
+      "explicacion": "Solo algunos metales, como el hierro, el níquel y el cobalto, son atraídos. El oro, el cobre y el aluminio no.",
+      "evidencia": "such as iron, nickel and cobalt, are attracted by magnets."
+    },
+    {
+      "id": "q4",
+      "tipo": "vocabulario",
+      "pregunta": "The word \"sticks\" in paragraph 2 is closest in meaning to:",
+      "opciones": ["stays attached", "breaks into pieces", "falls to the floor", "shines in the light"],
+      "correcta": 0,
+      "explicacion": "\"Stick\" es pegarse o quedarse adherido: el imán se queda pegado al refrigerador.",
+      "evidencia": "This is why a magnet sticks to your fridge"
+    },
+    {
+      "id": "q5",
+      "tipo": "referencia",
+      "pregunta": "In paragraph 4, what does \"which\" refer to in \"which can be turned on and off\"?",
+      "opciones": ["the electricity", "the wire", "the electromagnet", "the piece of iron"],
+      "correcta": 2,
+      "explicacion": "\"Which\" se refiere a lo que se nombra justo antes: el electroimán.",
+      "evidencia": "it creates an electromagnet, which can be turned on and off."
+    },
+    {
+      "id": "q6",
+      "tipo": "inferencia",
+      "pregunta": "Why are electromagnets useful in machines like motors?",
+      "opciones": ["They are cheaper than rocks", "They can be turned on and off", "They work without electricity", "They are made of gold"],
+      "correcta": 1,
+      "explicacion": "A diferencia de un imán normal, un electroimán se puede encender y apagar, y eso permite controlarlo dentro de una máquina.",
+      "evidencia": "it creates an electromagnet, which can be turned on and off."
+    },
+    {
+      "id": "q7",
+      "tipo": "gramatica",
+      "consejo": "g15",
+      "pregunta": "Choose the correct sentence.",
+      "opciones": ["A compass is a tool who shows north.", "A compass is a tool which shows north.", "A compass is a tool where shows north.", "A compass is a tool which it shows north."],
+      "correcta": 1,
+      "explicacion": "Para cosas se usa which (o that), y no se repite el sujeto con it.",
+      "evidencia": "the needle of a compass, which is a small magnet, always points north."
+    }
+  ]
+}

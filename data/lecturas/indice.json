@@ -24,6 +24,14 @@
     "enfoqueGramatical": "Pasado simple con verbos irregulares"
   },
   {
+    "id": "sci-04",
+    "tema": "ciencia",
+    "nivel": "A2+",
+    "titulo": "The Busy Life of a Honey Bee",
+    "minutos": 2,
+    "enfoqueGramatical": "Presente simple"
+  },
+  {
     "id": "cue-01",
     "tema": "cuentos",
     "nivel": "A2+",
@@ -44,6 +52,14 @@
     "tema": "cuentos",
     "nivel": "A2+",
     "titulo": "The Emperor's New Clothes",
+    "minutos": 2,
+    "enfoqueGramatical": "Pasado simple"
+  },
+  {
+    "id": "cue-04",
+    "tema": "cuentos",
+    "nivel": "A2+",
+    "titulo": "The Fox and the Crow",
     "minutos": 2,
     "enfoqueGramatical": "Pasado simple"
   },
@@ -70,5 +86,37 @@
     "titulo": "A Bluer Sky for Lucía",
     "minutos": 2,
     "enfoqueGramatical": "Futuro con going to y will"
+  },
+  {
+    "id": "env-04",
+    "tema": "medio_ambiente",
+    "nivel": "A2+",
+    "titulo": "Trees for Tomorrow",
+    "minutos": 2,
+    "enfoqueGramatical": "Futuro con going to y will"
+  },
+  {
+    "id": "sci-05",
+    "tema": "ciencia",
+    "nivel": "B1",
+    "titulo": "A Pump That Never Rests",
+    "minutos": 3,
+    "enfoqueGramatical": "Presente perfecto y oraciones de relativo"
+  },
+  {
+    "id": "sci-06",
+    "tema": "ciencia",
+    "nivel": "B1",
+    "titulo": "How Vaccines Train the Body",
+    "minutos": 3,
+    "enfoqueGramatical": "Voz pasiva y oraciones de relativo"
+  },
+  {
+    "id": "sci-07",
+    "tema": "ciencia",
+    "nivel": "B1",
+    "titulo": "The Invisible Force of Magnets",
+    "minutos": 2,
+    "enfoqueGramatical": "Presente perfecto y voz pasiva"
   }
 ]
