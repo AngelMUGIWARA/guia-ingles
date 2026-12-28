@@ -695,5 +695,237 @@
         "explicacion": "Don't have to significa que no es necesario; mustn't significaría que está prohibido."
       }
     ]
+  },
+  {
+    "id": "g13",
+    "numero": 13,
+    "titulo": "Verbo con -ing o con to",
+    "regla": "Después de algunos verbos va otro verbo con -ing (enjoy, finish, avoid, mind); después de otros va to + verbo (want, need, decide, hope). Después de una preposición siempre va -ing.",
+    "formula": "enjoy / finish / avoid / mind + verbo-ing · want / need / decide / hope / plan + to + verbo · preposición + verbo-ing",
+    "ejemplos": [
+      { "en": "I enjoy working with people.", "es": "Disfruto trabajar con gente." },
+      { "en": "We decided to take the train.", "es": "Decidimos tomar el tren." },
+      { "en": "She is good at solving problems.", "es": "Ella es buena para resolver problemas." }
+    ],
+    "errores": [
+      { "mal": "I want go home.", "bien": "I want to go home.", "explicacion": "Want siempre lleva to antes del otro verbo." },
+      { "mal": "Thank you for help me.", "bien": "Thank you for helping me.", "explicacion": "Después de una preposición (for, at, about, without) el verbo va con -ing." }
+    ],
+    "ejercicios": [
+      {
+        "id": "e1",
+        "tipo": "elegir",
+        "pregunta": "Choose the correct sentence.",
+        "opciones": ["He finished to write the report.", "He finished writing the report.", "He finished write the report.", "He finished for writing the report."],
+        "correcta": 1,
+        "explicacion": "Finish va seguido de verbo con -ing."
+      },
+      {
+        "id": "e2",
+        "tipo": "elegir",
+        "pregunta": "Choose the correct sentence.",
+        "opciones": ["They hope visiting Canada.", "They hope to visit Canada.", "They hope visit Canada.", "They hope for visit Canada."],
+        "correcta": 1,
+        "explicacion": "Hope va seguido de to + verbo."
+      },
+      {
+        "id": "e3",
+        "tipo": "completar",
+        "instruccion": "Escribe el verbo smoke en la forma correcta.",
+        "oracion": "You should avoid ___ near children.",
+        "respuestas": ["smoking"],
+        "explicacion": "Avoid va seguido de verbo con -ing."
+      },
+      {
+        "id": "e4",
+        "tipo": "completar",
+        "instruccion": "Escribe el verbo learn en la forma correcta (puede ser más de una palabra).",
+        "oracion": "I need ___ English for my job.",
+        "respuestas": ["to learn"],
+        "explicacion": "Need va seguido de to + verbo."
+      },
+      {
+        "id": "e5",
+        "tipo": "ordenar",
+        "traduccion": "¿Te molesta esperar unos minutos?",
+        "palabras": ["Do", "you", "mind", "waiting", "a", "few", "minutes"],
+        "final": "?",
+        "explicacion": "Mind va seguido de -ing: mind waiting."
+      }
+    ]
+  },
+  {
+    "id": "g14",
+    "numero": 14,
+    "titulo": "Condicionales cero, primero y segundo",
+    "regla": "Cero: hechos que siempre pasan. Primero: algo posible en el futuro. Segundo: algo imaginario o poco probable. Después de if no se usa will ni would.",
+    "formula": "Cero: If + presente, presente · Primero: If + presente, will + verbo · Segundo: If + pasado, would + verbo",
+    "ejemplos": [
+      { "en": "If you heat ice, it melts.", "es": "Si calientas el hielo, se derrite." },
+      { "en": "If it rains tomorrow, we will stay home.", "es": "Si llueve mañana, nos quedaremos en casa." },
+      { "en": "If I had more time, I would learn to play the guitar.", "es": "Si tuviera más tiempo, aprendería a tocar la guitarra." }
+    ],
+    "errores": [
+      { "mal": "If it will rain, I will take a taxi.", "bien": "If it rains, I will take a taxi.", "explicacion": "En la parte con if va presente aunque hables del futuro." },
+      { "mal": "If I would have money, I would travel.", "bien": "If I had money, I would travel.", "explicacion": "En el segundo condicional, la parte con if va en pasado; would solo va en la otra parte." }
+    ],
+    "ejercicios": [
+      {
+        "id": "e1",
+        "tipo": "elegir",
+        "pregunta": "Choose the correct sentence.",
+        "opciones": ["If you will study, you pass.", "If you study, you will pass.", "If you studied, you will pass.", "If you study, you would passed."],
+        "correcta": 1,
+        "explicacion": "Primer condicional: if + presente, will + verbo."
+      },
+      {
+        "id": "e2",
+        "tipo": "elegir",
+        "pregunta": "Choose the correct sentence.",
+        "opciones": ["If I was rich, I will buy a boat.", "If I were rich, I would buy a boat.", "If I am rich, I would buy a boat.", "If I would be rich, I bought a boat."],
+        "correcta": 1,
+        "explicacion": "Segundo condicional para algo imaginario: if + pasado (were), would + verbo."
+      },
+      {
+        "id": "e3",
+        "tipo": "completar",
+        "instruccion": "Escribe el verbo boil en la forma correcta (condicional cero).",
+        "oracion": "If you heat water to 100 °C, it ___.",
+        "respuestas": ["boils"],
+        "explicacion": "Es un hecho que siempre pasa: presente en las dos partes, y con it lleva -s."
+      },
+      {
+        "id": "e4",
+        "tipo": "completar",
+        "instruccion": "Escribe una palabra para completar el primer condicional.",
+        "oracion": "If you call me, I ___ help you.",
+        "respuestas": ["will"],
+        "explicacion": "Primer condicional: la otra parte lleva will + verbo."
+      },
+      {
+        "id": "e5",
+        "tipo": "ordenar",
+        "traduccion": "Si yo fuera tú, aceptaría el trabajo.",
+        "palabras": ["If", "I", "were", "you,", "I", "would", "accept", "the", "job"],
+        "final": ".",
+        "explicacion": "Para dar un consejo imaginándote en el lugar del otro se usa If I were you, I would…"
+      }
+    ]
+  },
+  {
+    "id": "g15",
+    "numero": 15,
+    "titulo": "Oraciones de relativo: who, which, that y where",
+    "regla": "Who para personas, which para cosas, that para personas o cosas, y where para lugares. El pronombre relativo reemplaza al sujeto u objeto: no se repite.",
+    "formula": "persona + who / that · cosa + which / that · lugar + where",
+    "ejemplos": [
+      { "en": "The woman who lives next door is a nurse.", "es": "La mujer que vive al lado es enfermera." },
+      { "en": "This is the book that I told you about.", "es": "Este es el libro del que te hablé." },
+      { "en": "That is the café where we met.", "es": "Esa es la cafetería donde nos conocimos." }
+    ],
+    "errores": [
+      { "mal": "The man which called you is my uncle.", "bien": "The man who called you is my uncle.", "explicacion": "Para personas se usa who (o that), no which." },
+      { "mal": "The movie that I saw it was great.", "bien": "The movie that I saw was great.", "explicacion": "That ya reemplaza a the movie: no se repite it." }
+    ],
+    "ejercicios": [
+      {
+        "id": "e1",
+        "tipo": "elegir",
+        "pregunta": "Choose the correct sentence.",
+        "opciones": ["I have a friend who speaks Japanese.", "I have a friend which speaks Japanese.", "I have a friend where speaks Japanese.", "I have a friend who he speaks Japanese."],
+        "correcta": 0,
+        "explicacion": "Friend es persona: who, y no se repite el sujeto."
+      },
+      {
+        "id": "e2",
+        "tipo": "elegir",
+        "pregunta": "Choose the correct sentence.",
+        "opciones": ["This is the town which I was born.", "This is the town where I was born.", "This is the town who I was born.", "This is the town where I was born there."],
+        "correcta": 1,
+        "explicacion": "Para un lugar donde pasa algo se usa where, sin repetir there."
+      },
+      {
+        "id": "e3",
+        "tipo": "completar",
+        "instruccion": "Escribe who o which.",
+        "oracion": "The phone ___ I bought last week is broken.",
+        "respuestas": ["which", "that"],
+        "explicacion": "Phone es cosa: which (también se acepta that)."
+      },
+      {
+        "id": "e4",
+        "tipo": "completar",
+        "instruccion": "Escribe who, which o where.",
+        "oracion": "A dentist is a person ___ takes care of your teeth.",
+        "respuestas": ["who", "that"],
+        "explicacion": "Person: who (también se acepta that)."
+      },
+      {
+        "id": "e5",
+        "tipo": "ordenar",
+        "traduccion": "Este es el restaurante donde trabaja mi hermana.",
+        "palabras": ["This", "is", "the", "restaurant", "where", "my", "sister", "works"],
+        "final": ".",
+        "explicacion": "Where introduce lo que pasa en el lugar; después va sujeto + verbo."
+      }
+    ]
+  },
+  {
+    "id": "g16",
+    "numero": 16,
+    "titulo": "La voz pasiva",
+    "regla": "La pasiva pone en primer lugar lo que recibe la acción. Se forma con be en el tiempo que corresponda + participio. Quién lo hace va con by, si importa.",
+    "formula": "Sujeto + am / is / are / was / were + participio (+ by + quién)",
+    "ejemplos": [
+      { "en": "English is spoken in many countries.", "es": "El inglés se habla en muchos países." },
+      { "en": "The bridge was built in 1930.", "es": "El puente se construyó en 1930." },
+      { "en": "The emails are checked every morning.", "es": "Los correos se revisan cada mañana." }
+    ],
+    "errores": [
+      { "mal": "The house was build in 1990.", "bien": "The house was built in 1990.", "explicacion": "En la pasiva va el participio: built, no build." },
+      { "mal": "The letters was sent yesterday.", "bien": "The letters were sent yesterday.", "explicacion": "Be concuerda con el sujeto: letters es plural, así que were." }
+    ],
+    "ejercicios": [
+      {
+        "id": "e1",
+        "tipo": "elegir",
+        "pregunta": "Choose the correct sentence.",
+        "opciones": ["Coffee is grown in Colombia.", "Coffee grows by Colombia.", "Coffee is grow in Colombia.", "Coffee grown in Colombia is."],
+        "correcta": 0,
+        "explicacion": "Pasiva en presente: is + participio (grown)."
+      },
+      {
+        "id": "e2",
+        "tipo": "elegir",
+        "pregunta": "Choose the correct sentence.",
+        "opciones": ["The thief was catch by the police.", "The thief was caught by the police.", "The thief caught by the police was.", "The thief were caught by the police."],
+        "correcta": 1,
+        "explicacion": "Pasiva en pasado: was + participio (caught); thief es singular."
+      },
+      {
+        "id": "e3",
+        "tipo": "completar",
+        "instruccion": "Escribe was o were.",
+        "oracion": "These photos ___ taken in Paris.",
+        "respuestas": ["were"],
+        "explicacion": "Photos es plural: were + participio."
+      },
+      {
+        "id": "e4",
+        "tipo": "completar",
+        "instruccion": "Escribe el participio de write.",
+        "oracion": "The book was ___ by a famous scientist.",
+        "respuestas": ["written"],
+        "explicacion": "Write es irregular: write, wrote, written."
+      },
+      {
+        "id": "e5",
+        "tipo": "ordenar",
+        "traduccion": "La reunión fue cancelada.",
+        "palabras": ["The", "meeting", "was", "cancelled"],
+        "final": ".",
+        "explicacion": "Was + participio (cancelled; en Estados Unidos también se escribe canceled)."
+      }
+    ]
   }
 ]
