@@ -3,7 +3,7 @@
 // Sube VERSION en cada cambio publicado: así se descarga un precaché nuevo
 // y la app muestra "Hay una actualización".
 
-const VERSION = '0.9.7';
+const VERSION = '0.9.8';
 const PREFIJO = 'guia-ingles-';
 const CACHE_SHELL = PREFIJO + 'shell-' + VERSION;
 const CACHE_API = PREFIJO + 'api';

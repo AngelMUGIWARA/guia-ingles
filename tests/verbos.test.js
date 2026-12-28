@@ -206,7 +206,7 @@ test('datos: mazos de 60 y regulares con sus tres sonidos', () => {
   assert.equal(irregulares.filter((v) => v.mazo === 1).length, 60);
   assert.equal(irregulares.filter((v) => v.mazo === 2).length, 60);
   assert.ok(irregulares.filter((v) => v.mazo === 0).length > 0, 'hay lista de consulta');
-  assert.ok(regulares.length >= 40);
+  assert.equal(regulares.length, 120);
   ['t', 'd', 'id'].forEach((s) => assert.ok(regulares.filter((r) => r.sonido === s).length >= 8, s));
   const buy = verbo('buy');
   assert.equal(buy.comparaCon, 'purchase');
@@ -217,4 +217,16 @@ test('datos: sin formas arcaicas', () => {
   const todas = irregulares.flatMap((v) => v.pasado.concat(v.participio));
   ['bade', 'clad', 'slew', 'pled', 'hewn', 'awakened'].forEach((f) => assert.ok(!todas.includes(f), f));
   assert.deepEqual(verbo('forget').participio, ['forgotten']);
+});
+
+// El verificador no puede saber cómo suena un verbo; esta prueba lo aproxima por la escritura.
+// Las excepciones se pronuncian distinto de como se escriben (close y use terminan en /z/).
+test('datos: el sonido de -ed concuerda con la última letra del verbo', () => {
+  const EXCEPCIONES = { close: 'd', use: 'd' };
+  const porEscritura = (b) => {
+    if (/(t|d|te|de)$/.test(b)) return 'id';
+    if (/(p|k|ss|sh|ch|x|f|gh|ce|pe|ke|se)$/.test(b)) return 't';
+    return 'd';
+  };
+  regulares.forEach((r) => assert.equal(r.sonido, EXCEPCIONES[r.base] || porEscritura(r.base), r.base));
 });
