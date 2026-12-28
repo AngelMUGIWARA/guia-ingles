@@ -1,7 +1,7 @@
 // Escrituras de estudio: borradores de quiz, intentos, tarjetas y actividad del día.
 // Cada operación compuesta va en UNA transacción para no dejar datos a medias.
 
-import { transaccion, obtener, guardar, obtenerTodos, pedirPersistencia } from './db-helper.js';
+import { transaccion, obtener, guardar, borrar, obtenerTodos, pedirPersistencia } from './db-helper.js';
 import { fechaLocal } from './logica/fechas.js';
 import { calificar, idTarjetaDePregunta } from './logica/quiz.js';
 import { registrarError, responder, esNueva, nuevaTarjeta } from './logica/srs.js';
@@ -186,6 +186,40 @@ export const cambiarFavorita = (id) => transaccion(['ajustes'], 'readwrite', (tx
     store.put({ clave: CLAVE_FAVORITAS, valor: r.valor });
   };
 });
+
+// ---------- explorar (RN-14) ----------
+
+// Artículos guardados para leer sin conexión. Clave: título.
+export const leerGuardados = () => obtenerTodos('guardados')
+  .then((todos) => todos.sort((a, b) => (a.fecha < b.fecha ? 1 : -1)));
+export const leerGuardado = (titulo) => obtener('guardados', titulo);
+export const guardarArticulo = (articulo) => guardar('guardados', {
+  titulo: articulo.titulo, texto: articulo.texto, url: articulo.url, fecha: new Date().toISOString()
+}).then((valor) => {
+  pedirPersistenciaUnaVez();
+  return valor;
+});
+export const quitarArticulo = (titulo) => borrar('guardados', titulo);
+
+export const idTarjetaDePalabra = (palabra) => 'palabra:' + palabra.toLowerCase();
+
+// "Agregar al repaso" desde el diccionario. La tarjeta guarda el significado
+// para poder repasarla sin conexión. Si ya existe, no se toca. Resuelve con true si se creó.
+export const agregarPalabraAlRepaso = (datos) => {
+  const hoy = fechaLocal();
+  const id = idTarjetaDePalabra(datos.palabra);
+  return transaccion(['tarjetas'], 'readwrite', (tx, r) => {
+    const tarjetas = tx.objectStore('tarjetas');
+    const req = tarjetas.get(id);
+    req.onsuccess = () => {
+      r.valor = !req.result;
+      if (r.valor) tarjetas.put(nuevaTarjeta(id, 'palabra', hoy, datos));
+    };
+  }).then((creada) => {
+    pedirPersistenciaUnaVez();
+    return creada;
+  });
+};
 
 // Todo lo que necesita la pantalla Hoy, en una sola lectura.
 export const datosDeHoy = () => transaccion(['tarjetas', 'actividad', 'intentos', 'borradores'], 'readonly', (tx, r) => {

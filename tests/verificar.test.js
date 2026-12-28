@@ -5,7 +5,7 @@ import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 import {
   revisarAsincronia, revisarPackage, revisarRutas, revisarPrecache, extraerPrecache,
-  validarLectura, validarVerbosIrregulares, validarVerbosRegulares, revisarMazos, validarGramatica, revisarEnlacesLecturas, validarFrases, verificarProyecto, contarPalabras
+  validarLectura, validarVerbosIrregulares, validarVerbosRegulares, revisarMazos, validarGramatica, revisarEnlacesLecturas, validarFrases, validarExplorar, revisarHtmlInseguro, verificarProyecto, contarPalabras
 } from '../tools/verificar.js';
 
 const aqui = path.dirname(fileURLToPath(import.meta.url));
@@ -246,4 +246,30 @@ test('frases: 10 por situación y ids reservados', () => {
   const errores = validarFrases([s]);
   assert.ok(errores.some((e) => e.includes('reservado')));
   assert.ok(errores.some((e) => e.includes('10 frases')));
+});
+
+const listaExplorar = () => Array.from({ length: 40 }, (_, i) => ({ titulo: `Topic ${i}`, es: `Tema ${i}`, tema: i % 2 ? 'ciencia' : 'medio_ambiente' }));
+
+test('explorar: una lista de 40 válida pasa', () => {
+  assert.deepEqual(validarExplorar(listaExplorar()), []);
+});
+
+test('explorar: número, títulos repetidos o con guion bajo, tema y traducción', () => {
+  const lista = listaExplorar();
+  lista[1].titulo = 'Topic 0';
+  lista[2].titulo = 'Water_cycle';
+  lista[3].tema = 'cuentos';
+  delete lista[4].es;
+  lista.pop();
+  const errores = validarExplorar(lista);
+  ['deben ser 40', 'repetido', 'guiones bajos', 'tema', '"es"'].forEach((t) => assert.ok(errores.some((e) => e.includes(t)), t + '\n' + errores.join('\n')));
+});
+
+test('HTML inseguro: se detecta y el texto normal pasa', () => {
+  const malo = 'el.' + 'inner' + 'HTML = texto;\nel.insertAdjacent' + 'HTML("beforeend", x);\ndocument.write("x");';
+  const errores = revisarHtmlInseguro('js/x.js', malo);
+  assert.equal(errores.length, 3);
+  assert.ok(errores[2].includes('document.write'));
+  assert.ok(errores[0].startsWith('js/x.js:1'));
+  assert.deepEqual(revisarHtmlInseguro('js/x.js', 'el.textContent = texto; // crear() nunca usa inner' + 'HTML'), []);
 });

@@ -14,6 +14,7 @@ import { fileURLToPath } from 'node:url';
 import { generarIndice } from './indice.js';
 import { TIPOS_EJERCICIO, HUECO, FINALES } from '../js/logica/gramatica.js';
 import { TONOS, MAX_PALABRAS_ORDENAR, partirFrase, vecesClave } from '../js/logica/frases.js';
+import { TEMAS_EXPLORAR } from '../js/logica/explorar.js';
 import { patronDe, pasadoRegular, formaEnEjemplo, SONIDOS_ED, REGLAS_ESCRITURA, PATRONES as PATRONES_VERBOS } from '../js/logica/verbos.js';
 
 // Las palabras se arman por partes para que el verificador no se detecte a sí mismo.
@@ -74,6 +75,19 @@ export const revisarAsincronia = (ruta, texto) => {
   let m;
   while ((m = RE_PROHIBIDAS.exec(texto)) !== null) {
     errores.push(`${ruta}:${numeroDeLinea(texto, m.index)} usa la palabra prohibida "${m[1]}". Usa new Promise() y .then().`);
+  }
+  return errores;
+};
+
+// Texto externo siempre con textContent (Fase 7): la app no usa HTML en cadenas.
+// Busca el uso (".innerHTML", "document.write("), no la palabra en un comentario.
+const RE_HTML_INSEGURO = /\.(innerHTML|outerHTML|insertAdjacentHTML)\b|\bdocument\.(write(?:ln)?)\s*\(/g;
+export const revisarHtmlInseguro = (ruta, texto) => {
+  const errores = [];
+  RE_HTML_INSEGURO.lastIndex = 0;
+  let m;
+  while ((m = RE_HTML_INSEGURO.exec(texto)) !== null) {
+    errores.push(`${ruta}:${numeroDeLinea(texto, m.index)} usa ${m[1] || 'document.' + m[2]}. Inserta el texto con textContent o crear().`);
   }
   return errores;
 };
@@ -520,6 +534,31 @@ export const validarFrases = (situaciones, nombre = 'frases.json') => {
   return errores;
 };
 
+// ---------- explorar ----------
+
+export const ARTICULOS_EXPLORAR = 40; // Fase 7
+
+// Solo revisa la forma. Que cada artículo exista y tenga texto se comprueba en línea con tools/explorar.js.
+export const validarExplorar = (lista, nombre = 'explorar.json') => {
+  if (!Array.isArray(lista)) return [`${nombre}: debe ser una lista`];
+  const errores = [];
+  if (lista.length !== ARTICULOS_EXPLORAR) errores.push(`${nombre}: tiene ${lista.length} artículos; deben ser ${ARTICULOS_EXPLORAR}`);
+  const vistos = new Set();
+  lista.forEach((a, i) => {
+    const donde = `${nombre}: ${a && a.titulo ? a.titulo : '#' + (i + 1)}`;
+    if (!a || !esTextoNoVacio(a.titulo)) {
+      errores.push(`${donde}: falta "titulo"`);
+      return;
+    }
+    if (a.titulo !== a.titulo.trim() || /[#<>[\]{}|_]/.test(a.titulo)) errores.push(`${donde}: título no válido (usa espacios, no guiones bajos)`);
+    if (vistos.has(a.titulo)) errores.push(`${donde}: título repetido`);
+    vistos.add(a.titulo);
+    if (!esTextoNoVacio(a.es)) errores.push(`${donde}: falta "es" (título en español)`);
+    if (!Object.keys(TEMAS_EXPLORAR).includes(a.tema)) errores.push(`${donde}: tema "${a.tema}" no válido (${Object.keys(TEMAS_EXPLORAR).join(', ')})`);
+  });
+  return errores;
+};
+
 // Revisa todos los JSON de data/. leer(ruta) devuelve el texto de un archivo.
 export const revisarContenido = (archivos, leer) => {
   const errores = [];
@@ -562,6 +601,7 @@ export const revisarContenido = (archivos, leer) => {
     errores.push(...validarVerbosIrregulares(irregulares, 'data/verbos-irregulares.json', Array.isArray(regulares) ? regulares : null));
     if (Array.isArray(irregulares)) errores.push(...revisarMazos(irregulares, 'data/verbos-irregulares.json'));
   }
+  if (otros['data/explorar.json'] !== undefined) errores.push(...validarExplorar(otros['data/explorar.json'], 'data/explorar.json'));
   if (otros['data/frases.json'] !== undefined) errores.push(...validarFrases(otros['data/frases.json'], 'data/frases.json'));
   const consejos = otros['data/gramatica.json'];
   if (consejos !== undefined) errores.push(...validarGramatica(consejos, 'data/gramatica.json'));
@@ -596,6 +636,10 @@ export const verificarProyecto = (raiz) => {
   archivos
     .filter((a) => /\.(js|html)$/i.test(a))
     .forEach((a) => errores.push(...revisarAsincronia(a, leer(a))));
+
+  archivos
+    .filter((a) => /\.(js|html)$/i.test(a) && !a.startsWith('tools/') && !a.startsWith('tests/'))
+    .forEach((a) => errores.push(...revisarHtmlInseguro(a, leer(a))));
 
   if (archivos.includes('package.json')) errores.push(...revisarPackage(leer('package.json')));
   else errores.push('Falta package.json.');

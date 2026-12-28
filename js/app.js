@@ -14,7 +14,7 @@ import { vista as practica } from './vistas/practica.js';
 import { vista as gramatica, vistaConsejo, vistaEjercicios } from './vistas/gramatica.js';
 import { vista as frases, vistaSituacion, vistaPractica as practicaFrases } from './vistas/frases.js';
 import { vista as mas } from './vistas/mas.js';
-import { vista as explorar } from './vistas/explorar.js';
+import { vista as explorar, vistaArticulo } from './vistas/explorar.js';
 import { vista as progreso } from './vistas/progreso.js';
 import { vista as ajustes } from './vistas/ajustes.js';
 
@@ -40,6 +40,7 @@ export const RUTAS = [
   { patron: 'practica/frases/practicar/:modo/:grupo', vista: practicaFrases },
   { patron: 'mas', vista: mas },
   { patron: 'mas/explorar', vista: explorar },
+  { patron: 'mas/explorar/a/:titulo', vista: vistaArticulo },
   { patron: 'mas/progreso', vista: progreso },
   { patron: 'mas/ajustes', vista: ajustes }
 ];

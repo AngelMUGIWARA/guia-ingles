@@ -1260,3 +1260,93 @@ a.boton {
 .frase-del-dia .tarjeta-frase {
   border-color: var(--acento);
 }
+
+/* ---------- Explorar ---------- */
+
+.aviso-externo {
+  font-size: 0.9375rem;
+}
+
+.creditos {
+  font-size: 0.875rem;
+}
+
+.etiqueta-guardado {
+  margin-left: 0.375rem;
+}
+
+.articulo h2 {
+  margin-top: 1.5rem;
+}
+
+.articulo .palabra {
+  cursor: pointer;
+  border-radius: 0.25rem;
+  -webkit-tap-highlight-color: transparent;
+}
+
+.articulo .palabra:hover,
+.articulo .palabra-activa {
+  background: var(--acento-suave);
+}
+
+.panel-palabra {
+  position: fixed;
+  left: 0.5rem;
+  right: 0.5rem;
+  bottom: calc(var(--nav-alto) + env(safe-area-inset-bottom) + 0.5rem);
+  z-index: 25;
+  max-width: 39rem;
+  max-height: 45vh;
+  margin: 0 auto;
+  padding: 0.5rem 0.75rem 0.75rem 1rem;
+  overflow-y: auto;
+  background: var(--superficie);
+  border: 1px solid var(--borde);
+  border-radius: 0.75rem;
+  box-shadow: 0 0.5rem 1.5rem rgb(0 0 0 / 0.2);
+}
+
+.panel-palabra-cabecera {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  position: sticky;
+  top: -0.5rem;
+  padding-top: 0.25rem;
+  background: var(--superficie);
+}
+
+.panel-palabra-titulo {
+  flex: 1;
+  font-size: 1.25rem;
+}
+
+.panel-palabra-cuerpo p {
+  margin: 0.375rem 0;
+}
+
+.acepciones {
+  margin: 0.375rem 0;
+  padding-left: 1.25rem;
+}
+
+.acepciones li + li {
+  margin-top: 0.25rem;
+}
+
+.mini-quiz .pregunta-quiz + .pregunta-quiz {
+  margin-top: 1.25rem;
+  padding-top: 1rem;
+  border-top: 1px solid var(--borde);
+}
+
+.mini-quiz .pregunta-texto {
+  font-size: 1.0625rem;
+  font-weight: 400;
+}
+
+/* Con el panel abierto, espacio para que hasta la última palabra pueda quedar encima. */
+#vista:has(.panel-palabra:not([hidden])) {
+  padding-bottom: 45vh;
+}

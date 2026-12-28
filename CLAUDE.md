@@ -88,4 +88,14 @@ Gramática por nivel (sección 3.1): en **A2+** no usar presente perfecto, voz p
 - Los modos ordenar, completar y diálogo convierten la frase en un ejercicio de gramática (`js/logica/frases.js`) y usan `ejercicio-gramatica.js`. "Escuchar y repetir" es autoevaluado.
 - Cada primera respuesta de una sesión suma 1 a `actividad.frases`. Las frases no crean tarjetas y no cuentan para la racha (RN-12).
 
+## Explorar (Fase 7)
+
+- `data/explorar.json`: 40 títulos exactos de Simple English Wikipedia (`titulo`, `es`, `tema`: `ciencia` o `medio_ambiente`). El verificador solo revisa la forma; **`node tools/explorar.js`** comprueba en línea que cada artículo exista, no redirija y tenga 1500 caracteres o más (necesita internet; va lento a propósito para no saturar la API).
+- La red solo pasa por `js/api-helper.js`; los errores llegan con `.motivo` (`sin-conexion`, `no-existe`, `servicio`) y cada vista muestra un mensaje sin romper el resto. La lógica pura (URL, respuestas, mini quiz) está en `js/logica/explorar.js`.
+- `sw.js`: Wikipedia con Network First (30 artículos, FIFO) y diccionario con Cache First y TTL de 30 días por `x-sw-timestamp` (300 palabras, FIFO), en la caché `guia-ingles-api`. Sin red, una copia vencida se usa igual.
+- Guardar copia el artículo al store `guardados`; la vista lee primero de ahí, así funciona sin conexión.
+- "Agregar al repaso" crea `palabra:<palabra>` (tipo `palabra`, autoevaluada) con el significado dentro de `datos`, porque el diccionario necesita internet.
+- RN-14: cada artículo muestra fuente, licencia y el aviso de nivel no controlado; el mini quiz dice "Generado automáticamente" y no guarda nada.
+- El verificador rechaza `.innerHTML`, `.outerHTML`, `.insertAdjacentHTML` y `document.write(` en `js/` y `sw.js`.
+
 Las tarjetas de quiz tienen id `quiz:<lecturaId>:<preguntaId>` y leen la pregunta del JSON al mostrarse: corregir una pregunta corrige también su tarjeta. No cambies el id de una pregunta publicada.

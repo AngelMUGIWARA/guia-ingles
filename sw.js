@@ -3,7 +3,7 @@
 // Sube VERSION en cada cambio publicado: así se descarga un precaché nuevo
 // y la app muestra "Hay una actualización".
 
-const VERSION = '0.6.0';
+const VERSION = '0.7.0';
 const PREFIJO = 'guia-ingles-';
 const CACHE_SHELL = PREFIJO + 'shell-' + VERSION;
 const CACHE_API = PREFIJO + 'api';
@@ -23,6 +23,7 @@ const PRECACHE = [
   './js/voz-helper.js',
   './js/contenido.js',
   './js/estudio.js',
+  './js/api-helper.js',
   './js/logica/fechas.js',
   './js/logica/srs.js',
   './js/logica/formato-respaldo.js',
@@ -31,6 +32,7 @@ const PRECACHE = [
   './js/logica/verbos.js',
   './js/logica/gramatica.js',
   './js/logica/frases.js',
+  './js/logica/explorar.js',
   './js/vistas/comun.js',
   './js/vistas/hoy.js',
   './js/vistas/lecturas.js',
@@ -54,6 +56,7 @@ const PRECACHE = [
   './icons/apple-touch-icon.png',
   './data/gramatica.json',
   './data/frases.json',
+  './data/explorar.json',
   './data/verbos-irregulares.json',
   './data/verbos-regulares.json',
   './data/lecturas/indice.json',
@@ -101,12 +104,83 @@ self.addEventListener('message', (event) => {
 
 const desdeShell = (peticion) => caches.open(CACHE_SHELL).then((cache) => cache.match(peticion));
 
+// ---------- APIs externas (caché guia-ingles-api) ----------
+
+const API = {
+  'simple.wikipedia.org': { maximo: 30 }, // Network First
+  'freedictionaryapi.com': { maximo: 300, ttl: 30 * 24 * 60 * 60 * 1000 } // Cache First con TTL
+};
+const ESPERA_RED_MS = 10000;
+const MARCA = 'x-sw-timestamp';
+
+// Una copia de la respuesta con la hora en que se guardó.
+const conMarca = (respuesta) => respuesta.clone().blob().then((cuerpo) => {
+  const cabeceras = new Headers(respuesta.headers);
+  cabeceras.set(MARCA, String(Date.now()));
+  return new Response(cuerpo, { status: respuesta.status, statusText: respuesta.statusText, headers: cabeceras });
+});
+
+// FIFO: cache.keys() sale en orden de inserción, así que se borran las primeras de ese sitio.
+const recortar = (cache, host, maximo) => cache.keys().then((claves) => {
+  const delSitio = claves.filter((c) => new URL(c.url).hostname === host);
+  return Promise.all(delSitio.slice(0, Math.max(0, delSitio.length - maximo)).map((c) => cache.delete(c)));
+});
+
+// Guarda solo respuestas correctas. Borrar antes de guardar la pasa al final de la fila.
+const guardarApi = (peticion, respuesta, host) => {
+  if (!respuesta || !respuesta.ok) return Promise.resolve();
+  return Promise.all([caches.open(CACHE_API), conMarca(respuesta)])
+    .then(([cache, copia]) => cache.delete(peticion)
+      .then(() => cache.put(peticion, copia))
+      .then(() => recortar(cache, host, API[host].maximo)))
+    .catch(() => null);
+};
+
+const redConLimite = (peticion) => new Promise((resolve, reject) => {
+  const reloj = setTimeout(() => reject(new Error('La red tardó demasiado')), ESPERA_RED_MS);
+  fetch(peticion).then(resolve, reject).finally(() => clearTimeout(reloj));
+});
+
+const desdeApi = (peticion) => caches.open(CACHE_API).then((cache) => cache.match(peticion));
+
+// Wikipedia: Network First; sin red, la última copia guardada.
+const redPrimero = (event, host) => redConLimite(event.request)
+  .then((respuesta) => {
+    event.waitUntil(guardarApi(event.request, respuesta.clone(), host));
+    return respuesta;
+  })
+  .catch((error) => desdeApi(event.request).then((copia) => {
+    if (copia) return copia;
+    throw error;
+  }));
+
+const vigente = (respuesta, ttl) => Date.now() - Number(respuesta.headers.get(MARCA) || 0) < ttl;
+
+// Diccionario: Cache First mientras la copia tenga menos de 30 días.
+// Una copia vencida se usa solo si no hay red.
+const cachePrimero = (event, host) => desdeApi(event.request).then((copia) => {
+  if (copia && vigente(copia, API[host].ttl)) return copia;
+  return redConLimite(event.request)
+    .then((respuesta) => {
+      event.waitUntil(guardarApi(event.request, respuesta.clone(), host));
+      return respuesta;
+    })
+    .catch((error) => {
+      if (copia) return copia;
+      throw error;
+    });
+});
+
 self.addEventListener('fetch', (event) => {
   const peticion = event.request;
   if (peticion.method !== 'GET') return;
   const url = new URL(peticion.url);
-  // Las APIs externas se atienden en la Fase 7; por ahora van directo a la red.
-  if (url.origin !== self.location.origin) return;
+  if (url.origin !== self.location.origin) {
+    if (url.hostname === 'simple.wikipedia.org') event.respondWith(redPrimero(event, url.hostname));
+    else if (url.hostname === 'freedictionaryapi.com') event.respondWith(cachePrimero(event, url.hostname));
+    // Otros orígenes van directo a la red.
+    return;
+  }
 
   const raiz = new URL('./', self.location).pathname;
   const esPaginaInicial = peticion.mode === 'navigate'

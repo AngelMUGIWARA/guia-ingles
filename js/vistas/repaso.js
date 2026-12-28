@@ -10,7 +10,7 @@ import { armarSesion, crearSesion, responderEnSesion, actualDeSesion, sesionTerm
 import { leerIdTarjeta, ordenMezclado, generador, nuevaSemilla } from '../logica/quiz.js';
 import { fechaLocal } from '../logica/fechas.js';
 import { enlace } from '../router.js';
-import { ejercicioEscribir } from './tarjeta-verbo.js';
+import { ejercicioEscribir, botonAudio } from './tarjeta-verbo.js';
 import { crearEjercicio } from './ejercicio-gramatica.js';
 import { enlaceAyuda } from './gramatica.js';
 import { leerIdTarjetaGramatica } from '../logica/gramatica.js';
@@ -35,6 +35,9 @@ const CARGADORES = {
       return ejercicio ? { consejo, ejercicio } : null;
     }).catch(() => null);
   },
+  // Tarjeta palabra:<palabra>, agregada desde Explorar. Su significado viaja en datos
+  // porque el diccionario necesita internet.
+  palabra: (tarjeta) => Promise.resolve(tarjeta.datos && tarjeta.datos.palabra && tarjeta.datos.definicion ? { datos: tarjeta.datos } : null),
   // Tarjeta verbo:<base>. El verbo se lee del JSON al mostrarse.
   verbo: (tarjeta) => {
     const base = tarjeta.datos && tarjeta.datos.base;
@@ -102,8 +105,48 @@ const pintarTarjetaQuiz = (zona, { lectura, pregunta }, alResponder) => {
   );
 };
 
+// Palabra de Explorar: autoevaluada. Primero la palabra y su oración; luego el significado.
+const pintarTarjetaPalabra = (zona, { datos }, alResponder) => {
+  const ver = crear('button', { type: 'button', clase: 'boton' }, 'Ver el significado');
+  const respuesta = crear('div', { 'aria-live': 'polite' });
+  ver.addEventListener('click', () => {
+    ver.hidden = true;
+    const bien = crear('button', { type: 'button', clase: 'boton' }, 'La sabía');
+    const mal = crear('button', { type: 'button', clase: 'boton boton-secundario' }, 'No la sabía');
+    const nota = crear('div', { 'aria-live': 'polite' });
+    const elegir = (acierto) => {
+      bien.disabled = true;
+      mal.disabled = true;
+      nota.replaceChildren(crear('p', { clase: acierto ? 'exito' : 'error' },
+        acierto ? '✓ ¡Bien!' : 'Volverá en unos momentos para practicarla otra vez.'));
+      alResponder(acierto);
+    };
+    bien.addEventListener('click', () => elegir(true));
+    mal.addEventListener('click', () => elegir(false));
+    agregar(respuesta,
+      crear('p', { lang: 'en' }, datos.tipo ? crear('em', {}, datos.tipo + ' ') : null, datos.definicion),
+      datos.traduccion ? crear('p', {}, 'En español: ', crear('strong', {}, datos.traduccion)) : null,
+      crear('div', { clase: 'acciones' }, bien, mal),
+      nota
+    );
+    bien.focus();
+  });
+  zona.replaceChildren(
+    crear('p', { clase: 'nota' }, 'Palabra de Explorar',
+      datos.articulo ? [' · ', crear('a', { href: enlace('mas', 'explorar', 'a', datos.articulo), lang: 'en' }, datos.articulo)] : ''),
+    crear('div', { clase: 'cabecera-frase' },
+      crear('h2', { clase: 'pregunta-texto frase-en', lang: 'en' }, datos.palabra),
+      botonAudio(datos.palabra, `Escuchar ${datos.palabra}`)),
+    datos.oracion ? crear('blockquote', { lang: 'en', clase: 'evidencia' }, '“' + datos.oracion + '”') : '',
+    crear('p', { clase: 'nota' }, '¿Sabes qué significa?'),
+    ver,
+    respuesta
+  );
+  ver.focus();
+};
+
 // Cómo se muestra cada tipo de tarjeta.
-const PINTORES = { quiz: pintarTarjetaQuiz, verbo: pintarTarjetaVerbo, gramatica: pintarTarjetaGramatica };
+const PINTORES = { quiz: pintarTarjetaQuiz, verbo: pintarTarjetaVerbo, gramatica: pintarTarjetaGramatica, palabra: pintarTarjetaPalabra };
 
 export const vista = {
   titulo: 'Repaso',

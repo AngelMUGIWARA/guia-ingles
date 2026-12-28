@@ -17,6 +17,8 @@ const cargarJson = (ruta) => {
   return promesa;
 };
 
+export const cargarExplorar = () => cargarJson('./data/explorar.json');
+
 export const cargarIndice = () => cargarJson('./data/lecturas/indice.json');
 
 // Verbos irregulares y regulares, en una sola promesa.
