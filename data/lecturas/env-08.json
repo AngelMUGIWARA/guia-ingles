@@ -1,0 +1,87 @@
+{
+  "id": "env-08",
+  "tema": "medio_ambiente",
+  "nivel": "B1",
+  "titulo": "The Hidden Treasure in Old Phones",
+  "minutos": 3,
+  "enfoqueGramatical": "Comparativos, superlativos y cantidades",
+  "parrafos": [
+    "How many old phones, chargers and cables do you have in a drawer at home? You are not alone. Electronic waste, or e-waste, is the fastest-growing type of garbage in the world. In 2022, people threw away about 62 million tonnes of it, and only about one fifth was properly collected and recycled.",
+    "E-waste is a problem because it contains dangerous substances. Batteries and circuit boards can have lead, mercury and other metals that are harmful to people and animals. When old devices are thrown into ordinary garbage or burned in open fires, these substances can get into the soil, the water and the air. In some countries, people who take apart old devices without protection, often children, suffer serious health problems.",
+    "But e-waste is also a kind of treasure. A phone contains small amounts of gold, silver, copper and rare metals. A tonne of old phones contains much more gold than a tonne of rock from a gold mine. Recovering these metals is cheaper for the planet than digging new mines, which destroy forests and use huge amounts of water and energy.",
+    "So what can you do? First, use your devices for longer: a phone that lasts four years instead of two reduces its impact considerably. Repair what you can, and give or sell devices that still work. When something is really broken, take it to an official collection point, not the trash. Many stores and city offices accept old electronics and batteries for free."
+  ],
+  "glosario": [
+    { "palabra": "drawer", "significado": "cajón" },
+    { "palabra": "device", "significado": "aparato, dispositivo" },
+    { "palabra": "lead", "significado": "plomo" },
+    { "palabra": "harmful", "significado": "dañino" },
+    { "palabra": "mine", "significado": "mina" }
+  ],
+  "preguntas": [
+    {
+      "id": "q1",
+      "tipo": "idea_principal",
+      "pregunta": "What is the main idea of the text?",
+      "opciones": ["Old phones are dangerous and should be burned", "E-waste is harmful but also valuable, and we can manage it better", "Gold mines are the best source of metals", "Children should learn to repair phones"],
+      "correcta": 1,
+      "explicacion": "El texto presenta la basura electrónica como un peligro y a la vez un tesoro, y da consejos para manejarla.",
+      "evidencia": "But e-waste is also a kind of treasure."
+    },
+    {
+      "id": "q2",
+      "tipo": "detalle",
+      "pregunta": "How much e-waste was properly collected and recycled in 2022?",
+      "opciones": ["Almost all of it", "About half", "About one fifth", "None of it"],
+      "correcta": 2,
+      "explicacion": "Solo cerca de una quinta parte se recolectó y recicló bien.",
+      "evidencia": "only about one fifth was properly collected and recycled."
+    },
+    {
+      "id": "q3",
+      "tipo": "detalle",
+      "pregunta": "What happens when old devices are burned in open fires?",
+      "opciones": ["They produce clean energy", "Dangerous substances can get into the air, water and soil", "The gold inside them is lost forever", "Nothing, because the metals are safe"],
+      "correcta": 1,
+      "explicacion": "Al quemarlas o tirarlas a la basura común, las sustancias peligrosas llegan al suelo, el agua y el aire.",
+      "evidencia": "these substances can get into the soil, the water and the air."
+    },
+    {
+      "id": "q4",
+      "tipo": "vocabulario",
+      "pregunta": "The word \"Recovering\" in paragraph 3 is closest in meaning to:",
+      "opciones": ["getting back", "hiding", "selling cheaply", "breaking"],
+      "correcta": 0,
+      "explicacion": "\"Recover\" aquí es recuperar: volver a obtener los metales de los aparatos viejos.",
+      "evidencia": "Recovering these metals is cheaper for the planet than digging new mines"
+    },
+    {
+      "id": "q5",
+      "tipo": "referencia",
+      "pregunta": "In paragraph 3, what does \"which\" refer to in \"which destroy forests\"?",
+      "opciones": ["the phones", "the metals", "the new mines", "the forests"],
+      "correcta": 2,
+      "explicacion": "\"Which\" se refiere a lo que se nombra justo antes: las minas nuevas.",
+      "evidencia": "digging new mines, which destroy forests"
+    },
+    {
+      "id": "q6",
+      "tipo": "inferencia",
+      "pregunta": "Why does using a phone for four years instead of two help the environment?",
+      "opciones": ["Because fewer new phones need to be made", "Because old phones use less electricity", "Because old phones contain more gold", "Because stores pay more for old phones"],
+      "correcta": 0,
+      "explicacion": "Si cada teléfono dura el doble, se fabrican menos teléfonos nuevos y se produce menos basura electrónica.",
+      "evidencia": "a phone that lasts four years instead of two reduces its impact considerably."
+    },
+    {
+      "id": "q7",
+      "tipo": "gramatica",
+      "consejo": "g11",
+      "pregunta": "Choose the correct sentence.",
+      "opciones": ["E-waste is the most fast-growing type of garbage.", "E-waste is the fastest-growing type of garbage.", "E-waste is the faster-growing type of garbage.", "E-waste is the more fast-growing type of garbage."],
+      "correcta": 1,
+      "explicacion": "Fast es corto: el superlativo es the fastest.",
+      "evidencia": "Electronic waste, or e-waste, is the fastest-growing type of garbage in the world."
+    }
+  ]
+}

@@ -1,0 +1,88 @@
+{
+  "id": "env-06",
+  "tema": "medio_ambiente",
+  "nivel": "B1",
+  "titulo": "What Really Happens to Your Recycling?",
+  "minutos": 3,
+  "enfoqueGramatical": "Voz pasiva en presente",
+  "parrafos": [
+    "You finish a bottle of water, and you throw it into the recycling bin. You feel good, and you should: recycling saves energy and raw materials. But what happens next? The journey of that bottle is longer and more complicated than most people think.",
+    "First, the bin is emptied by a truck and taken to a sorting plant. There, a mix of paper, plastic, glass and metal travels along conveyor belts. Magnets pull out steel cans, machines with air jets separate light materials, and workers remove things that should not be there, like food or batteries. Then each material is pressed into large blocks and sold to factories.",
+    "Some materials are recycled very well. Aluminum cans can be melted and made into new cans again and again, and recycling aluminum uses about 95 percent less energy than producing it from rock. Glass and paper are also recycled in large amounts, although paper fibers become shorter each time, so paper can only be recycled a few times.",
+    "Plastic is the hardest case. There are many types, and they cannot be melted together. Worldwide, less than ten percent of all the plastic ever made has been recycled. A lot of it ends up in landfills or in the environment.",
+    "Dirty or mixed items are a big problem, because one greasy pizza box can spoil a whole block of clean paper. So before you recycle, rinse containers, keep materials separate and check the rules of your city. Even better, remember the order of the three Rs: reduce, reuse, and only then recycle."
+  ],
+  "glosario": [
+    { "palabra": "bin", "significado": "bote, contenedor" },
+    { "palabra": "sorting", "significado": "separación, clasificación" },
+    { "palabra": "conveyor belt", "significado": "banda transportadora" },
+    { "palabra": "landfill", "significado": "relleno sanitario" },
+    { "palabra": "rinse", "significado": "enjuagar" }
+  ],
+  "preguntas": [
+    {
+      "id": "q1",
+      "tipo": "idea_principal",
+      "pregunta": "What is the text mainly about?",
+      "opciones": ["Why people should never use plastic bottles", "What happens to recycled materials and how to recycle better", "How trucks collect garbage in big cities", "The history of aluminum and glass factories"],
+      "correcta": 1,
+      "explicacion": "El texto sigue el viaje de lo que se recicla, explica qué materiales se reciclan bien o mal y termina con consejos.",
+      "evidencia": "The journey of that bottle is longer and more complicated than most people think."
+    },
+    {
+      "id": "q2",
+      "tipo": "detalle",
+      "pregunta": "How are steel cans separated at the sorting plant?",
+      "opciones": ["With air jets", "With magnets", "By hand only", "With water"],
+      "correcta": 1,
+      "explicacion": "Los imanes sacan las latas de acero; los chorros de aire separan los materiales ligeros.",
+      "evidencia": "Magnets pull out steel cans"
+    },
+    {
+      "id": "q3",
+      "tipo": "detalle",
+      "pregunta": "Why can paper be recycled only a few times?",
+      "opciones": ["Because it gets wet in the bin", "Because its fibers become shorter each time", "Because it is too heavy for the machines", "Because factories do not want it"],
+      "correcta": 1,
+      "explicacion": "Las fibras del papel se acortan en cada reciclaje.",
+      "evidencia": "paper fibers become shorter each time, so paper can only be recycled a few times."
+    },
+    {
+      "id": "q4",
+      "tipo": "vocabulario",
+      "pregunta": "The word \"spoil\" in paragraph 5 is closest in meaning to:",
+      "opciones": ["ruin", "clean", "count", "carry"],
+      "correcta": 0,
+      "explicacion": "\"Spoil\" es echar a perder, arruinar: una caja grasosa arruina un bloque de papel limpio.",
+      "evidencia": "one greasy pizza box can spoil a whole block of clean paper."
+    },
+    {
+      "id": "q5",
+      "tipo": "referencia",
+      "pregunta": "In paragraph 4, what does \"they\" refer to in \"they cannot be melted together\"?",
+      "opciones": ["the workers", "the factories", "the types of plastic", "the landfills"],
+      "correcta": 2,
+      "explicacion": "\"They\" retoma \"many types\": los tipos de plástico.",
+      "evidencia": "There are many types, and they cannot be melted together."
+    },
+    {
+      "id": "q6",
+      "tipo": "inferencia",
+      "pregunta": "Why does the author say recycling should come after reducing and reusing?",
+      "opciones": ["Because recycling is illegal in many cities", "Because recycling also has limits and uses energy", "Because reducing is more expensive than recycling", "Because factories prefer new materials"],
+      "correcta": 1,
+      "explicacion": "El texto muestra que mucho plástico no se recicla y que el proceso es complicado; por eso lo mejor es generar menos residuos.",
+      "evidencia": "Even better, remember the order of the three Rs: reduce, reuse, and only then recycle."
+    },
+    {
+      "id": "q7",
+      "tipo": "gramatica",
+      "consejo": "g16",
+      "pregunta": "Choose the correct sentence.",
+      "opciones": ["Each material presses into blocks.", "Each material is pressed into blocks.", "Each material is press into blocks.", "Each material are pressed into blocks."],
+      "correcta": 1,
+      "explicacion": "Pasiva en presente: is (material es singular) + participio (pressed).",
+      "evidencia": "Then each material is pressed into large blocks and sold to factories."
+    }
+  ]
+}

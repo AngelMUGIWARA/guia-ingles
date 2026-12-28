@@ -1,0 +1,98 @@
+{
+  "id": "sci-10",
+  "tema": "ciencia",
+  "nivel": "B1+",
+  "titulo": "How Your Brain Makes Memories",
+  "minutos": 4,
+  "enfoqueGramatical": "Condicionales y conectores",
+  "parrafos": [
+    "Try to remember what you ate for dinner three days ago. Unless it was a special occasion, you probably can't. Now think of your first day at a new school. That memory may be decades old, yet it might still feel clear. Why does the brain keep some experiences and lose others?",
+    "Scientists usually divide memory into stages. First, information enters through the senses and is held for a few seconds in short-term or working memory, which can keep only a handful of items at once, about the length of a phone number. If the information gets enough attention, the brain may store it in long-term memory, a process called consolidation.",
+    "A small, curved structure deep inside the brain, the hippocampus, plays a central role in forming new long-term memories. This was discovered partly thanks to a patient known as H.M., who had parts of his hippocampus removed in 1953 to treat severe seizures. After the operation, he could still remember his childhood, but he was unable to form new memories of events. He could talk to a doctor for an hour and, a few minutes later, not remember meeting her.",
+    "Memories are not stored in one single place like files in a drawer. Instead, they are spread across networks of neurons, and every time we recall something, the brain rebuilds it. That is why memories can change over time, and why two people may remember the same event differently.",
+    "Several factors make memories stronger. Emotions are one of them: we remember events that made us happy, scared or surprised better than ordinary ones. Repetition also helps, especially when it is spaced out over days instead of crammed into one night. Sleep matters too. During deep sleep, the brain replays what we learned during the day and strengthens those connections.",
+    "This has practical consequences for students. If you study a little every day, test yourself instead of rereading, and get a good night's sleep before an exam, you will remember far more than if you stay up all night reading your notes. In fact, the review system in this app is based on that same principle."
+  ],
+  "glosario": [
+    { "palabra": "handful", "significado": "puñado, unos cuantos" },
+    { "palabra": "seizure", "significado": "convulsión" },
+    { "palabra": "recall", "significado": "recordar, evocar" },
+    { "palabra": "strengthen", "significado": "fortalecer" },
+    { "palabra": "cram", "significado": "atiborrar; estudiar todo de golpe" }
+  ],
+  "preguntas": [
+    {
+      "id": "q1",
+      "tipo": "idea_principal",
+      "pregunta": "What is the text mainly about?",
+      "opciones": ["The life of the patient H.M. after his operation", "How memories are formed and what makes them stronger", "Why people forget what they ate for dinner", "How to cure seizures with surgery"],
+      "correcta": 1,
+      "explicacion": "El texto explica las etapas de la memoria, el papel del hipocampo y qué fortalece los recuerdos. H.M. es solo un ejemplo.",
+      "evidencia": "Why does the brain keep some experiences and lose others?"
+    },
+    {
+      "id": "q2",
+      "tipo": "detalle",
+      "pregunta": "How much information can working memory keep at once?",
+      "opciones": ["Only one word", "A handful of items", "Everything we see in a day", "About one hour of conversation"],
+      "correcta": 1,
+      "explicacion": "La memoria de trabajo solo guarda unos cuantos elementos, como un número de teléfono.",
+      "evidencia": "which can keep only a handful of items at once, about the length of a phone number."
+    },
+    {
+      "id": "q3",
+      "tipo": "detalle",
+      "pregunta": "What happened to H.M. after his operation?",
+      "opciones": ["He forgot his childhood", "He could not form new memories of events", "He became better at remembering faces", "He could not talk anymore"],
+      "correcta": 1,
+      "explicacion": "Recordaba su infancia, pero no podía formar recuerdos nuevos de lo que le pasaba.",
+      "evidencia": "but he was unable to form new memories of events."
+    },
+    {
+      "id": "q4",
+      "tipo": "vocabulario",
+      "pregunta": "The word \"spread\" in paragraph 4 is closest in meaning to:",
+      "opciones": ["distributed", "lost forever", "copied twice", "kept hidden"],
+      "correcta": 0,
+      "explicacion": "\"Spread across\" es repartido o distribuido por varias redes de neuronas, no en un solo lugar.",
+      "evidencia": "they are spread across networks of neurons"
+    },
+    {
+      "id": "q5",
+      "tipo": "referencia",
+      "pregunta": "In paragraph 3, who does \"her\" refer to in \"not remember meeting her\"?",
+      "opciones": ["the patient's mother", "a doctor", "a nurse who removed his hippocampus", "a scientist who wrote about him"],
+      "correcta": 1,
+      "explicacion": "En la misma oración se habla de \"a doctor\": \"her\" es esa doctora.",
+      "evidencia": "He could talk to a doctor for an hour and, a few minutes later, not remember meeting her."
+    },
+    {
+      "id": "q6",
+      "tipo": "inferencia",
+      "pregunta": "Why might two people remember the same event differently?",
+      "opciones": ["Because one of them always lies", "Because the brain rebuilds memories each time we recall them", "Because only one of them has a hippocampus", "Because memories are stored in a drawer"],
+      "correcta": 1,
+      "explicacion": "Como el cerebro reconstruye el recuerdo cada vez, este puede cambiar y diferir entre personas.",
+      "evidencia": "every time we recall something, the brain rebuilds it."
+    },
+    {
+      "id": "q7",
+      "tipo": "inferencia",
+      "pregunta": "What does the author suggest about studying all night before an exam?",
+      "opciones": ["It is the best way to remember information for a long time", "It is less effective than studying a little every day and sleeping well", "It helps the hippocampus to grow bigger and work faster", "It is necessary to create strong emotional memories"],
+      "correcta": 1,
+      "explicacion": "El autor compara: estudiar poco cada día y dormir bien hace recordar \"far more\" que desvelarse.",
+      "evidencia": "you will remember far more than if you stay up all night reading your notes."
+    },
+    {
+      "id": "q8",
+      "tipo": "gramatica",
+      "consejo": "g14",
+      "pregunta": "Choose the correct sentence.",
+      "opciones": ["If you will study every day, you remember more.", "If you study every day, you will remember more.", "If you studied every day, you will remember more.", "If you study every day, you would remembered more."],
+      "correcta": 1,
+      "explicacion": "Primer condicional: if + presente, will + verbo.",
+      "evidencia": "If you study a little every day"
+    }
+  ]
+}

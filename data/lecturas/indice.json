@@ -166,5 +166,53 @@
     "titulo": "A Thirsty Planet",
     "minutos": 3,
     "enfoqueGramatical": "Contables e incontables y presente perfecto"
+  },
+  {
+    "id": "env-06",
+    "tema": "medio_ambiente",
+    "nivel": "B1",
+    "titulo": "What Really Happens to Your Recycling?",
+    "minutos": 3,
+    "enfoqueGramatical": "Voz pasiva en presente"
+  },
+  {
+    "id": "env-07",
+    "tema": "medio_ambiente",
+    "nivel": "B1",
+    "titulo": "Saving the Axolotl",
+    "minutos": 3,
+    "enfoqueGramatical": "Presente perfecto y modales"
+  },
+  {
+    "id": "env-08",
+    "tema": "medio_ambiente",
+    "nivel": "B1",
+    "titulo": "The Hidden Treasure in Old Phones",
+    "minutos": 3,
+    "enfoqueGramatical": "Comparativos, superlativos y cantidades"
+  },
+  {
+    "id": "sci-09",
+    "tema": "ciencia",
+    "nivel": "B1+",
+    "titulo": "What Really Killed the Dinosaurs?",
+    "minutos": 4,
+    "enfoqueGramatical": "Voz pasiva, oraciones de relativo y conectores"
+  },
+  {
+    "id": "sci-10",
+    "tema": "ciencia",
+    "nivel": "B1+",
+    "titulo": "How Your Brain Makes Memories",
+    "minutos": 4,
+    "enfoqueGramatical": "Condicionales y conectores"
+  },
+  {
+    "id": "sci-11",
+    "tema": "ciencia",
+    "nivel": "B1+",
+    "titulo": "Catching Sunlight: How Solar Panels Work",
+    "minutos": 4,
+    "enfoqueGramatical": "Voz pasiva, comparativos y conectores"
   }
 ]

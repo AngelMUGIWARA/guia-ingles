@@ -1,0 +1,98 @@
+{
+  "id": "sci-11",
+  "tema": "ciencia",
+  "nivel": "B1+",
+  "titulo": "Catching Sunlight: How Solar Panels Work",
+  "minutos": 4,
+  "enfoqueGramatical": "Voz pasiva, comparativos y conectores",
+  "parrafos": [
+    "In just one or two hours, the Sun sends more energy to the Earth than all of humanity uses in a whole year. For most of history, people could only use this energy directly, to dry clothes or warm their homes. Today, millions of solar panels turn sunlight into electricity, and solar power has become one of the fastest-growing sources of energy in the world.",
+    "Most solar panels are made of silicon, the same element that is found in sand. A panel is divided into many small cells, and each cell contains two thin layers of silicon that have been treated slightly differently. When sunlight hits the cell, its energy knocks electrons loose from the silicon atoms. Because of the difference between the two layers, these electrons move in one direction, and a flow of electrons is exactly what electricity is. Metal lines on the surface collect the current and send it out through wires.",
+    "The electricity produced in this way is direct current, so a device called an inverter changes it into the alternating current that homes and the power grid use. Panels have no moving parts, which means they make no noise and need little maintenance. Most manufacturers guarantee that their panels will still produce around 80 percent of their original power after 25 years.",
+    "Solar energy has clear advantages. Once the panels are installed, the fuel is free, and they don't release carbon dioxide while they work. The price of solar panels has fallen dramatically: in 2020, electricity from large solar farms cost more than 80 percent less than it did ten years earlier.",
+    "However, there are challenges. Panels produce nothing at night and less on cloudy days, so the energy has to be stored in batteries or combined with other sources. Large solar farms also need a lot of land, although panels can also be placed on rooftops, parking lots and even lakes.",
+    "Countries with plenty of sunshine, like Mexico, have a huge opportunity. In the north of the country, each square meter receives more solar energy than almost anywhere in Europe. If that potential is used well, sunlight could power millions of homes without polluting the air."
+  ],
+  "glosario": [
+    { "palabra": "silicon", "significado": "silicio" },
+    { "palabra": "loose", "significado": "suelto, desprendido" },
+    { "palabra": "grid", "significado": "red eléctrica" },
+    { "palabra": "maintenance", "significado": "mantenimiento" },
+    { "palabra": "rooftop", "significado": "azotea, techo" }
+  ],
+  "preguntas": [
+    {
+      "id": "q1",
+      "tipo": "idea_principal",
+      "pregunta": "What is the text mainly about?",
+      "opciones": ["Why solar panels are too expensive for most families", "How solar panels produce electricity and what their pros and cons are", "The history of energy use before electricity", "How to install a solar panel on a lake"],
+      "correcta": 1,
+      "explicacion": "El texto explica cómo funciona un panel y luego sus ventajas y retos.",
+      "evidencia": "Today, millions of solar panels turn sunlight into electricity"
+    },
+    {
+      "id": "q2",
+      "tipo": "detalle",
+      "pregunta": "What material are most solar panels made of?",
+      "opciones": ["Copper", "Silicon", "Glass and plastic only", "Iron"],
+      "correcta": 1,
+      "explicacion": "La mayoría se hacen de silicio, el mismo elemento de la arena.",
+      "evidencia": "Most solar panels are made of silicon, the same element that is found in sand."
+    },
+    {
+      "id": "q3",
+      "tipo": "detalle",
+      "pregunta": "What does an inverter do?",
+      "opciones": ["It stores energy for the night", "It changes direct current into alternating current", "It cleans the surface of the panel", "It moves the panel to follow the Sun"],
+      "correcta": 1,
+      "explicacion": "El inversor convierte la corriente directa del panel en corriente alterna.",
+      "evidencia": "a device called an inverter changes it into the alternating current that homes and the power grid use."
+    },
+    {
+      "id": "q4",
+      "tipo": "vocabulario",
+      "pregunta": "The word \"guarantee\" in paragraph 3 is closest in meaning to:",
+      "opciones": ["promise", "doubt", "forget", "hide"],
+      "correcta": 0,
+      "explicacion": "\"Guarantee\" es garantizar, prometer formalmente que algo pasará.",
+      "evidencia": "Most manufacturers guarantee that their panels will still produce around 80 percent"
+    },
+    {
+      "id": "q5",
+      "tipo": "referencia",
+      "pregunta": "In paragraph 2, what does \"its\" refer to in \"its energy knocks electrons loose\"?",
+      "opciones": ["the cell", "the sunlight", "the silicon atom", "the metal line"],
+      "correcta": 1,
+      "explicacion": "Lo que tiene energía y golpea los electrones es la luz del sol.",
+      "evidencia": "When sunlight hits the cell, its energy knocks electrons loose from the silicon atoms."
+    },
+    {
+      "id": "q6",
+      "tipo": "inferencia",
+      "pregunta": "Why do solar panels need little maintenance?",
+      "opciones": ["Because they work only during the day", "Because they have no moving parts", "Because they are made of sand", "Because they last only a few years"],
+      "correcta": 1,
+      "explicacion": "Sin piezas móviles hay poco que se desgaste: por eso casi no requieren mantenimiento.",
+      "evidencia": "Panels have no moving parts, which means they make no noise and need little maintenance."
+    },
+    {
+      "id": "q7",
+      "tipo": "inferencia",
+      "pregunta": "Why does the author mention batteries?",
+      "opciones": ["To explain how panels are cleaned", "To show a way to have solar energy when there is no sun", "To compare the price of panels and cars", "To describe how electrons move"],
+      "correcta": 1,
+      "explicacion": "Como de noche no producen nada, la energía se guarda en baterías para usarla después.",
+      "evidencia": "so the energy has to be stored in batteries or combined with other sources."
+    },
+    {
+      "id": "q8",
+      "tipo": "gramatica",
+      "consejo": "g16",
+      "pregunta": "Choose the correct sentence.",
+      "opciones": ["Solar panels made of silicon.", "Solar panels are made of silicon.", "Solar panels are make of silicon.", "Solar panels is made of silicon."],
+      "correcta": 1,
+      "explicacion": "Pasiva en presente: are (panels es plural) + participio (made).",
+      "evidencia": "Most solar panels are made of silicon"
+    }
+  ]
+}

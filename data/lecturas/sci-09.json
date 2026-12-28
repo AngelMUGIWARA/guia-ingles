@@ -1,0 +1,98 @@
+{
+  "id": "sci-09",
+  "tema": "ciencia",
+  "nivel": "B1+",
+  "titulo": "What Really Killed the Dinosaurs?",
+  "minutos": 4,
+  "enfoqueGramatical": "Voz pasiva, oraciones de relativo y conectores",
+  "parrafos": [
+    "For about 165 million years, dinosaurs were the dominant land animals on Earth. Then, around 66 million years ago, they disappeared, together with roughly three quarters of all plant and animal species. For a long time, scientists argued about what could have caused such a sudden and enormous extinction.",
+    "In 1980, the physicist Luis Alvarez and his son Walter, a geologist, published a surprising idea. In a thin layer of clay that marks the end of the age of dinosaurs, they had found unusually high levels of iridium, a metal that is rare in the Earth's crust but common in asteroids. They suggested that a huge asteroid had hit the Earth. At first, many scientists were skeptical, because nobody had found a crater large enough.",
+    "The missing piece appeared in Mexico. In the early 1990s, researchers confirmed that a buried crater about 180 kilometers wide, which had been detected years earlier by geologists working for the oil company Pemex, lay under the Yucatán Peninsula, near the town of Chicxulub. Its age matched the extinction almost perfectly. The asteroid, which was probably about ten kilometers across, struck with the energy of billions of atomic bombs.",
+    "The impact itself destroyed everything for hundreds of kilometers, but the worst effects came later. Enormous amounts of dust, ash and sulfur were thrown into the atmosphere. They blocked sunlight for months or even years, so temperatures dropped and plants stopped growing. Without plants, plant-eating animals starved, and the meat-eaters that depended on them soon followed.",
+    "Some scientists believe that huge volcanic eruptions in India, which were happening at the same time, also played a role. However, most experts now agree that the asteroid was the main cause.",
+    "Not all dinosaurs vanished, though. Birds are the direct descendants of small feathered dinosaurs, which means that every time you see a pigeon, you are looking at a living dinosaur. Meanwhile, small mammals, which could hide in burrows and eat almost anything, survived and eventually gave rise to an enormous variety of new species, including us."
+  ],
+  "glosario": [
+    { "palabra": "extinction", "significado": "extinción" },
+    { "palabra": "layer", "significado": "capa" },
+    { "palabra": "crater", "significado": "cráter" },
+    { "palabra": "starve", "significado": "morir de hambre" },
+    { "palabra": "burrow", "significado": "madriguera" }
+  ],
+  "preguntas": [
+    {
+      "id": "q1",
+      "tipo": "idea_principal",
+      "pregunta": "What is the text mainly about?",
+      "opciones": ["How dinosaurs evolved into many different species", "The evidence that an asteroid caused the extinction of the dinosaurs", "Why volcanic eruptions are dangerous for animals", "The work of oil companies in Mexico"],
+      "correcta": 1,
+      "explicacion": "El texto cuenta cómo se encontraron las pruebas (el iridio y el cráter de Chicxulub) de que un asteroide causó la extinción.",
+      "evidencia": "They suggested that a huge asteroid had hit the Earth."
+    },
+    {
+      "id": "q2",
+      "tipo": "detalle",
+      "pregunta": "Why was iridium an important clue?",
+      "opciones": ["Because it is common in asteroids but rare on Earth", "Because dinosaurs needed it to live", "Because it is found only in Mexico", "Because it shows the age of fossils"],
+      "correcta": 0,
+      "explicacion": "El iridio es raro en la corteza terrestre pero común en los asteroides: encontrarlo en exceso sugería un impacto.",
+      "evidencia": "a metal that is rare in the Earth's crust but common in asteroids."
+    },
+    {
+      "id": "q3",
+      "tipo": "detalle",
+      "pregunta": "How big is the Chicxulub crater?",
+      "opciones": ["About ten kilometers wide", "About 180 kilometers wide", "About 66 kilometers wide", "About 1,000 kilometers wide"],
+      "correcta": 1,
+      "explicacion": "El cráter mide unos 180 km; los 10 km son el tamaño aproximado del asteroide.",
+      "evidencia": "a buried crater about 180 kilometers wide"
+    },
+    {
+      "id": "q4",
+      "tipo": "vocabulario",
+      "pregunta": "The word \"skeptical\" in paragraph 2 is closest in meaning to:",
+      "opciones": ["doubtful", "excited", "angry", "certain"],
+      "correcta": 0,
+      "explicacion": "\"Skeptical\" es escéptico: dudaban porque faltaba encontrar el cráter.",
+      "evidencia": "At first, many scientists were skeptical, because nobody had found a crater large enough."
+    },
+    {
+      "id": "q5",
+      "tipo": "referencia",
+      "pregunta": "In paragraph 4, what does \"They\" refer to in \"They blocked sunlight\"?",
+      "opciones": ["the plants that stopped growing", "the dust, ash and sulfur", "the scientists who studied it", "the dinosaurs on the land"],
+      "correcta": 1,
+      "explicacion": "\"They\" retoma lo que se lanzó a la atmósfera: polvo, ceniza y azufre.",
+      "evidencia": "Enormous amounts of dust, ash and sulfur were thrown into the atmosphere."
+    },
+    {
+      "id": "q6",
+      "tipo": "inferencia",
+      "pregunta": "Why did meat-eating dinosaurs die after the plant-eaters?",
+      "opciones": ["Because they were too big to hide", "Because their food, the plant-eaters, disappeared", "Because the impact happened near their homes", "Because they could not breathe the dust"],
+      "correcta": 1,
+      "explicacion": "Los carnívoros dependían de los herbívoros: cuando estos murieron de hambre, a ellos les faltó alimento.",
+      "evidencia": "the meat-eaters that depended on them soon followed."
+    },
+    {
+      "id": "q7",
+      "tipo": "inferencia",
+      "pregunta": "Why does the author say a pigeon is \"a living dinosaur\"?",
+      "opciones": ["Because pigeons are as big as some dinosaurs", "Because birds descend from small feathered dinosaurs", "Because pigeons lived 66 million years ago", "Because pigeons eat the same food as dinosaurs"],
+      "correcta": 1,
+      "explicacion": "Las aves descienden directamente de dinosaurios pequeños con plumas, así que en cierto sentido son dinosaurios vivos.",
+      "evidencia": "Birds are the direct descendants of small feathered dinosaurs"
+    },
+    {
+      "id": "q8",
+      "tipo": "gramatica",
+      "consejo": "g16",
+      "pregunta": "Choose the correct sentence.",
+      "opciones": ["Dust and ash threw into the atmosphere.", "Dust and ash were thrown into the atmosphere.", "Dust and ash were throw into the atmosphere.", "Dust and ash was threw into the atmosphere."],
+      "correcta": 1,
+      "explicacion": "Pasiva en pasado: were (sujeto plural) + participio irregular (thrown).",
+      "evidencia": "Enormous amounts of dust, ash and sulfur were thrown into the atmosphere."
+    }
+  ]
+}

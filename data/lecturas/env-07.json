@@ -1,0 +1,88 @@
+{
+  "id": "env-07",
+  "tema": "medio_ambiente",
+  "nivel": "B1",
+  "titulo": "Saving the Axolotl",
+  "minutos": 3,
+  "enfoqueGramatical": "Presente perfecto y modales",
+  "parrafos": [
+    "The axolotl is a small amphibian with a wide smile and pink or dark gills that look like feathers on the sides of its head. Unlike most amphibians, it never leaves the water and keeps its baby features all its life. It can even regrow a lost leg, part of its heart or part of its brain, and scientists around the world study it for this reason.",
+    "In the wild, the axolotl lives in only one place on Earth: the canals of Xochimilco, in the south of Mexico City. The Aztecs considered it a symbol of the god Xólotl and also ate it. For centuries there were plenty of them, but that has changed. Surveys show that their numbers have fallen dramatically since the 1990s, and the axolotl is now listed as critically endangered.",
+    "There are several reasons. The city has grown, and dirty water from homes has entered the canals. Farmers have used chemicals that end up in the water. In addition, people introduced carp and tilapia, fish that eat axolotl eggs and compete with them for food.",
+    "Some local farmers and scientists are trying to help. They have created \"refuges\" along the canals, where the water is filtered with plants and nets keep the foreign fish out. Farmers who grow vegetables in the traditional chinampas without chemicals can sell them with a special label, so buyers know they are helping the axolotl.",
+    "Visitors to Xochimilco can help too. They should choose tours that respect the canals, and they mustn't throw garbage into the water. Saving the axolotl means saving the whole wetland."
+  ],
+  "glosario": [
+    { "palabra": "gill", "significado": "branquia" },
+    { "palabra": "regrow", "significado": "volver a crecer, regenerar" },
+    { "palabra": "survey", "significado": "estudio, censo" },
+    { "palabra": "endangered", "significado": "en peligro de extinción" },
+    { "palabra": "wetland", "significado": "humedal" }
+  ],
+  "preguntas": [
+    {
+      "id": "q1",
+      "tipo": "idea_principal",
+      "pregunta": "What is the text mainly about?",
+      "opciones": ["How to keep an axolotl as a pet at home", "Why the axolotl is in danger and how people are helping it", "The history of the Aztec god Xólotl", "How to grow vegetables in chinampas"],
+      "correcta": 1,
+      "explicacion": "El texto presenta al ajolote, explica por qué casi desaparece y qué se hace para salvarlo.",
+      "evidencia": "Some local farmers and scientists are trying to help."
+    },
+    {
+      "id": "q2",
+      "tipo": "detalle",
+      "pregunta": "Where does the axolotl live in the wild?",
+      "opciones": ["In many lakes of Mexico", "Only in the canals of Xochimilco", "In rivers all over America", "In the sea near Veracruz"],
+      "correcta": 1,
+      "explicacion": "En estado silvestre vive en un solo lugar: los canales de Xochimilco.",
+      "evidencia": "In the wild, the axolotl lives in only one place on Earth: the canals of Xochimilco"
+    },
+    {
+      "id": "q3",
+      "tipo": "vocabulario",
+      "pregunta": "The word \"plenty\" in paragraph 2 is closest in meaning to:",
+      "opciones": ["a large number", "very few", "none at all", "only one"],
+      "correcta": 0,
+      "explicacion": "\"Plenty\" es mucho o abundante: durante siglos había muchos ajolotes.",
+      "evidencia": "For centuries there were plenty of them, but that has changed."
+    },
+    {
+      "id": "q4",
+      "tipo": "detalle",
+      "pregunta": "Why are carp and tilapia a problem?",
+      "opciones": ["They make the water too cold", "They eat axolotl eggs and compete for food", "They carry chemicals from farms", "They destroy the chinampas"],
+      "correcta": 1,
+      "explicacion": "Las carpas y tilapias comen huevos de ajolote y compiten con ellos por alimento.",
+      "evidencia": "fish that eat axolotl eggs and compete with them for food."
+    },
+    {
+      "id": "q5",
+      "tipo": "referencia",
+      "pregunta": "In paragraph 4, what does \"them\" refer to in \"can sell them with a special label\"?",
+      "opciones": ["the axolotls", "the vegetables", "the nets", "the buyers"],
+      "correcta": 1,
+      "explicacion": "Lo que venden los agricultores con una etiqueta especial son las verduras.",
+      "evidencia": "Farmers who grow vegetables in the traditional chinampas without chemicals can sell them with a special label"
+    },
+    {
+      "id": "q6",
+      "tipo": "inferencia",
+      "pregunta": "Why do scientists around the world study the axolotl?",
+      "opciones": ["Because it can regrow parts of its body", "Because it is the biggest amphibian", "Because it lives in the sea", "Because it was eaten by the Aztecs"],
+      "correcta": 0,
+      "explicacion": "El texto dice que puede regenerar patas, parte del corazón o del cerebro, y que \"por esta razón\" lo estudian.",
+      "evidencia": "and scientists around the world study it for this reason."
+    },
+    {
+      "id": "q7",
+      "tipo": "gramatica",
+      "consejo": "g07",
+      "pregunta": "Choose the correct sentence.",
+      "opciones": ["Their numbers have fall since the 1990s.", "Their numbers have fallen since the 1990s.", "Their numbers fell since the 1990s until now.", "Their numbers has fallen since the 1990s."],
+      "correcta": 1,
+      "explicacion": "Presente perfecto: have (numbers es plural) + participio irregular (fallen). Con since para algo que sigue hasta hoy.",
+      "evidencia": "Surveys show that their numbers have fallen dramatically since the 1990s"
+    }
+  ]
+}
