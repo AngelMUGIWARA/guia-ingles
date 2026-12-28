@@ -31,7 +31,7 @@
       "id": "q2",
       "tipo": "detalle",
       "pregunta": "What happens to water vapor high in the sky?",
-      "opciones": ["It gets hotter", "It changes into very small drops of water", "It disappears forever", "It changes into salt"],
+      "opciones": ["It gets hotter and goes up to the sun", "It changes into very small drops of water", "It disappears forever from the sky", "It changes into salt and falls into the sea"],
       "correcta": 1,
       "explicacion": "Arriba el aire está más frío, y el frío convierte el vapor otra vez en gotas muy pequeñas.",
       "evidencia": "The cold air changes the vapor back into very small drops of water."
@@ -58,7 +58,7 @@
       "id": "q5",
       "tipo": "inferencia",
       "pregunta": "Why does the text say that the water on Earth is very old?",
-      "opciones": ["Because the same water goes around the cycle again and again", "Because people do not drink water", "Because new water comes from the sun", "Because water never moves"],
+      "opciones": ["Because the same water goes around the cycle again and again", "Because people and animals do not drink water", "Because new water comes from the sun every day", "Because water never moves from one place to another"],
       "correcta": 0,
       "explicacion": "No se dice con esas palabras, pero si el viaje vuelve a empezar una y otra vez, es la misma agua que circula desde hace muchísimo tiempo.",
       "evidencia": "For this reason, the water on Earth is very old."

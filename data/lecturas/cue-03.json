@@ -41,7 +41,7 @@
       "id": "q3",
       "tipo": "vocabulario",
       "pregunta": "The word \"pretended\" in paragraph 2 is closest in meaning to:",
-      "opciones": ["really did", "acted as if something was true", "refused", "finished quickly"],
+      "opciones": ["really did something important", "acted as if something was true", "said no to something", "finished something very quickly"],
       "correcta": 1,
       "explicacion": "\"Pretend\" significa fingir: los hombres actuaban como si trabajaran, pero el telar estaba vacío. Es un falso cognado: no significa \"pretender\".",
       "evidencia": "The two men sat at an empty loom and pretended to work day and night."
@@ -50,7 +50,7 @@
       "id": "q4",
       "tipo": "referencia",
       "pregunta": "In paragraph 4, what does \"it\" refer to in \"all the people repeated it\"?",
-      "opciones": ["the parade", "the child's words", "the gold", "the cloth"],
+      "opciones": ["the long parade", "the child's words", "the gold from the king", "the beautiful cloth"],
       "correcta": 1,
       "explicacion": "La gente repitió lo que acababa de decir el niño: que el emperador no llevaba nada puesto.",
       "evidencia": "But the emperor has nothing on!"

@@ -22,7 +22,7 @@
       "id": "q1",
       "tipo": "idea_principal",
       "pregunta": "What is the text mainly about?",
-      "opciones": ["A family that finds plastic and decides to help", "A trip to another country", "How to learn a new language", "The best beaches for swimming"],
+      "opciones": ["A family that finds plastic and decides to help", "A family trip to another country by plane", "How a family learns a new language", "The best beaches for swimming in summer"],
       "correcta": 0,
       "explicacion": "Todo el texto gira en torno al plástico que encuentra Maya y a lo que hace su familia. Las otras opciones usan palabras del texto, pero no son su tema.",
       "evidencia": "The next day, Maya and her cousins cleaned the beach."
@@ -49,7 +49,7 @@
       "id": "q4",
       "tipo": "vocabulario",
       "pregunta": "The word \"serious\" in paragraph 3 is closest in meaning to:",
-      "opciones": ["funny", "important and bad", "very small", "new"],
+      "opciones": ["funny and happy", "important and bad", "very small and quiet", "new and modern"],
       "correcta": 1,
       "explicacion": "\"A serious problem\" es un problema grave.",
       "evidencia": "Plastic is a serious problem because it does not disappear quickly."

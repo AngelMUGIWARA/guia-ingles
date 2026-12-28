@@ -60,6 +60,7 @@ Cada archivo nuevo en `js/`, `css/`, `icons/` o `data/` debe agregarse a `PRECAC
 2. `node tools/indice.js` para regenerar `data/lecturas/indice.json`.
 3. Agregar el archivo a `PRECACHE` en `sw.js` y subir `VERSION`.
 4. `node tools/verificar.js`.
+5. `node tools/revisar-lecturas.js`: avisa (sin fallar) de gramática que A2+ no usa, opciones repetidas y respuestas correctas mucho más largas que los distractores. Esto último sí lo exige una prueba: alarga los distractores, no acortes la correcta.
 
 Gramática por nivel (sección 3.1): en **A2+** no usar presente perfecto, voz pasiva (tampoco "is called"), condicionales ni oraciones de relativo (who/which/that). Las palabras del glosario deben aparecer en el texto; también marcan sus formas derivadas ("current" marca "currents").
 

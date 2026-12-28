@@ -22,7 +22,7 @@
       "id": "q1",
       "tipo": "idea_principal",
       "pregunta": "What is the text mainly about?",
-      "opciones": ["People waste a lot of food, and small changes can help", "Supermarkets sell bad food", "Methane is good for plants", "Farmers grow too much fruit"],
+      "opciones": ["People waste a lot of food, and small changes can help", "Supermarkets sell bad food to their customers", "Methane is good for plants and animals", "Farmers grow too much fruit every year"],
       "correcta": 0,
       "explicacion": "El texto explica cuánta comida se tira, por qué daña al planeta y qué podemos hacer. Las otras opciones toman detalles sueltos o los cambian.",
       "evidencia": "The good news is that small changes help."

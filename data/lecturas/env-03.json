@@ -31,7 +31,7 @@
       "id": "q2",
       "tipo": "detalle",
       "pregunta": "Where does most of the pollution in the city come from?",
-      "opciones": ["Trees and parks", "Cars, trucks and factories", "Fog and rain", "Bicycles"],
+      "opciones": ["Trees, gardens and parks", "Cars, trucks and factories", "Fog, clouds and rain", "Bicycles and buses"],
       "correcta": 1,
       "explicacion": "El texto lo dice directamente: la mayor parte viene de coches, camiones y fábricas. La niebla no es la causa.",
       "evidencia": "most of it comes from cars, trucks and factories"
@@ -40,7 +40,7 @@
       "id": "q3",
       "tipo": "vocabulario",
       "pregunta": "The word \"coughs\" in paragraph 1 is related to:",
-      "opciones": ["the throat and the lungs", "the eyes", "the feet", "the stomach"],
+      "opciones": ["the throat and the lungs", "the eyes and the ears", "the feet and the legs", "the stomach and food"],
       "correcta": 0,
       "explicacion": "\"Cough\" significa toser: el aire sale con fuerza de los pulmones por la garganta.",
       "evidencia": "on some days her little brother coughs all night"
@@ -49,7 +49,7 @@
       "id": "q4",
       "tipo": "referencia",
       "pregunta": "In paragraph 2, what does \"They\" refer to in \"They are much smaller than a hair\"?",
-      "opciones": ["the doctors", "the pieces of dust and smoke", "the lungs", "the children"],
+      "opciones": ["the doctors in the city", "the pieces of dust and smoke", "the lungs of children", "the children at school"],
       "correcta": 1,
       "explicacion": "\"They\" retoma el sustantivo plural de la oración anterior: los pedacitos de polvo y humo.",
       "evidencia": "Polluted air has very small pieces of dust and smoke."

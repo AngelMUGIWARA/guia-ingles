@@ -22,7 +22,7 @@
       "id": "q1",
       "tipo": "idea_principal",
       "pregunta": "What is the text mainly about?",
-      "opciones": ["The birth and life of a new volcano in Mexico", "How to grow corn", "Famous churches in Mexico", "Why tourists like to travel"],
+      "opciones": ["The birth and life of a new volcano in Mexico", "How farmers in Mexico grow corn in their fields", "Famous old churches in the towns of Mexico", "Why tourists like to travel to see mountains"],
       "correcta": 0,
       "explicacion": "El texto cuenta cómo nació el volcán en un campo, cómo creció, qué destruyó y cómo es hoy.",
       "evidencia": "The volcano grew very fast."
