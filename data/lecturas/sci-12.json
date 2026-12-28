@@ -1,0 +1,97 @@
+{
+  "id": "sci-12",
+  "tema": "ciencia",
+  "nivel": "B1+",
+  "titulo": "Black Holes: Where Light Cannot Escape",
+  "minutos": 4,
+  "enfoqueGramatical": "Condicional segundo, voz pasiva y oraciones de relativo",
+  "parrafos": [
+    "If you throw a ball into the air, gravity pulls it back down. If you could throw it fast enough, about 11 kilometers per second, it would escape the Earth completely. Now imagine an object so dense that the speed needed to escape from it is greater than the speed of light. Since nothing can travel faster than light, nothing that falls inside can ever come out. That object is a black hole.",
+    "Most black holes form when a very massive star, many times heavier than the Sun, runs out of fuel. Without the energy that held it up, the core of the star collapses under its own weight. If the core is heavy enough, nothing can stop the collapse, and an enormous mass is squeezed into a tiny space. The boundary around a black hole, beyond which there is no return, is called the event horizon.",
+    "Because black holes do not give off light, they cannot be seen directly. Astronomers detect them by watching their effects on things around them. Stars that orbit an invisible object at very high speeds, or gas that heats up and glows as it spirals inward, reveal that a black hole is there. In 2015, scientists also detected gravitational waves, tiny ripples in space produced when two black holes crashed into each other more than a billion years ago.",
+    "In 2019, the Event Horizon Telescope, a network of radio telescopes around the world working together as if they were one giant dish, produced the first image of a black hole. It showed a dark shadow surrounded by a ring of bright gas in the galaxy M87, about 55 million light-years away. Three years later, the same team showed an image of Sagittarius A*, the black hole at the center of our own galaxy, which is about four million times heavier than the Sun.",
+    "Black holes are often described as cosmic vacuum cleaners, but that is not accurate. If the Sun were suddenly replaced by a black hole with exactly the same mass, the Earth would become dark and cold, but it would continue to travel along the same orbit. A black hole's gravity is only extreme when you get very close to it."
+  ],
+  "glosario": [
+    { "palabra": "dense", "significado": "denso" },
+    { "palabra": "collapse", "significado": "colapsar, derrumbarse" },
+    { "palabra": "squeeze", "significado": "apretar, comprimir" },
+    { "palabra": "ripple", "significado": "onda, ondulación" },
+    { "palabra": "orbit", "significado": "órbita; orbitar" }
+  ],
+  "preguntas": [
+    {
+      "id": "q1",
+      "tipo": "idea_principal",
+      "pregunta": "What is the text mainly about?",
+      "opciones": ["How to travel faster than the speed of light", "What black holes are, how they form and how scientists study them", "The history of radio telescopes around the world", "Why the Sun will become a black hole soon"],
+      "correcta": 1,
+      "explicacion": "El texto define los agujeros negros, explica cómo se forman y cómo se detectan, y corrige una idea equivocada.",
+      "evidencia": "That object is a black hole."
+    },
+    {
+      "id": "q2",
+      "tipo": "detalle",
+      "pregunta": "How do most black holes form?",
+      "opciones": ["When two planets crash into each other", "When a very massive star runs out of fuel and collapses", "When a galaxy becomes too cold", "When light travels too fast"],
+      "correcta": 1,
+      "explicacion": "La mayoría se forman cuando una estrella muy masiva se queda sin combustible y su núcleo colapsa.",
+      "evidencia": "Most black holes form when a very massive star, many times heavier than the Sun, runs out of fuel."
+    },
+    {
+      "id": "q3",
+      "tipo": "detalle",
+      "pregunta": "What did the Event Horizon Telescope show in 2019?",
+      "opciones": ["A star exploding near the Earth", "The first image of a black hole", "Gravitational waves from two black holes", "A new planet in our galaxy"],
+      "correcta": 1,
+      "explicacion": "En 2019 obtuvo la primera imagen de un agujero negro, en la galaxia M87. Las ondas gravitacionales se detectaron en 2015.",
+      "evidencia": "produced the first image of a black hole."
+    },
+    {
+      "id": "q4",
+      "tipo": "vocabulario",
+      "pregunta": "The word \"reveal\" in paragraph 3 is closest in meaning to:",
+      "opciones": ["show", "hide", "destroy", "follow"],
+      "correcta": 0,
+      "explicacion": "\"Reveal\" es revelar o mostrar: las estrellas y el gas muestran que ahí hay un agujero negro.",
+      "evidencia": "reveal that a black hole is there."
+    },
+    {
+      "id": "q5",
+      "tipo": "referencia",
+      "pregunta": "In paragraph 4, what does \"which\" refer to in \"which is about four million times heavier than the Sun\"?",
+      "opciones": ["our galaxy", "the same team", "Sagittarius A*", "the image"],
+      "correcta": 2,
+      "explicacion": "Lo que pesa cuatro millones de veces más que el Sol es el agujero negro Sagittarius A*.",
+      "evidencia": "Sagittarius A*, the black hole at the center of our own galaxy, which is about four million times heavier than the Sun."
+    },
+    {
+      "id": "q6",
+      "tipo": "inferencia",
+      "pregunta": "Why can't black holes be seen directly?",
+      "opciones": ["Because they are too far away from the Earth", "Because no light can escape from them", "Because they move too fast", "Because they are hidden behind stars"],
+      "correcta": 1,
+      "explicacion": "Si ni la luz escapa, no llega luz de ellos a nuestros ojos ni telescopios.",
+      "evidencia": "Because black holes do not give off light, they cannot be seen directly."
+    },
+    {
+      "id": "q7",
+      "tipo": "inferencia",
+      "pregunta": "What does the author want to show with the example of the Sun?",
+      "opciones": ["That the Sun is going to become a black hole", "That black holes do not pull everything in from far away", "That the Earth would leave its orbit", "That black holes produce heat and light"],
+      "correcta": 1,
+      "explicacion": "Con la misma masa, la Tierra seguiría en su órbita: la gravedad del agujero negro solo es extrema de cerca. No es una \"aspiradora\".",
+      "evidencia": "A black hole's gravity is only extreme when you get very close to it."
+    },
+    {
+      "id": "q8",
+      "tipo": "gramatica",
+      "consejo": "g14",
+      "pregunta": "Choose the correct sentence.",
+      "opciones": ["If the Sun is replaced by a black hole, the Earth would continue in its orbit.", "If the Sun were replaced by a black hole, the Earth would continue in its orbit.", "If the Sun were replaced by a black hole, the Earth will continue in its orbit.", "If the Sun would be replaced by a black hole, the Earth continued in its orbit."],
+      "correcta": 1,
+      "explicacion": "Segundo condicional para una situación imaginaria: if + pasado (were replaced), would + verbo.",
+      "evidencia": "If the Sun were suddenly replaced by a black hole with exactly the same mass"
+    }
+  ]
+}

@@ -214,5 +214,53 @@
     "titulo": "Catching Sunlight: How Solar Panels Work",
     "minutos": 4,
     "enfoqueGramatical": "Voz pasiva, comparativos y conectores"
+  },
+  {
+    "id": "sci-12",
+    "tema": "ciencia",
+    "nivel": "B1+",
+    "titulo": "Black Holes: Where Light Cannot Escape",
+    "minutos": 4,
+    "enfoqueGramatical": "Condicional segundo, voz pasiva y oraciones de relativo"
+  },
+  {
+    "id": "cue-09",
+    "tema": "cuentos",
+    "nivel": "B1+",
+    "titulo": "The Golden Goose",
+    "minutos": 4,
+    "enfoqueGramatical": "Oraciones de relativo y phrasal verbs"
+  },
+  {
+    "id": "cue-10",
+    "tema": "cuentos",
+    "nivel": "B1+",
+    "titulo": "The Emperor and the Nightingale",
+    "minutos": 4,
+    "enfoqueGramatical": "Comparativos, oraciones de relativo y pasado perfecto"
+  },
+  {
+    "id": "cue-11",
+    "tema": "cuentos",
+    "nivel": "B1+",
+    "titulo": "King Midas and the Golden Touch",
+    "minutos": 4,
+    "enfoqueGramatical": "Segundo condicional y deseos"
+  },
+  {
+    "id": "cue-12",
+    "tema": "cuentos",
+    "nivel": "B1+",
+    "titulo": "Rip Van Winkle",
+    "minutos": 4,
+    "enfoqueGramatical": "Pasado perfecto y voz pasiva"
+  },
+  {
+    "id": "env-09",
+    "tema": "medio_ambiente",
+    "nivel": "B1+",
+    "titulo": "A Warmer World",
+    "minutos": 4,
+    "enfoqueGramatical": "Presente perfecto, voz pasiva y conectores"
   }
 ]

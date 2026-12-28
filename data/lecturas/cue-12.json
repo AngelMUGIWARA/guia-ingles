@@ -1,0 +1,96 @@
+{
+  "id": "cue-12",
+  "tema": "cuentos",
+  "nivel": "B1+",
+  "titulo": "Rip Van Winkle",
+  "minutos": 4,
+  "enfoqueGramatical": "Pasado perfecto y voz pasiva",
+  "parrafos": [
+    "In a small village at the foot of the Catskill Mountains, in what was then a British colony in America, there lived a good-natured man named Rip Van Winkle. Everyone liked him. Children followed him everywhere, and he was always ready to help a neighbor. The only work he avoided was his own: his farm was the worst in the area, and his wife complained about it from morning till night.",
+    "One autumn day, to escape her sharp tongue, Rip took his gun and his dog, Wolf, and went hunting in the mountains. As the sun was setting, he heard a voice calling his name. A strange little man with a gray beard, dressed in old-fashioned Dutch clothes, was carrying a heavy barrel up the hill. Rip helped him, and they reached a hidden valley where a group of similar men were playing ninepins in complete silence. Rip drank some of their liquor, and soon his eyes grew heavy and he fell into a deep sleep.",
+    "When he woke up, it was a bright morning. His gun was old and rusty, Wolf had disappeared, and his beard was a foot long and white. He walked slowly back to the village, but everything had changed. The houses were different, the people were strangers, and a picture of King George at the inn had been replaced by one of a man called General Washington. When Rip announced that he was a loyal subject of the King, people looked at him as if he were crazy or dangerous.",
+    "Finally, a young woman with a baby recognized him. She was his daughter. Rip learned that he had been away for twenty years. During that time, his wife had died, the American Revolution had taken place, and the colony had become part of a new, independent country.",
+    "Rip went to live with his daughter's family. Since he was too old to be expected to work, he spent his days at the inn, telling his story to anyone who would listen. Some people never believed him, but the old Dutch neighbors said that whenever they heard thunder in the mountains, it was the little men playing ninepins again."
+  ],
+  "glosario": [
+    { "palabra": "good-natured", "significado": "bonachón, de buen carácter" },
+    { "palabra": "barrel", "significado": "barril" },
+    { "palabra": "ninepins", "significado": "juego de bolos de nueve pinos" },
+    { "palabra": "rusty", "significado": "oxidado" },
+    { "palabra": "loyal", "significado": "leal" }
+  ],
+  "preguntas": [
+    {
+      "id": "q1",
+      "tipo": "idea_principal",
+      "pregunta": "What is the story mainly about?",
+      "opciones": ["A man who hunts in the mountains every day", "A man who sleeps for twenty years and returns to a changed world", "The history of the American Revolution", "A group of men who invent a new game"],
+      "correcta": 1,
+      "explicacion": "Rip duerme veinte años y al volver todo ha cambiado: el pueblo, su familia y hasta el país.",
+      "evidencia": "Rip learned that he had been away for twenty years."
+    },
+    {
+      "id": "q2",
+      "tipo": "detalle",
+      "pregunta": "Why did Rip go to the mountains?",
+      "opciones": ["To look for gold", "To escape his wife's complaints", "To visit his daughter", "To find the little men"],
+      "correcta": 1,
+      "explicacion": "Fue a cazar para escapar de los reclamos de su esposa.",
+      "evidencia": "to escape her sharp tongue, Rip took his gun and his dog"
+    },
+    {
+      "id": "q3",
+      "tipo": "detalle",
+      "pregunta": "How did Rip know that a lot of time had passed when he woke up?",
+      "opciones": ["The little men told him", "His gun was rusty and his beard was long and white", "His dog brought him a newspaper", "It was winter and there was snow"],
+      "correcta": 1,
+      "explicacion": "El arma estaba oxidada y la barba larga y blanca: señales de mucho tiempo.",
+      "evidencia": "His gun was old and rusty, Wolf had disappeared, and his beard was a foot long and white."
+    },
+    {
+      "id": "q4",
+      "tipo": "vocabulario",
+      "pregunta": "The phrase \"sharp tongue\" in paragraph 2 refers to:",
+      "opciones": ["a way of speaking that is critical and unkind", "a kind of knife used in the kitchen", "a pain in the mouth", "a very good singing voice"],
+      "correcta": 0,
+      "explicacion": "\"Sharp tongue\" (lengua afilada) describe a alguien que habla con críticas duras; retoma las quejas de la esposa.",
+      "evidencia": "to escape her sharp tongue"
+    },
+    {
+      "id": "q5",
+      "tipo": "referencia",
+      "pregunta": "In paragraph 4, who does \"She\" refer to in \"She was his daughter\"?",
+      "opciones": ["Rip's wife", "a young woman with a baby", "the innkeeper", "a stranger in the mountains"],
+      "correcta": 1,
+      "explicacion": "\"She\" retoma a la joven con un bebé que lo reconoció.",
+      "evidencia": "Finally, a young woman with a baby recognized him."
+    },
+    {
+      "id": "q6",
+      "tipo": "inferencia",
+      "pregunta": "Why did people look at Rip as if he were dangerous?",
+      "opciones": ["Because he was carrying a gun and a barrel", "Because he said he was loyal to the King after the Revolution", "Because he had a long white beard", "Because he had stolen liquor from the little men"],
+      "correcta": 1,
+      "explicacion": "Tras la Revolución, declararse leal al rey británico era sospechoso: el país ya era independiente.",
+      "evidencia": "When Rip announced that he was a loyal subject of the King, people looked at him as if he were crazy or dangerous."
+    },
+    {
+      "id": "q7",
+      "tipo": "inferencia",
+      "pregunta": "What can we infer about the picture at the inn?",
+      "opciones": ["The innkeeper liked to paint", "It showed that the country now had a new leader", "It was a gift from the little men", "It was a picture of Rip"],
+      "correcta": 1,
+      "explicacion": "Cambiar el retrato del rey Jorge por el del general Washington muestra que el poder había cambiado.",
+      "evidencia": "a picture of King George at the inn had been replaced by one of a man called General Washington."
+    },
+    {
+      "id": "q8",
+      "tipo": "gramatica",
+      "pregunta": "Choose the correct sentence.",
+      "opciones": ["When Rip woke up, everything changed already.", "When Rip woke up, everything had changed.", "When Rip woke up, everything has changed.", "When Rip woke up, everything had change."],
+      "correcta": 1,
+      "explicacion": "Para algo que ocurrió antes de otro momento del pasado se usa el pasado perfecto: had + participio (had changed).",
+      "evidencia": "but everything had changed."
+    }
+  ]
+}

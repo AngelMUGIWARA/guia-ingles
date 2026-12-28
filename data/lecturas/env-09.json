@@ -1,0 +1,97 @@
+{
+  "id": "env-09",
+  "tema": "medio_ambiente",
+  "nivel": "B1+",
+  "titulo": "A Warmer World",
+  "minutos": 4,
+  "enfoqueGramatical": "Presente perfecto, voz pasiva y conectores",
+  "parrafos": [
+    "The Earth's climate has always changed, but never as quickly as in the last 150 years. Since the late 1800s, the average temperature of the planet has risen by about 1.2 degrees Celsius. That may not sound like much, but it is an average for the whole planet, over land and sea, day and night. During the last ice age, when much of North America was covered by ice, the world was only about six degrees colder than it is today.",
+    "To understand why this is happening, we need to look at the greenhouse effect. Some gases in the atmosphere, such as carbon dioxide and methane, let sunlight pass through but trap part of the heat that the Earth sends back toward space. This effect is natural and necessary: without it, the planet would be frozen. The problem is that humans have been adding huge amounts of these gases to the air, mainly by burning coal, oil and gas, and by cutting down forests. Before the Industrial Revolution, the air contained about 280 parts per million of carbon dioxide; today it contains more than 420.",
+    "The consequences can already be seen. Heat waves have become more frequent and more intense, and many glaciers are melting. In 2021, Mexican scientists and neighbors held a funeral for the Ayoloco glacier on Iztaccíhuatl, which had disappeared a few years earlier. The sea level has risen about 20 centimeters since 1900, partly because ice on land is melting and partly because water expands when it gets warmer. Warmer oceans also feed stronger hurricanes.",
+    "In 2015, almost every country in the world signed the Paris Agreement, which aims to keep warming well below 2 degrees and, if possible, below 1.5 degrees. To reach that goal, emissions must fall quickly. However, there is some good news: solar and wind power have become cheaper than coal in many places, and electric vehicles are spreading fast.",
+    "Individuals can help too, although the biggest changes depend on governments and companies. Using public transport, wasting less food and saving energy at home all reduce emissions. Every tenth of a degree matters, because each one means fewer heat waves, droughts and floods for the people who will live on this planet after us."
+  ],
+  "glosario": [
+    { "palabra": "trap", "significado": "atrapar" },
+    { "palabra": "frozen", "significado": "congelado" },
+    { "palabra": "emissions", "significado": "emisiones" },
+    { "palabra": "expand", "significado": "expandirse, dilatarse" },
+    { "palabra": "drought", "significado": "sequía" }
+  ],
+  "preguntas": [
+    {
+      "id": "q1",
+      "tipo": "idea_principal",
+      "pregunta": "What is the text mainly about?",
+      "opciones": ["How the last ice age covered North America", "Why the planet is getting warmer, its effects and what can be done", "How glaciers are formed on volcanoes", "Why electric cars are cheaper than other cars"],
+      "correcta": 1,
+      "explicacion": "El texto explica la causa del calentamiento (más gases de efecto invernadero), sus consecuencias y las respuestas posibles.",
+      "evidencia": "To understand why this is happening, we need to look at the greenhouse effect."
+    },
+    {
+      "id": "q2",
+      "tipo": "detalle",
+      "pregunta": "How much has the average temperature risen since the late 1800s?",
+      "opciones": ["About six degrees Celsius", "About 1.2 degrees Celsius", "About 20 degrees Celsius", "About 0.1 degrees Celsius"],
+      "correcta": 1,
+      "explicacion": "Ha subido cerca de 1.2 °C. Los seis grados son la diferencia con la última glaciación.",
+      "evidencia": "the average temperature of the planet has risen by about 1.2 degrees Celsius."
+    },
+    {
+      "id": "q3",
+      "tipo": "detalle",
+      "pregunta": "What are the two reasons the text gives for the rise in sea level?",
+      "opciones": ["Rain and rivers", "Melting ice on land and water expanding as it warms", "Hurricanes and earthquakes", "More ships and more cities on the coast"],
+      "correcta": 1,
+      "explicacion": "El nivel del mar sube porque se derrite el hielo sobre tierra y porque el agua se dilata al calentarse.",
+      "evidencia": "partly because ice on land is melting and partly because water expands when it gets warmer."
+    },
+    {
+      "id": "q4",
+      "tipo": "vocabulario",
+      "pregunta": "The word \"trap\" in paragraph 2 is closest in meaning to:",
+      "opciones": ["keep and not let out", "throw away", "create from nothing", "cool down"],
+      "correcta": 0,
+      "explicacion": "\"Trap\" es atrapar: los gases retienen parte del calor y no lo dejan salir al espacio.",
+      "evidencia": "let sunlight pass through but trap part of the heat"
+    },
+    {
+      "id": "q5",
+      "tipo": "referencia",
+      "pregunta": "In paragraph 2, what does \"it\" refer to in \"without it, the planet would be frozen\"?",
+      "opciones": ["the sunlight", "the greenhouse effect", "the Industrial Revolution", "the carbon dioxide in coal"],
+      "correcta": 1,
+      "explicacion": "\"It\" retoma \"This effect\": el efecto invernadero natural, que mantiene la Tierra templada.",
+      "evidencia": "This effect is natural and necessary: without it, the planet would be frozen."
+    },
+    {
+      "id": "q6",
+      "tipo": "inferencia",
+      "pregunta": "Why does the author mention the last ice age?",
+      "opciones": ["To show that a few degrees can make a huge difference", "To explain how glaciers are formed", "To prove that the climate never changes", "To describe life in North America long ago"],
+      "correcta": 0,
+      "explicacion": "Si seis grados menos bastaron para cubrir de hielo Norteamérica, 1.2 grados más no es poca cosa.",
+      "evidencia": "the world was only about six degrees colder than it is today."
+    },
+    {
+      "id": "q7",
+      "tipo": "inferencia",
+      "pregunta": "What does the author think about the role of individuals?",
+      "opciones": ["Individuals cannot do anything useful", "Individuals can help, but governments and companies matter more", "Only individuals can stop climate change", "Individuals should stop using energy completely"],
+      "correcta": 1,
+      "explicacion": "El autor dice que las personas pueden ayudar, aunque los cambios más grandes dependen de gobiernos y empresas.",
+      "evidencia": "Individuals can help too, although the biggest changes depend on governments and companies."
+    },
+    {
+      "id": "q8",
+      "tipo": "gramatica",
+      "consejo": "g07",
+      "pregunta": "Choose the correct sentence.",
+      "opciones": ["Heat waves became more frequent since 1950.", "Heat waves have become more frequent.", "Heat waves have became more frequent.", "Heat waves has become more frequent."],
+      "correcta": 1,
+      "explicacion": "Presente perfecto: have (waves es plural) + participio (become; become, became, become).",
+      "evidencia": "Heat waves have become more frequent and more intense"
+    }
+  ]
+}

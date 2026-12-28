@@ -1,0 +1,98 @@
+{
+  "id": "cue-11",
+  "tema": "cuentos",
+  "nivel": "B1+",
+  "titulo": "King Midas and the Golden Touch",
+  "minutos": 4,
+  "enfoqueGramatical": "Segundo condicional y deseos",
+  "parrafos": [
+    "Midas was the king of Phrygia, a rich land in what is now Turkey. He had a magnificent palace, fine clothes and more gold than he could count, but he was never satisfied. Every night he went down to his treasure room and counted his coins. \"If I had more gold,\" he often said to himself, \"I would be the happiest man in the world.\"",
+    "One day, some farmers found an old man sleeping in the king's rose garden and brought him to the palace. Midas recognized him at once: it was Silenus, the teacher of Dionysus, the god of wine. The king treated him kindly for ten days and then took him back to the god. Dionysus was so grateful that he offered Midas any wish he wanted.",
+    "Midas did not need to think. \"I wish that everything I touch would turn into gold,\" he said. Dionysus warned him to be careful, but the king insisted, and the god granted his wish.",
+    "At first, Midas was delighted. He touched a branch, and it became gold. He picked up a stone, and it shone like the sun. He ran through the palace touching chairs, doors and columns, laughing like a child. Then he sat down to eat. When he lifted a piece of bread to his mouth, it turned into hard, cold metal. When he tried to drink, the wine became liquid gold in his throat. That night he could not eat or drink anything at all.",
+    "In some versions of the story, his young daughter ran to hug him, and in an instant she became a golden statue. Midas understood that his gift was in fact a curse. Hungry, thirsty and desperate, he prayed to Dionysus and begged him to take the golden touch away.",
+    "The god told him to go to the river Pactolus and wash his hands and face in its water. Midas did so, and the power left him and passed into the river. People say that is why, for centuries, gold could be found in the sand of the Pactolus. As for Midas, he learned that some things are far more valuable than gold, and from then on he lived a simple life in the countryside."
+  ],
+  "glosario": [
+    { "palabra": "magnificent", "significado": "magnífico" },
+    { "palabra": "grateful", "significado": "agradecido" },
+    { "palabra": "delighted", "significado": "encantado, feliz" },
+    { "palabra": "curse", "significado": "maldición" },
+    { "palabra": "pray", "significado": "rezar, rogar" }
+  ],
+  "preguntas": [
+    {
+      "id": "q1",
+      "tipo": "idea_principal",
+      "pregunta": "What is the main lesson of the story?",
+      "opciones": ["Gold is the best gift a god can give", "Greed can lead to unhappiness", "Kings should not drink wine", "Rivers can make people rich"],
+      "correcta": 1,
+      "explicacion": "La codicia de Midas convierte su deseo en una maldición; al final aprende que hay cosas que valen más que el oro.",
+      "evidencia": "he learned that some things are far more valuable than gold"
+    },
+    {
+      "id": "q2",
+      "tipo": "detalle",
+      "pregunta": "Why did Dionysus offer Midas a wish?",
+      "opciones": ["Because Midas gave him a lot of gold", "Because Midas treated his teacher Silenus kindly", "Because Midas built him a temple", "Because Midas won a contest"],
+      "correcta": 1,
+      "explicacion": "Midas trató bien a Silenus, el maestro del dios, y Dionisio se lo agradeció.",
+      "evidencia": "The king treated him kindly for ten days and then took him back to the god."
+    },
+    {
+      "id": "q3",
+      "tipo": "detalle",
+      "pregunta": "What happened when Midas tried to eat?",
+      "opciones": ["The food tasted better than usual", "The bread turned into gold", "He became sick immediately", "His daughter ate his food"],
+      "correcta": 1,
+      "explicacion": "El pan se volvió metal duro y frío en cuanto lo tocó.",
+      "evidencia": "When he lifted a piece of bread to his mouth, it turned into hard, cold metal."
+    },
+    {
+      "id": "q4",
+      "tipo": "vocabulario",
+      "pregunta": "The word \"curse\" in paragraph 5 is closest in meaning to:",
+      "opciones": ["something that brings harm", "a large amount of money", "a kind of prayer", "a beautiful statue"],
+      "correcta": 0,
+      "explicacion": "\"Curse\" es maldición: algo que causa daño. Lo que parecía un regalo terminó siendo un mal.",
+      "evidencia": "Midas understood that his gift was in fact a curse."
+    },
+    {
+      "id": "q5",
+      "tipo": "referencia",
+      "pregunta": "In paragraph 2, who does \"him\" refer to in \"Midas recognized him at once\"?",
+      "opciones": ["Dionysus", "a farmer", "Silenus", "the king's son"],
+      "correcta": 2,
+      "explicacion": "El anciano que encontraron dormido era Silenus.",
+      "evidencia": "Midas recognized him at once: it was Silenus"
+    },
+    {
+      "id": "q6",
+      "tipo": "inferencia",
+      "pregunta": "Why did Dionysus warn Midas to be careful?",
+      "opciones": ["Because he knew the wish could cause problems", "Because he did not have enough power", "Because he wanted the gold for himself", "Because Midas was a bad king"],
+      "correcta": 0,
+      "explicacion": "El dios, a diferencia de Midas, previó que convertir todo en oro traería consecuencias.",
+      "evidencia": "Dionysus warned him to be careful, but the king insisted"
+    },
+    {
+      "id": "q7",
+      "tipo": "inferencia",
+      "pregunta": "According to the story, why could gold be found in the river Pactolus?",
+      "opciones": ["Because Midas threw his coins into it", "Because Midas's power passed into its water", "Because Dionysus lived in the river", "Because miners built a bridge over it"],
+      "correcta": 1,
+      "explicacion": "Al lavarse ahí, el poder de Midas pasó al río; por eso, según la leyenda, había oro en su arena.",
+      "evidencia": "the power left him and passed into the river."
+    },
+    {
+      "id": "q8",
+      "tipo": "gramatica",
+      "consejo": "g14",
+      "pregunta": "Choose the correct sentence.",
+      "opciones": ["If I have more gold, I would be happy.", "If I had more gold, I would be happy.", "If I had more gold, I will be happy.", "If I would have more gold, I am happy."],
+      "correcta": 1,
+      "explicacion": "Segundo condicional (algo imaginario): if + pasado (had), would + verbo.",
+      "evidencia": "If I had more gold,\" he often said to himself, \"I would be the happiest man in the world."
+    }
+  ]
+}

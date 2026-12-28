@@ -1,0 +1,98 @@
+{
+  "id": "cue-10",
+  "tema": "cuentos",
+  "nivel": "B1+",
+  "titulo": "The Emperor and the Nightingale",
+  "minutos": 4,
+  "enfoqueGramatical": "Comparativos, oraciones de relativo y pasado perfecto",
+  "parrafos": [
+    "Long ago, the Emperor of China lived in the most magnificent palace in the world, made entirely of fine porcelain. His garden was so large that even the gardener did not know where it ended. Travelers came from every country to admire the palace and the garden, but when they returned home and wrote books, they all agreed on one thing: the most wonderful thing of all was the nightingale that sang in the forest by the sea.",
+    "The Emperor, who had never heard of the bird, was astonished when he read about it in one of these books. He ordered his court to find it. Nobody knew anything about it, until a poor kitchen girl led them into the forest. When the small gray bird sang, the Emperor was so moved that tears ran down his cheeks. From then on, the nightingale lived at the palace, in a golden cage.",
+    "One day a gift arrived from the Emperor of Japan: a mechanical nightingale covered with diamonds, rubies and sapphires. When it was wound up, it sang one of the real bird's songs and moved its shiny tail. Everyone said it was more beautiful than the real one, because it never got tired and always sang exactly the same way. Nobody noticed when the real nightingale flew out of an open window and back to the green forest.",
+    "For a year the mechanical bird sang every day. Then one evening, something inside it went \"whirr\" and broke. A watchmaker repaired it as well as he could, but it could only be played once a year.",
+    "Five years later, the Emperor became seriously ill. Death sat on his chest, wearing his golden crown, and the Emperor begged for music, but the mechanical bird stayed silent, since there was nobody to wind it up. Suddenly, the most beautiful song came through the window. The real nightingale had heard about the Emperor's illness and had come to comfort him. As it sang, Death grew pale and finally floated away like a cold mist.",
+    "The Emperor wanted to reward the bird, but the nightingale refused. \"You gave me your tears the first time I sang,\" it said. \"I will never forget that. I will come whenever I want and sing to you of the good and the bad around you.\" The next morning, the servants came in expecting to find a dead emperor, and he simply said, \"Good morning!\""
+  ],
+  "glosario": [
+    { "palabra": "porcelain", "significado": "porcelana" },
+    { "palabra": "astonished", "significado": "asombrado" },
+    { "palabra": "wound up", "significado": "con cuerda (wind up: darle cuerda a algo)" },
+    { "palabra": "beg", "significado": "rogar, suplicar" },
+    { "palabra": "comfort", "significado": "consolar" }
+  ],
+  "preguntas": [
+    {
+      "id": "q1",
+      "tipo": "idea_principal",
+      "pregunta": "What is the main message of the story?",
+      "opciones": ["Machines are always better than living things", "True beauty and loyalty are worth more than expensive copies", "Emperors should travel to other countries", "Nightingales are the most beautiful birds in China"],
+      "correcta": 1,
+      "explicacion": "El ave mecánica, cara y brillante, se rompe; el ruiseñor real, sencillo, regresa y salva al emperador.",
+      "evidencia": "The real nightingale had heard about the Emperor's illness and had come to comfort him."
+    },
+    {
+      "id": "q2",
+      "tipo": "detalle",
+      "pregunta": "How did the Emperor first learn about the nightingale?",
+      "opciones": ["The kitchen girl told him", "He heard it from his window", "He read about it in a book", "The Emperor of Japan wrote to him"],
+      "correcta": 2,
+      "explicacion": "Se enteró al leer uno de los libros de los viajeros.",
+      "evidencia": "was astonished when he read about it in one of these books."
+    },
+    {
+      "id": "q3",
+      "tipo": "detalle",
+      "pregunta": "Why did people prefer the mechanical bird at first?",
+      "opciones": ["Because it sang new songs every day", "Because it never got tired and always sang the same way", "Because it was smaller than the real one", "Because it could fly around the palace"],
+      "correcta": 1,
+      "explicacion": "Decían que era mejor porque nunca se cansaba y siempre cantaba igual.",
+      "evidencia": "because it never got tired and always sang exactly the same way."
+    },
+    {
+      "id": "q4",
+      "tipo": "vocabulario",
+      "pregunta": "The word \"astonished\" in paragraph 2 is closest in meaning to:",
+      "opciones": ["very surprised", "very angry", "very bored", "very tired"],
+      "correcta": 0,
+      "explicacion": "\"Astonished\" es asombrado: el emperador no conocía el ave más famosa de su propio reino.",
+      "evidencia": "The Emperor, who had never heard of the bird, was astonished"
+    },
+    {
+      "id": "q5",
+      "tipo": "referencia",
+      "pregunta": "In paragraph 3, what does \"it\" refer to in \"When it was wound up\"?",
+      "opciones": ["the real nightingale", "the mechanical nightingale", "the window", "the Emperor of Japan"],
+      "correcta": 1,
+      "explicacion": "Lo que se le daba cuerda era el ruiseñor mecánico.",
+      "evidencia": "a mechanical nightingale covered with diamonds, rubies and sapphires. When it was wound up"
+    },
+    {
+      "id": "q6",
+      "tipo": "inferencia",
+      "pregunta": "Why did nobody notice when the real nightingale flew away?",
+      "opciones": ["Because it was night and everyone was asleep", "Because everyone was paying attention to the new mechanical bird", "Because the real bird flew very fast", "Because the window was closed"],
+      "correcta": 1,
+      "explicacion": "Todos admiraban el regalo nuevo; al ruiseñor real ya no le hacían caso.",
+      "evidencia": "Nobody noticed when the real nightingale flew out of an open window"
+    },
+    {
+      "id": "q7",
+      "tipo": "inferencia",
+      "pregunta": "Why did the servants expect to find a dead emperor?",
+      "opciones": ["Because they had heard the mechanical bird break", "Because they thought his illness was too serious", "Because the nightingale had told them", "Because Death had taken his crown"],
+      "correcta": 1,
+      "explicacion": "El emperador estaba gravemente enfermo y la Muerte estaba sobre él; los sirvientes no sabían que el ruiseñor lo había salvado.",
+      "evidencia": "Five years later, the Emperor became seriously ill."
+    },
+    {
+      "id": "q8",
+      "tipo": "gramatica",
+      "consejo": "g11",
+      "pregunta": "Choose the correct sentence.",
+      "opciones": ["Everyone said it was beautifuller than the real one.", "Everyone said it was more beautiful than the real one.", "Everyone said it was most beautiful than the real one.", "Everyone said it was more beautiful that the real one."],
+      "correcta": 1,
+      "explicacion": "Beautiful es largo: more beautiful than.",
+      "evidencia": "Everyone said it was more beautiful than the real one"
+    }
+  ]
+}
