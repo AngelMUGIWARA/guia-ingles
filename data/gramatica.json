@@ -927,5 +927,238 @@
         "explicacion": "Was + participio (cancelled; en Estados Unidos también se escribe canceled)."
       }
     ]
+  },
+  {
+    "id": "g17",
+    "numero": 17,
+    "titulo": "Preguntas indirectas",
+    "regla": "Para preguntar con más cortesía se empieza con Could you tell me…, Do you know… o I wonder…, y la pregunta de adentro va en orden normal: sujeto + verbo, sin do ni did.",
+    "formula": "Could you tell me / Do you know + palabra interrogativa (o if) + sujeto + verbo",
+    "ejemplos": [
+      { "en": "Could you tell me where the station is?", "es": "¿Podría decirme dónde está la estación?" },
+      { "en": "Do you know what time the bank opens?", "es": "¿Sabes a qué hora abre el banco?" },
+      { "en": "I wonder if she got my message.", "es": "Me pregunto si recibió mi mensaje." }
+    ],
+    "errores": [
+      { "mal": "Could you tell me where is the station?", "bien": "Could you tell me where the station is?", "explicacion": "Dentro de una pregunta indirecta el verbo va después del sujeto." },
+      { "mal": "Do you know when does the class start?", "bien": "Do you know when the class starts?", "explicacion": "Se quita does y el verbo toma la -s: the class starts." }
+    ],
+    "ejercicios": [
+      {
+        "id": "e1",
+        "tipo": "elegir",
+        "pregunta": "Choose the correct question.",
+        "opciones": ["Do you know where does she live?", "Do you know where she lives?", "Do you know where lives she?", "Do you know where she does live?"],
+        "correcta": 1,
+        "explicacion": "Pregunta indirecta: sujeto + verbo (she lives), sin does."
+      },
+      {
+        "id": "e2",
+        "tipo": "elegir",
+        "pregunta": "Choose the correct question.",
+        "opciones": ["Can you tell me if the shop is open?", "Can you tell me is the shop open?", "Can you tell me if is the shop open?", "Can you tell me the shop if is open?"],
+        "correcta": 0,
+        "explicacion": "Para preguntas de sí o no se usa if + sujeto + verbo."
+      },
+      {
+        "id": "e3",
+        "tipo": "completar",
+        "instruccion": "Escribe la palabra que falta.",
+        "oracion": "Could you tell me how much this jacket ___?",
+        "respuestas": ["costs"],
+        "explicacion": "Sujeto (this jacket) + verbo con -s, sin does."
+      },
+      {
+        "id": "e4",
+        "tipo": "completar",
+        "instruccion": "Escribe if o where.",
+        "oracion": "I don't know ___ he is coming to the party.",
+        "respuestas": ["if", "whether"],
+        "explicacion": "Es una pregunta de sí o no: if (también whether)."
+      },
+      {
+        "id": "e5",
+        "tipo": "ordenar",
+        "traduccion": "¿Sabes a qué hora sale el tren?",
+        "palabras": ["Do", "you", "know", "what", "time", "the", "train", "leaves"],
+        "final": "?",
+        "explicacion": "Después de what time va sujeto + verbo: the train leaves."
+      }
+    ]
+  },
+  {
+    "id": "g18",
+    "numero": 18,
+    "titulo": "Conectores: however, although, because of y so",
+    "regla": "Because une una razón con sujeto y verbo; because of va con un sustantivo. So da el resultado. Although une dos ideas que contrastan en una oración; however empieza una oración nueva.",
+    "formula": "because + sujeto + verbo · because of + sustantivo · …, so + resultado · Although + idea, idea · Idea. However, idea.",
+    "ejemplos": [
+      { "en": "The flight was late because of the storm.", "es": "El vuelo se retrasó por la tormenta." },
+      { "en": "Although it was cold, we went to the beach.", "es": "Aunque hacía frío, fuimos a la playa." },
+      { "en": "I was tired, so I went to bed early.", "es": "Estaba cansado, así que me fui a dormir temprano." }
+    ],
+    "errores": [
+      { "mal": "We stayed home because the rain.", "bien": "We stayed home because of the rain.", "explicacion": "The rain es un sustantivo: lleva because of." },
+      { "mal": "Although it was expensive, but I bought it.", "bien": "Although it was expensive, I bought it.", "explicacion": "Although ya marca el contraste: no se agrega but." }
+    ],
+    "ejercicios": [
+      {
+        "id": "e1",
+        "tipo": "elegir",
+        "pregunta": "Choose the correct sentence.",
+        "opciones": ["The game was cancelled because the snow.", "The game was cancelled because of the snow.", "The game was cancelled so the snow.", "The game was cancelled although the snow."],
+        "correcta": 1,
+        "explicacion": "The snow es un sustantivo: because of."
+      },
+      {
+        "id": "e2",
+        "tipo": "elegir",
+        "pregunta": "Choose the best sentence.",
+        "opciones": ["The test was hard. However, most students passed.", "The test was hard. However most students passed it, but.", "The test was hard, however, so most students passed.", "However the test was hard most students passed."],
+        "correcta": 0,
+        "explicacion": "However empieza una oración nueva y va seguido de coma."
+      },
+      {
+        "id": "e3",
+        "tipo": "completar",
+        "instruccion": "Escribe so o because.",
+        "oracion": "I didn't have breakfast, ___ I'm very hungry now.",
+        "respuestas": ["so"],
+        "explicacion": "La segunda parte es el resultado: so."
+      },
+      {
+        "id": "e4",
+        "tipo": "completar",
+        "instruccion": "Escribe although o because.",
+        "oracion": "___ he studied a lot, he failed the exam.",
+        "respuestas": ["Although", "Though", "Even though"],
+        "explicacion": "Estudiar mucho y reprobar contrastan: although."
+      },
+      {
+        "id": "e5",
+        "tipo": "ordenar",
+        "traduccion": "Llegamos tarde por el tráfico.",
+        "palabras": ["We", "arrived", "late", "because", "of", "the", "traffic"],
+        "final": ".",
+        "explicacion": "Traffic es un sustantivo: because of the traffic."
+      }
+    ]
+  },
+  {
+    "id": "g19",
+    "numero": 19,
+    "titulo": "Falsos cognados: actually, assist, realize, attend",
+    "regla": "Algunas palabras se parecen al español pero significan otra cosa. Actually = en realidad; assist = ayudar; realize = darse cuenta; attend = asistir; embarrassed = avergonzado; library = biblioteca.",
+    "formula": "actually = en realidad (actualmente = currently) · attend = asistir · assist = ayudar · realize = darse cuenta (realizar = carry out)",
+    "ejemplos": [
+      { "en": "I attended the meeting yesterday.", "es": "Asistí a la reunión ayer." },
+      { "en": "Actually, I'm not from Spain. I'm from Chile.", "es": "En realidad, no soy de España. Soy de Chile." },
+      { "en": "She realized that she lost her keys.", "es": "Se dio cuenta de que perdió sus llaves." }
+    ],
+    "errores": [
+      { "mal": "Actually, I live in Monterrey and I like it.", "bien": "Currently, I live in Monterrey and I like it.", "explicacion": "Si quieres decir \"actualmente\", es currently; actually significa \"en realidad\"." },
+      { "mal": "My sister is embarrassed. The baby arrives in May.", "bien": "My sister is pregnant. The baby arrives in May.", "explicacion": "Embarrassed es avergonzado; embarazada se dice pregnant." }
+    ],
+    "ejercicios": [
+      {
+        "id": "e1",
+        "tipo": "elegir",
+        "pregunta": "You went to a class. Choose the correct sentence.",
+        "opciones": ["I assisted the class.", "I attended the class.", "I realized the class.", "I actualized the class."],
+        "correcta": 1,
+        "explicacion": "Asistir a una clase o evento es attend."
+      },
+      {
+        "id": "e2",
+        "tipo": "elegir",
+        "pregunta": "Choose the sentence that means \"Me di cuenta de mi error\".",
+        "opciones": ["I realized my mistake.", "I made real my mistake.", "I attended my mistake.", "I actually my mistake."],
+        "correcta": 0,
+        "explicacion": "Darse cuenta es realize."
+      },
+      {
+        "id": "e3",
+        "tipo": "completar",
+        "instruccion": "Escribe la palabra en inglés para \"biblioteca\".",
+        "oracion": "I borrowed this book from the ___.",
+        "respuestas": ["library"],
+        "explicacion": "Library es biblioteca; librería (tienda) es bookstore."
+      },
+      {
+        "id": "e4",
+        "tipo": "completar",
+        "instruccion": "Escribe la palabra en inglés para \"actualmente\".",
+        "oracion": "She is ___ working in a hospital.",
+        "respuestas": ["currently", "now"],
+        "explicacion": "Actualmente es currently; actually significa \"en realidad\"."
+      },
+      {
+        "id": "e5",
+        "tipo": "ordenar",
+        "traduccion": "En realidad, no me gusta el café.",
+        "palabras": ["Actually,", "I", "don't", "like", "coffee"],
+        "final": ".",
+        "explicacion": "Actually significa \"en realidad\" y suele ir al principio con coma."
+      }
+    ]
+  },
+  {
+    "id": "g20",
+    "numero": 20,
+    "titulo": "Phrasal verbs frecuentes",
+    "regla": "Un phrasal verb es un verbo + una partícula (up, off, out, on…) que juntos tienen un significado nuevo: look for = buscar, give up = rendirse, find out = averiguar.",
+    "formula": "verbo + partícula · Si el objeto es un pronombre, va en medio: turn it off",
+    "ejemplos": [
+      { "en": "I'm looking for my glasses.", "es": "Estoy buscando mis lentes." },
+      { "en": "Don't give up! You can do it.", "es": "¡No te rindas! Tú puedes." },
+      { "en": "Please turn off the lights when you leave.", "es": "Por favor apaga las luces cuando te vayas." }
+    ],
+    "errores": [
+      { "mal": "Turn off it, please.", "bien": "Turn it off, please.", "explicacion": "Si el objeto es un pronombre (it, them), va entre el verbo y la partícula." },
+      { "mal": "I'm looking my keys.", "bien": "I'm looking for my keys.", "explicacion": "Buscar es look for: sin for, look solo significa mirar." }
+    ],
+    "ejercicios": [
+      {
+        "id": "e1",
+        "tipo": "elegir",
+        "pregunta": "Choose the sentence that means \"Averigüé la verdad\".",
+        "opciones": ["I found out the truth.", "I found the truth up.", "I looked the truth.", "I gave up the truth."],
+        "correcta": 0,
+        "explicacion": "Find out es averiguar o descubrir información."
+      },
+      {
+        "id": "e2",
+        "tipo": "elegir",
+        "pregunta": "Choose the correct sentence.",
+        "opciones": ["Pick up it, please.", "Pick it up, please.", "Pick up, please, it.", "It pick up, please."],
+        "correcta": 1,
+        "explicacion": "Con un pronombre, el objeto va en medio: pick it up."
+      },
+      {
+        "id": "e3",
+        "tipo": "completar",
+        "instruccion": "Escribe la partícula que falta (levantarse de la cama).",
+        "oracion": "I usually get ___ at six.",
+        "respuestas": ["up"],
+        "explicacion": "Get up es levantarse."
+      },
+      {
+        "id": "e4",
+        "tipo": "completar",
+        "instruccion": "Escribe la partícula que falta (cuidar).",
+        "oracion": "Can you look ___ my cat this weekend?",
+        "respuestas": ["after"],
+        "explicacion": "Look after es cuidar."
+      },
+      {
+        "id": "e5",
+        "tipo": "ordenar",
+        "traduccion": "Por favor llena este formulario.",
+        "palabras": ["Please", "fill", "out", "this", "form"],
+        "final": ".",
+        "explicacion": "Fill out es llenar un formulario. También se dice fill in.",
+        "alternativas": [["Please", "fill", "this", "form", "out"]]
+      }
+    ]
   }
 ]

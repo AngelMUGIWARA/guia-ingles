@@ -12,7 +12,7 @@ const consejos = JSON.parse(fs.readFileSync(new URL('../data/gramatica.json', im
 const ejercicio = (consejo, id) => consejos.find((c) => c.id === consejo).ejercicios.find((e) => e.id === id);
 
 test('consejos numerados en orden, cada uno con los tres tipos de ejercicio', () => {
-  assert.equal(consejos.length, 16);
+  assert.equal(consejos.length, 20);
   consejos.forEach((c, i) => assert.equal(c.id, `g${String(i + 1).padStart(2, '0')}`));
   consejos.forEach((c) => {
     assert.equal(c.ejercicios.length, 5, c.id);
