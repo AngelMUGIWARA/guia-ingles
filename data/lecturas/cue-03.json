@@ -67,6 +67,7 @@
     {
       "id": "q6",
       "tipo": "gramatica",
+      "verbo": "give",
       "pregunta": "Choose the correct sentence.",
       "opciones": ["The emperor gived them a lot of gold.", "The emperor gave them a lot of gold.", "The emperor did gave them a lot of gold.", "The emperor give them a lot of gold yesterday."],
       "correcta": 1,

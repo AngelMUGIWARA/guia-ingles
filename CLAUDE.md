@@ -74,4 +74,11 @@ Gramática por nivel (sección 3.1): en **A2+** no usar presente perfecto, voz p
 - La práctica de la pestaña Verbos no guarda nada; solo el repaso mueve tarjetas.
 - Usa `reemplazar()` de `comun.js` en vez de `replaceChildren()` cuando algún hijo pueda ser `null`.
 
+## Consejos de estructura (Fase 5)
+
+- `data/gramatica.json`: lista ordenada; ids `g01`, `g02`… igual a `numero`. Cada consejo: `regla` (una línea), `formula`, 3 `ejemplos` (`en`, `es`), 2 `errores` (`mal`, `bien`, `explicacion`) y 5 `ejercicios` con al menos uno de cada tipo.
+- Ejercicios: `elegir` (`pregunta`, `opciones`, `correcta`), `completar` (`instruccion`, `oracion` con un solo `___`, `respuestas` aceptadas) y `ordenar` (`traduccion`, `palabras` en el orden correcto, `final` con la puntuación, `alternativas` opcionales). Todos llevan `explicacion`.
+- Un ejercicio fallado crea la tarjeta `gramatica:<consejo>:<ejercicio>` (RN-04). No cambies el id de un ejercicio publicado.
+- Una pregunta de gramática de una lectura puede llevar `"consejo": "g03"` o `"verbo": "give"`; al fallarla, el resultado enlaza ahí. El verificador comprueba que existan.
+
 Las tarjetas de quiz tienen id `quiz:<lecturaId>:<preguntaId>` y leen la pregunta del JSON al mostrarse: corregir una pregunta corrige también su tarjeta. No cambies el id de una pregunta publicada.

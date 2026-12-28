@@ -66,6 +66,7 @@
     {
       "id": "q6",
       "tipo": "gramatica",
+      "consejo": "g03",
       "pregunta": "Choose the correct sentence.",
       "opciones": ["Maya didn't saved the ocean.", "Maya didn't save the ocean.", "Maya don't saved the ocean.", "Maya not saved the ocean."],
       "correcta": 1,

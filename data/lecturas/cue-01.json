@@ -67,6 +67,7 @@
     {
       "id": "q6",
       "tipo": "gramatica",
+      "verbo": "bite",
       "pregunta": "Choose the correct sentence.",
       "opciones": ["The mouse bited the ropes.", "The mouse bit the ropes.", "The mouse did bit the ropes.", "The mouse biting the ropes yesterday."],
       "correcta": 1,

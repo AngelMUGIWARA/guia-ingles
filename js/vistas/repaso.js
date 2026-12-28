@@ -4,13 +4,16 @@
 
 import { crear, agregar, volver } from './comun.js';
 import { datosDeHoy, registrarRepaso } from '../estudio.js';
-import { cargarLectura, cargarVerbos } from '../contenido.js';
+import { cargarLectura, cargarVerbos, cargarGramatica } from '../contenido.js';
 import { cargarAjustes } from '../preferencias.js';
 import { armarSesion, crearSesion, responderEnSesion, actualDeSesion, sesionTerminada } from '../logica/srs.js';
 import { leerIdTarjeta, ordenMezclado, generador, nuevaSemilla } from '../logica/quiz.js';
 import { fechaLocal } from '../logica/fechas.js';
 import { enlace } from '../router.js';
 import { ejercicioEscribir } from './tarjeta-verbo.js';
+import { crearEjercicio } from './ejercicio-gramatica.js';
+import { enlaceAyuda } from './gramatica.js';
+import { leerIdTarjetaGramatica } from '../logica/gramatica.js';
 
 // Cada tipo de tarjeta sabe cargar su contenido. Las fases siguientes agregan más tipos.
 const CARGADORES = {
@@ -20,6 +23,16 @@ const CARGADORES = {
     return cargarLectura(ids.lecturaId).then((lectura) => {
       const pregunta = lectura.preguntas.find((p) => p.id === ids.preguntaId);
       return pregunta ? { lectura, pregunta } : null;
+    }).catch(() => null);
+  },
+  // Tarjeta gramatica:<consejo>:<ejercicio>. El ejercicio se lee del JSON al mostrarse.
+  gramatica: (tarjeta) => {
+    const ids = leerIdTarjetaGramatica(tarjeta.id);
+    if (!ids) return Promise.resolve(null);
+    return cargarGramatica().then((consejos) => {
+      const consejo = consejos.find((c) => c.id === ids.consejoId);
+      const ejercicio = consejo && consejo.ejercicios.find((e) => e.id === ids.ejercicioId);
+      return ejercicio ? { consejo, ejercicio } : null;
     }).catch(() => null);
   },
   // Tarjeta verbo:<base>. El verbo se lee del JSON al mostrarse.
@@ -45,6 +58,15 @@ const pintarTarjetaVerbo = (zona, { verbo }, alResponder) => {
   ejercicio.enfocar();
 };
 
+const pintarTarjetaGramatica = (zona, { consejo, ejercicio }, alResponder) => {
+  const e = crearEjercicio(ejercicio, alResponder);
+  zona.replaceChildren(
+    crear('p', { clase: 'nota' }, 'Del consejo ', crear('a', { href: enlace('practica', 'gramatica', consejo.id) }, `${consejo.numero}. ${consejo.titulo}`)),
+    e.elemento
+  );
+  e.enfocar();
+};
+
 const pintarTarjetaQuiz = (zona, { lectura, pregunta }, alResponder) => {
   const aleatorio = generador(nuevaSemilla());
   const orden = ordenMezclado(pregunta.opciones.length, aleatorio);
@@ -63,6 +85,10 @@ const pintarTarjetaQuiz = (zona, { lectura, pregunta }, alResponder) => {
         crear('p', {}, pregunta.explicacion),
         crear('blockquote', { lang: 'en', clase: 'evidencia' }, '“' + pregunta.evidencia + '”')
       );
+      if (!acierto) {
+        const ayuda = enlaceAyuda(pregunta);
+        if (ayuda) resultado.append(ayuda);
+      }
       alResponder(acierto);
     });
     opciones.append(boton);
@@ -75,6 +101,9 @@ const pintarTarjetaQuiz = (zona, { lectura, pregunta }, alResponder) => {
     resultado
   );
 };
+
+// Cómo se muestra cada tipo de tarjeta.
+const PINTORES = { quiz: pintarTarjetaQuiz, verbo: pintarTarjetaVerbo, gramatica: pintarTarjetaGramatica };
 
 export const vista = {
   titulo: 'Repaso',
@@ -144,8 +173,7 @@ export const vista = {
             mostrarActual();
             return;
           }
-          const pintar = tarjeta.tipo === 'verbo' ? pintarTarjetaVerbo : pintarTarjetaQuiz;
-          pintar(zona, contenido, (acierto, opciones) => {
+          PINTORES[tarjeta.tipo](zona, contenido, (acierto, opciones) => {
             const r = responderEnSesion(sesion, acierto);
             sesion = r.sesion;
             if (r.primera) {

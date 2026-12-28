@@ -66,6 +66,7 @@
     {
       "id": "q6",
       "tipo": "gramatica",
+      "consejo": "g02",
       "pregunta": "Choose the correct sentence.",
       "opciones": ["The sun warm the water every day.", "The sun warms the water every day.", "The sun is warm the water every day.", "The sun warming the water every day."],
       "correcta": 1,

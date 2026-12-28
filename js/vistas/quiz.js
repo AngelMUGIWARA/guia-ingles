@@ -7,6 +7,7 @@
 // RN-11 cada respuesta se guarda al momento y el quiz se retoma al volver.
 
 import { crear, agregar, volver } from './comun.js';
+import { enlaceAyuda } from './gramatica.js';
 import { cargarLectura } from '../contenido.js';
 import { leerBorrador, guardarBorrador, registrarIntento } from '../estudio.js';
 import { ordenesDelIntento, nuevaSemilla, preguntasFaltantes, porcentaje } from '../logica/quiz.js';
@@ -40,7 +41,8 @@ const pintarResultados = (contenedor, lectura, resultado, alRepetir) => {
           crear('p', {}, 'Correcta: ', crear('strong', { lang: 'en' }, p.opciones[p.correcta]))
         ],
       crear('p', {}, p.explicacion),
-      crear('blockquote', { lang: 'en', clase: 'evidencia' }, '“' + p.evidencia + '”')
+      crear('blockquote', { lang: 'en', clase: 'evidencia' }, '“' + p.evidencia + '”'),
+      d.acierto ? null : enlaceAyuda(p)
     );
   });
 

@@ -5,7 +5,7 @@ import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 import {
   revisarAsincronia, revisarPackage, revisarRutas, revisarPrecache, extraerPrecache,
-  validarLectura, validarVerbosIrregulares, validarVerbosRegulares, revisarMazos, verificarProyecto, contarPalabras
+  validarLectura, validarVerbosIrregulares, validarVerbosRegulares, revisarMazos, validarGramatica, revisarEnlacesLecturas, verificarProyecto, contarPalabras
 } from '../tools/verificar.js';
 
 const aqui = path.dirname(fileURLToPath(import.meta.url));
@@ -170,4 +170,47 @@ test('verbos regulares: sonido, regla y ejemplo', () => {
   assert.ok(errores.some((e) => e.includes('sonido')));
   assert.ok(errores.some((e) => e.includes('"wanted"')));
   assert.ok(errores.some((e) => e.includes('irregulares')));
+});
+
+const consejoValido = () => ({
+  id: 'g01', numero: 1, titulo: 'T', regla: 'R', formula: 'F',
+  ejemplos: [{ en: 'a', es: 'a' }, { en: 'b', es: 'b' }, { en: 'c', es: 'c' }],
+  errores: [{ mal: 'x', bien: 'y', explicacion: 'z' }, { mal: 'x2', bien: 'y2', explicacion: 'z' }],
+  ejercicios: [
+    { id: 'e1', tipo: 'elegir', pregunta: 'P', opciones: ['a', 'b'], correcta: 0, explicacion: 'E' },
+    { id: 'e2', tipo: 'elegir', pregunta: 'P', opciones: ['a', 'b'], correcta: 1, explicacion: 'E' },
+    { id: 'e3', tipo: 'completar', instruccion: 'I', oracion: 'I ___ it.', respuestas: ['do'], explicacion: 'E' },
+    { id: 'e4', tipo: 'completar', instruccion: 'I', oracion: '___ it.', respuestas: ['Do'], explicacion: 'E' },
+    { id: 'e5', tipo: 'ordenar', traduccion: 'T', palabras: ['I', 'like', 'it'], final: '.', explicacion: 'E' }
+  ]
+});
+
+test('gramática: un consejo completo pasa', () => {
+  assert.deepEqual(validarGramatica([consejoValido()]), []);
+});
+
+test('gramática: detecta conteos, hueco, puntuación, alternativas y letras', () => {
+  const c = consejoValido();
+  c.ejemplos.pop();
+  c.ejercicios[0].explicacion = 'Es la opción B.';
+  c.ejercicios[2].oracion = 'I do it.';
+  c.ejercicios[4].palabras = ['I', 'like', 'it.'];
+  c.ejercicios[4].alternativas = [['It', 'I', 'love']];
+  const errores = validarGramatica([c]);
+  ['ejemplos', 'letra', 'hueco', 'puntuación', 'alternativa'].forEach((t) => assert.ok(errores.some((e) => e.includes(t)), t + '\n' + errores.join('\n')));
+});
+
+test('gramática: cada consejo necesita los tres tipos y el orden g01, g02…', () => {
+  const c = consejoValido();
+  c.ejercicios[4] = Object.assign({}, c.ejercicios[0], { id: 'e5' });
+  c.id = 'g02';
+  const errores = validarGramatica([c]);
+  assert.ok(errores.some((e) => e.includes('"ordenar"')));
+  assert.ok(errores.some((e) => e.includes('g01')));
+});
+
+test('lecturas: consejo y verbo enlazados deben existir', () => {
+  const lecturas = [{ id: 'x-01', preguntas: [{ id: 'q6', consejo: 'g09' }, { id: 'q7', verbo: 'buy' }, { id: 'q8', verbo: 'flyy' }] }];
+  const errores = revisarEnlacesLecturas(lecturas, [{ id: 'g01' }], [{ base: 'buy' }]);
+  assert.equal(errores.length, 2, errores.join('\n'));
 });

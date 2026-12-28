@@ -1058,3 +1058,152 @@ a.boton {
 .opcion-patron {
   display: grid;
 }
+
+/* ---------- Consejos de estructura ---------- */
+
+.item-consejo .item-meta {
+  line-height: 1.4;
+}
+
+.regla p {
+  margin: 0.25rem 0;
+}
+
+.formula {
+  padding: 0.5rem 0.75rem;
+  border-radius: 10px;
+  background: var(--superficie);
+  font-family: ui-monospace, "SFMono-Regular", Consolas, monospace;
+  font-size: 0.9375rem;
+  line-height: 1.5;
+}
+
+.lista-ejemplos,
+.lista-errores {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.lista-ejemplos li {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 0.5rem;
+  padding: 0.5rem 0;
+  border-bottom: 1px solid var(--borde);
+}
+
+.lista-ejemplos p,
+.lista-errores p {
+  margin: 0.125rem 0;
+}
+
+.ejemplo-en {
+  font-size: 1.0625rem;
+  font-weight: 600;
+}
+
+.lista-errores li {
+  padding: 0.5rem 0;
+  border-bottom: 1px solid var(--borde);
+}
+
+.lista-errores li:last-child,
+.lista-ejemplos li:last-child {
+  border-bottom: 0;
+}
+
+.titulo-ejercicios {
+  font-size: 1.125rem;
+}
+
+.traduccion {
+  font-size: 1.125rem;
+  font-weight: 600;
+}
+
+.oracion-hueco .campo-hueco {
+  width: 8.5em;
+  min-height: var(--toque);
+  margin: 0 0.25rem;
+  padding: 0.25rem 0.5rem;
+  border: 1px solid var(--borde);
+  border-bottom: 2px solid var(--acento);
+  border-radius: 8px;
+  background: var(--superficie);
+  color: var(--texto);
+  font: inherit;
+}
+
+.campo-hueco.campo-bien {
+  border: 2px solid var(--exito);
+}
+
+.campo-hueco.campo-mal {
+  border: 2px solid var(--peligro);
+}
+
+.respuesta-ordenar {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.5rem;
+  min-height: 4rem;
+  margin: 0.75rem 0;
+  padding: 0.625rem;
+  border: 2px dashed var(--borde);
+  border-radius: 12px;
+}
+
+.respuesta-ordenar.respuesta-bien {
+  border: 2px solid var(--exito);
+}
+
+.respuesta-ordenar.respuesta-mal {
+  border: 2px solid var(--peligro);
+}
+
+.banco-palabras {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+  margin-bottom: 0.75rem;
+}
+
+.ficha-palabra {
+  min-height: var(--toque);
+  min-width: var(--toque);
+  padding: 0.25rem 0.875rem;
+  border: 1px solid var(--borde);
+  border-radius: 10px;
+  background: var(--superficie);
+  color: var(--texto);
+  font: inherit;
+  font-size: 1.0625rem;
+  cursor: pointer;
+  touch-action: manipulation;
+}
+
+.ficha-elegida {
+  border-color: var(--acento);
+  background: var(--acento-suave);
+}
+
+.ficha-palabra.usada {
+  visibility: hidden;
+}
+
+.ficha-palabra:disabled {
+  cursor: default;
+}
+
+.final-oracion {
+  font-size: 1.125rem;
+  font-weight: 600;
+}
+
+.enlace-ayuda {
+  margin-top: 0.5rem;
+  font-weight: 600;
+}

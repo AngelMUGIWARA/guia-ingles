@@ -6,6 +6,7 @@ import { fechaLocal } from './logica/fechas.js';
 import { calificar, idTarjetaDePregunta } from './logica/quiz.js';
 import { registrarError, responder, esNueva, nuevaTarjeta } from './logica/srs.js';
 import { idTarjetaDeVerbo } from './logica/verbos.js';
+import { idTarjetaDeEjercicio } from './logica/gramatica.js';
 
 // ---------- borradores (RN-11) ----------
 
@@ -138,6 +139,25 @@ export const agregarVerbosAlRepaso = (verbos) => {
 export const tarjetasDeVerbos = () => obtenerTodos('tarjetas').then((todas) => new Map(
   todas.filter((t) => t.tipo === 'verbo' && t.datos && t.datos.base).map((t) => [t.datos.base, t])
 ));
+
+// ---------- consejos de estructura (RN-04) ----------
+
+// Un ejercicio fallado crea su tarjeta o, si ya existe, la regresa a la caja 1.
+export const registrarErrorGramatica = (consejoId, ejercicioId) => {
+  const hoy = fechaLocal();
+  const id = idTarjetaDeEjercicio(consejoId, ejercicioId);
+  return transaccion(['tarjetas'], 'readwrite', (tx, r) => {
+    const tarjetas = tx.objectStore('tarjetas');
+    const req = tarjetas.get(id);
+    req.onsuccess = () => {
+      r.valor = registrarError(req.result || null, id, 'gramatica', hoy, { consejoId, ejercicioId });
+      tarjetas.put(r.valor);
+    };
+  }).then((valor) => {
+    pedirPersistenciaUnaVez();
+    return valor;
+  });
+};
 
 // Todo lo que necesita la pantalla Hoy, en una sola lectura.
 export const datosDeHoy = () => transaccion(['tarjetas', 'actividad', 'intentos', 'borradores'], 'readonly', (tx, r) => {

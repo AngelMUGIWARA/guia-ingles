@@ -67,6 +67,7 @@
     {
       "id": "q6",
       "tipo": "gramatica",
+      "consejo": "g03",
       "pregunta": "Choose the correct sentence.",
       "opciones": ["The elves didn't came back.", "The elves didn't come back.", "The elves don't came back.", "The elves not came back."],
       "correcta": 1,

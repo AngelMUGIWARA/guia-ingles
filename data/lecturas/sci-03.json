@@ -66,6 +66,7 @@
     {
       "id": "q6",
       "tipo": "gramatica",
+      "verbo": "leave",
       "pregunta": "Choose the correct sentence.",
       "opciones": ["The families leave their homes last year.", "The families left their homes.", "The families did left their homes.", "The families leaved their homes."],
       "correcta": 1,

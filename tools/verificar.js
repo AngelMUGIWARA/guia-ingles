@@ -12,6 +12,7 @@ import fs from 'node:fs';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { generarIndice } from './indice.js';
+import { TIPOS_EJERCICIO, HUECO, FINALES } from '../js/logica/gramatica.js';
 import { patronDe, pasadoRegular, formaEnEjemplo, SONIDOS_ED, REGLAS_ESCRITURA, PATRONES as PATRONES_VERBOS } from '../js/logica/verbos.js';
 
 // Las palabras se arman por partes para que el verificador no se detecte a sí mismo.
@@ -36,6 +37,8 @@ export const TIPOS_PREGUNTA = ['idea_principal', 'detalle', 'vocabulario', 'infe
 export const TIPOS_OBLIGATORIOS = ['idea_principal', 'inferencia', 'gramatica'];
 export const PATRONES = Object.keys(PATRONES_VERBOS); // AAA, ABB, ABA, ABC y AAB (beat)
 export const VERBOS_POR_MAZO = 60;
+export const CONSEJO = { ejemplos: 3, errores: 2, ejercicios: 5 }; // sección 3.3
+const RE_LETRA = /\bopci[oó]n\s+[A-D]\b|\bla\s+[A-D]\b(?!\w)/;
 export const MAZOS = [0, 1, 2]; // 0 = lista de consulta
 
 // ---------- utilidades ----------
@@ -281,7 +284,7 @@ export const validarLectura = (lectura, nombre = 'lectura') => {
     }
 
     if (!esTextoNoVacio(p.explicacion)) e(`${donde}: falta "explicacion"`);
-    else if (/\bopci[oó]n\s+[A-D]\b|\bla\s+[A-D]\b(?!\w)/.test(p.explicacion)) {
+    else if (RE_LETRA.test(p.explicacion)) {
       e(`${donde}: la explicación menciona una opción por letra; las opciones se mezclan`);
     }
 
@@ -364,6 +367,105 @@ export const validarVerbosRegulares = (verbos, nombre = 'verbos-regulares.json',
   return errores;
 };
 
+// ---------- consejos de estructura ----------
+
+const ordenarSinMayusculas = (palabras) => palabras.map((p) => p.toLowerCase()).sort().join('\u0000');
+
+const validarEjercicio = (ej, donde) => {
+  const errores = [];
+  const e = (msg) => errores.push(`${donde}: ${msg}`);
+  if (!TIPOS_EJERCICIO.includes(ej.tipo)) {
+    e(`tipo "${ej.tipo}" no válido`);
+    return errores;
+  }
+  if (!esTextoNoVacio(ej.explicacion)) e('falta "explicacion"');
+  else if (RE_LETRA.test(ej.explicacion)) e('la explicación menciona una opción por letra; las opciones se mezclan');
+  if (ej.tipo === 'elegir') {
+    if (!esTextoNoVacio(ej.pregunta)) e('falta "pregunta"');
+    if (!Array.isArray(ej.opciones) || ej.opciones.length < 2 || !ej.opciones.every(esTextoNoVacio)) e('necesita al menos 2 opciones');
+    else {
+      if (new Set(ej.opciones.map((o) => o.trim().toLowerCase())).size !== ej.opciones.length) e('hay opciones repetidas');
+      if (!Number.isInteger(ej.correcta) || ej.correcta < 0 || ej.correcta >= ej.opciones.length) e(`"correcta" (${ej.correcta}) fuera de rango`);
+    }
+  }
+  if (ej.tipo === 'completar') {
+    if (!esTextoNoVacio(ej.instruccion)) e('falta "instruccion"');
+    if (!esTextoNoVacio(ej.oracion) || ej.oracion.split(HUECO).length !== 2) e(`"oracion" debe tener un solo hueco ${HUECO}`);
+    if (!Array.isArray(ej.respuestas) || !ej.respuestas.length || !ej.respuestas.every(esTextoNoVacio)) e('"respuestas" debe ser una lista no vacía');
+  }
+  if (ej.tipo === 'ordenar') {
+    if (!esTextoNoVacio(ej.traduccion)) e('falta "traduccion"');
+    if (!Array.isArray(ej.palabras) || ej.palabras.length < 3 || !ej.palabras.every((p) => esTextoNoVacio(p) && !/\s/.test(p))) {
+      e('"palabras" necesita al menos 3 palabras sin espacios');
+    } else {
+      if (!FINALES.includes(ej.final)) e(`"final" debe ser ${FINALES.join(' ')}`);
+      if (/[.?!]$/.test(ej.palabras[ej.palabras.length - 1])) e('la puntuación final va en "final", no en la última palabra');
+      (ej.alternativas || []).forEach((alt, i) => {
+        if (!Array.isArray(alt) || ordenarSinMayusculas(alt) !== ordenarSinMayusculas(ej.palabras)) e(`la alternativa ${i + 1} no usa las mismas palabras`);
+      });
+    }
+  }
+  return errores;
+};
+
+export const validarGramatica = (consejos, nombre = 'gramatica.json') => {
+  if (!Array.isArray(consejos)) return [`${nombre}: debe ser una lista`];
+  const errores = [];
+  const ids = new Set();
+  consejos.forEach((c, i) => {
+    const donde = `${nombre}: ${c && c.id ? c.id : '#' + (i + 1)}`;
+    const e = (msg) => errores.push(`${donde}: ${msg}`);
+    if (!c || !/^g\d\d$/.test(c.id)) {
+      errores.push(`${donde}: el id debe ser gNN`);
+      return;
+    }
+    if (ids.has(c.id)) e('id repetido');
+    ids.add(c.id);
+    if (c.numero !== i + 1) e(`"numero" debe ser ${i + 1} (el orden de la lista)`);
+    if (c.id !== 'g' + String(i + 1).padStart(2, '0')) e(`el id debe ser g${String(i + 1).padStart(2, '0')}`);
+    ['titulo', 'regla', 'formula'].forEach((campo) => { if (!esTextoNoVacio(c[campo])) e(`falta "${campo}"`); });
+    if (!Array.isArray(c.ejemplos) || c.ejemplos.length !== CONSEJO.ejemplos || !c.ejemplos.every((x) => x && esTextoNoVacio(x.en) && esTextoNoVacio(x.es))) {
+      e(`necesita ${CONSEJO.ejemplos} ejemplos con "en" y "es"`);
+    }
+    if (!Array.isArray(c.errores) || c.errores.length !== CONSEJO.errores
+      || !c.errores.every((x) => x && esTextoNoVacio(x.mal) && esTextoNoVacio(x.bien) && esTextoNoVacio(x.explicacion) && x.mal !== x.bien)) {
+      e(`necesita ${CONSEJO.errores} errores típicos con "mal", "bien" y "explicacion"`);
+    }
+    if (!Array.isArray(c.ejercicios) || c.ejercicios.length !== CONSEJO.ejercicios) {
+      e(`necesita ${CONSEJO.ejercicios} ejercicios`);
+      return;
+    }
+    const idsEj = new Set();
+    c.ejercicios.forEach((ej, j) => {
+      const dondeEj = `${donde} ${ej && ej.id ? ej.id : '#' + (j + 1)}`;
+      if (!ej || !esTextoNoVacio(ej.id)) {
+        errores.push(`${dondeEj}: falta "id"`);
+        return;
+      }
+      if (idsEj.has(ej.id)) errores.push(`${dondeEj}: id repetido`);
+      idsEj.add(ej.id);
+      errores.push(...validarEjercicio(ej, dondeEj));
+    });
+    TIPOS_EJERCICIO.forEach((t) => {
+      if (!c.ejercicios.some((ej) => ej && ej.tipo === t)) e(`falta al menos un ejercicio de tipo "${t}"`);
+    });
+  });
+  return errores;
+};
+
+// Una pregunta de lectura puede enlazar a un consejo ("consejo": "g03") o a un verbo ("verbo": "give").
+export const revisarEnlacesLecturas = (lecturas, consejos, irregulares) => {
+  const idsConsejos = new Set((consejos || []).map((c) => c && c.id));
+  const bases = new Set((irregulares || []).map((v) => v && v.base));
+  const errores = [];
+  lecturas.forEach((l) => (l.preguntas || []).forEach((p) => {
+    if (!p) return;
+    if (p.consejo !== undefined && !idsConsejos.has(p.consejo)) errores.push(`${l.id} ${p.id}: el consejo "${p.consejo}" no existe en gramatica.json`);
+    if (p.verbo !== undefined && !bases.has(p.verbo)) errores.push(`${l.id} ${p.id}: el verbo "${p.verbo}" no está en verbos-irregulares.json`);
+  }));
+  return errores;
+};
+
 // Revisa todos los JSON de data/. leer(ruta) devuelve el texto de un archivo.
 export const revisarContenido = (archivos, leer) => {
   const errores = [];
@@ -406,6 +508,10 @@ export const revisarContenido = (archivos, leer) => {
     errores.push(...validarVerbosIrregulares(irregulares, 'data/verbos-irregulares.json', Array.isArray(regulares) ? regulares : null));
     if (Array.isArray(irregulares)) errores.push(...revisarMazos(irregulares, 'data/verbos-irregulares.json'));
   }
+  const consejos = otros['data/gramatica.json'];
+  if (consejos !== undefined) errores.push(...validarGramatica(consejos, 'data/gramatica.json'));
+  errores.push(...revisarEnlacesLecturas(lecturasLeidas,
+    Array.isArray(consejos) ? consejos : [], Array.isArray(irregulares) ? irregulares : []));
   if (regulares !== undefined) {
     errores.push(...validarVerbosRegulares(regulares, 'data/verbos-regulares.json', Array.isArray(irregulares) ? irregulares : null));
   }

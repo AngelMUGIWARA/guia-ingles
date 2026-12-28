@@ -1,0 +1,467 @@
+[
+  {
+    "id": "g01",
+    "numero": 1,
+    "titulo": "El sujeto siempre va",
+    "regla": "Toda oración en inglés lleva sujeto: usa it para el clima, la hora y las distancias, y there is / there are para decir \"hay\".",
+    "formula": "Sujeto + verbo + complemento · It is + clima / hora / distancia · There is / There are + cosa",
+    "ejemplos": [
+      { "en": "It is raining.", "es": "Está lloviendo." },
+      { "en": "It is eight o'clock.", "es": "Son las ocho." },
+      { "en": "There are two banks on this street.", "es": "Hay dos bancos en esta calle." }
+    ],
+    "errores": [
+      { "mal": "Is raining.", "bien": "It is raining.", "explicacion": "En español \"está lloviendo\" no tiene sujeto, pero en inglés hace falta: it." },
+      { "mal": "Is important to sleep well.", "bien": "It is important to sleep well.", "explicacion": "Cuando la oración empieza con \"es + adjetivo\", el sujeto es it." }
+    ],
+    "ejercicios": [
+      {
+        "id": "e1",
+        "tipo": "elegir",
+        "pregunta": "Choose the correct sentence.",
+        "opciones": ["Is very cold today.", "It is very cold today.", "Very cold is today.", "It very cold today."],
+        "correcta": 1,
+        "explicacion": "Para hablar del clima el sujeto es it, seguido del verbo is."
+      },
+      {
+        "id": "e2",
+        "tipo": "elegir",
+        "pregunta": "How do you say \"Hay un banco cerca de mi casa\"?",
+        "opciones": ["There is a bank near my house.", "Is a bank near my house.", "It has a bank near my house.", "Have a bank near my house."],
+        "correcta": 0,
+        "explicacion": "Para decir \"hay\" se usa there is (una cosa) o there are (varias). Have significa tener, no haber."
+      },
+      {
+        "id": "e3",
+        "tipo": "completar",
+        "instruccion": "Escribe la palabra que falta.",
+        "oracion": "___ is ten kilometers to the beach.",
+        "respuestas": ["It"],
+        "explicacion": "Para las distancias el sujeto es it: It is ten kilometers."
+      },
+      {
+        "id": "e4",
+        "tipo": "completar",
+        "instruccion": "Escribe el sujeto de la segunda oración.",
+        "oracion": "My friends are from Peru. ___ are very nice.",
+        "respuestas": ["They"],
+        "explicacion": "Aunque ya se mencionó a tus amigos, la segunda oración necesita su propio sujeto: they."
+      },
+      {
+        "id": "e5",
+        "tipo": "ordenar",
+        "traduccion": "Es un día hermoso.",
+        "palabras": ["It", "is", "a", "beautiful", "day"],
+        "final": ".",
+        "explicacion": "La oración empieza con el sujeto it, aunque en español no se diga."
+      }
+    ]
+  },
+  {
+    "id": "g02",
+    "numero": 2,
+    "titulo": "La -s de tercera persona",
+    "regla": "En presente simple, con he, she, it o un nombre en singular, el verbo lleva -s.",
+    "formula": "He / She / It + verbo-s · I / You / We / They + verbo",
+    "ejemplos": [
+      { "en": "She works in a hospital.", "es": "Ella trabaja en un hospital." },
+      { "en": "My brother watches TV every night.", "es": "Mi hermano ve la tele todas las noches." },
+      { "en": "The store opens at nine.", "es": "La tienda abre a las nueve." }
+    ],
+    "errores": [
+      { "mal": "He work in an office.", "bien": "He works in an office.", "explicacion": "Con he el verbo lleva -s: works." },
+      { "mal": "My mother have two cars.", "bien": "My mother has two cars.", "explicacion": "Have cambia a has en tercera persona. Lo mismo pasa con do → does y go → goes." }
+    ],
+    "ejercicios": [
+      {
+        "id": "e1",
+        "tipo": "elegir",
+        "pregunta": "Choose the correct sentence.",
+        "opciones": ["My father drive a taxi.", "My father drives a taxi.", "My father driving a taxi.", "My father to drive a taxi."],
+        "correcta": 1,
+        "explicacion": "\"My father\" equivale a he, así que el verbo lleva -s: drives."
+      },
+      {
+        "id": "e2",
+        "tipo": "elegir",
+        "pregunta": "Complete: Ana ___ to school by bus.",
+        "opciones": ["go", "goes", "gos", "going"],
+        "correcta": 1,
+        "explicacion": "Los verbos que terminan en -o agregan -es: go → goes."
+      },
+      {
+        "id": "e3",
+        "tipo": "completar",
+        "instruccion": "Escribe el verbo study en presente.",
+        "oracion": "Tom ___ English on Mondays.",
+        "respuestas": ["studies"],
+        "explicacion": "Consonante + y: la y cambia a -ies. Study → studies."
+      },
+      {
+        "id": "e4",
+        "tipo": "completar",
+        "instruccion": "Escribe el verbo have en presente.",
+        "oracion": "Our teacher ___ a big dog.",
+        "respuestas": ["has"],
+        "explicacion": "Have es irregular en tercera persona: has."
+      },
+      {
+        "id": "e5",
+        "tipo": "ordenar",
+        "traduccion": "Ella ve películas cada fin de semana.",
+        "palabras": ["She", "watches", "movies", "every", "weekend"],
+        "final": ".",
+        "alternativas": [["Every", "weekend", "she", "watches", "movies"]],
+        "explicacion": "Sujeto + verbo con -es (watches) + complemento. Los verbos que terminan en -ch agregan -es."
+      }
+    ]
+  },
+  {
+    "id": "g03",
+    "numero": 3,
+    "titulo": "Preguntas y negaciones con do, does y did",
+    "regla": "Para preguntar y negar en presente o pasado simple se usa do, does o did, y el verbo principal vuelve a su forma base.",
+    "formula": "Do / Does / Did + sujeto + verbo base…? · Sujeto + don't / doesn't / didn't + verbo base",
+    "ejemplos": [
+      { "en": "Do you like coffee?", "es": "¿Te gusta el café?" },
+      { "en": "She doesn't eat meat.", "es": "Ella no come carne." },
+      { "en": "Did they call you yesterday?", "es": "¿Te llamaron ayer?" }
+    ],
+    "errores": [
+      { "mal": "She doesn't works on Sundays.", "bien": "She doesn't work on Sundays.", "explicacion": "La -s ya está en does; el verbo va en forma base." },
+      { "mal": "Did you went to the party?", "bien": "Did you go to the party?", "explicacion": "Did ya marca el pasado; el verbo va en forma base." }
+    ],
+    "ejercicios": [
+      {
+        "id": "e1",
+        "tipo": "elegir",
+        "pregunta": "Choose the correct question.",
+        "opciones": ["Where you live?", "Where do you live?", "Where you do live?", "Where does you live?"],
+        "correcta": 1,
+        "explicacion": "En preguntas de presente con you se pone do antes del sujeto: Where do you live?"
+      },
+      {
+        "id": "e2",
+        "tipo": "elegir",
+        "pregunta": "Choose the correct sentence.",
+        "opciones": ["He didn't called me.", "He didn't call me.", "He not called me.", "He don't called me."],
+        "correcta": 1,
+        "explicacion": "Después de didn't el verbo va en forma base: call."
+      },
+      {
+        "id": "e3",
+        "tipo": "completar",
+        "instruccion": "Escribe la palabra que falta (presente).",
+        "oracion": "___ your brother play soccer?",
+        "respuestas": ["Does"],
+        "explicacion": "\"Your brother\" equivale a he, así que la pregunta usa does."
+      },
+      {
+        "id": "e4",
+        "tipo": "completar",
+        "instruccion": "Escribe la negación en presente (forma corta o larga).",
+        "oracion": "I ___ like horror movies.",
+        "respuestas": ["don't", "do not"],
+        "explicacion": "Con I la negación es don't (do not) + verbo base."
+      },
+      {
+        "id": "e5",
+        "tipo": "ordenar",
+        "traduccion": "¿Viste el partido anoche?",
+        "palabras": ["Did", "you", "see", "the", "game", "last", "night"],
+        "final": "?",
+        "explicacion": "Did + sujeto + verbo base. Did ya indica el pasado, por eso see no cambia a saw."
+      }
+    ]
+  },
+  {
+    "id": "g04",
+    "numero": 4,
+    "titulo": "El adjetivo va antes y no lleva plural",
+    "regla": "El adjetivo va antes del sustantivo y nunca lleva plural: big houses, no houses bigs.",
+    "formula": "(a / an / the / número) + adjetivo + sustantivo",
+    "ejemplos": [
+      { "en": "They live in a small apartment.", "es": "Viven en un departamento pequeño." },
+      { "en": "I have two black cats.", "es": "Tengo dos gatos negros." },
+      { "en": "She bought some red apples.", "es": "Ella compró unas manzanas rojas." }
+    ],
+    "errores": [
+      { "mal": "I have a car red.", "bien": "I have a red car.", "explicacion": "El color, como cualquier adjetivo, va antes del sustantivo." },
+      { "mal": "They are goods students.", "bien": "They are good students.", "explicacion": "El adjetivo no cambia en plural; solo el sustantivo lleva -s." }
+    ],
+    "ejercicios": [
+      {
+        "id": "e1",
+        "tipo": "elegir",
+        "pregunta": "Choose the correct sentence.",
+        "opciones": ["We visited a beautiful city.", "We visited a city beautiful.", "We visited a beautifuls city.", "We visited beautiful a city."],
+        "correcta": 0,
+        "explicacion": "El adjetivo (beautiful) va entre el artículo y el sustantivo."
+      },
+      {
+        "id": "e2",
+        "tipo": "elegir",
+        "pregunta": "Choose the correct sentence.",
+        "opciones": ["She has two smalls dogs.", "She has two dogs smalls.", "She has two small dogs.", "She has two dogs small."],
+        "correcta": 2,
+        "explicacion": "El adjetivo va antes y no lleva -s, aunque los perros sean dos."
+      },
+      {
+        "id": "e3",
+        "tipo": "completar",
+        "instruccion": "Escribe \"nuevo\" en inglés.",
+        "oracion": "I need two ___ notebooks.",
+        "respuestas": ["new"],
+        "explicacion": "El adjetivo queda igual en plural: new notebooks."
+      },
+      {
+        "id": "e4",
+        "tipo": "completar",
+        "instruccion": "Escribe \"difícil\" en inglés.",
+        "oracion": "These are ___ questions.",
+        "respuestas": ["difficult", "hard"],
+        "explicacion": "Difficult (o hard) no cambia aunque questions esté en plural."
+      },
+      {
+        "id": "e5",
+        "tipo": "ordenar",
+        "traduccion": "Él tiene un jardín verde grande.",
+        "palabras": ["He", "has", "a", "big", "green", "garden"],
+        "final": ".",
+        "explicacion": "Los dos adjetivos van antes del sustantivo. El tamaño (big) va antes del color (green)."
+      }
+    ]
+  },
+  {
+    "id": "g05",
+    "numero": 5,
+    "titulo": "Tener años, hambre o frío: se dice con be",
+    "regla": "Para la edad, el hambre, la sed, el frío, el calor, el miedo y la razón se usa be, no have: I am hungry.",
+    "formula": "Sujeto + am / is / are + edad · hungry · thirsty · cold · hot · afraid · right",
+    "ejemplos": [
+      { "en": "I am 25 years old.", "es": "Tengo 25 años." },
+      { "en": "Are you hungry?", "es": "¿Tienes hambre?" },
+      { "en": "She is afraid of dogs.", "es": "Ella les tiene miedo a los perros." }
+    ],
+    "errores": [
+      { "mal": "I have 30 years.", "bien": "I am 30 years old.", "explicacion": "La edad se dice con be: I am 30 o I am 30 years old." },
+      { "mal": "We have cold.", "bien": "We are cold.", "explicacion": "Tener frío es be cold. \"Have a cold\" significa tener un resfriado." }
+    ],
+    "ejercicios": [
+      {
+        "id": "e1",
+        "tipo": "elegir",
+        "pregunta": "How do you say \"Tengo sed\"?",
+        "opciones": ["I have thirst.", "I am thirsty.", "I have thirsty.", "I thirsty."],
+        "correcta": 1,
+        "explicacion": "Tener sed se dice con be + thirsty: I am thirsty."
+      },
+      {
+        "id": "e2",
+        "tipo": "elegir",
+        "pregunta": "Choose the correct sentence.",
+        "opciones": ["My son has ten years.", "My son is ten years.", "My son is ten years old.", "My son have ten years old."],
+        "correcta": 2,
+        "explicacion": "La edad usa is + número + years old, o solo el número: My son is ten."
+      },
+      {
+        "id": "e3",
+        "tipo": "completar",
+        "instruccion": "Escribe am, is o are.",
+        "oracion": "The children ___ hungry after school.",
+        "respuestas": ["are"],
+        "explicacion": "The children es plural, así que va are: are hungry."
+      },
+      {
+        "id": "e4",
+        "tipo": "completar",
+        "instruccion": "Escribe am, is o are.",
+        "oracion": "You ___ right, it is late.",
+        "respuestas": ["are"],
+        "explicacion": "Tener razón se dice be right: you are right."
+      },
+      {
+        "id": "e5",
+        "tipo": "ordenar",
+        "traduccion": "Mi abuela tiene ochenta años.",
+        "palabras": ["My", "grandmother", "is", "eighty", "years", "old"],
+        "final": ".",
+        "explicacion": "Sujeto + is + edad + years old. No se usa have."
+      }
+    ]
+  },
+  {
+    "id": "g06",
+    "numero": 6,
+    "titulo": "Presente simple y presente continuo",
+    "regla": "El presente simple es para hábitos y cosas permanentes; el presente continuo (am / is / are + -ing) es para lo que pasa ahora mismo.",
+    "formula": "Hábito: sujeto + verbo(-s) · Ahora: sujeto + am / is / are + verbo-ing",
+    "ejemplos": [
+      { "en": "I drink coffee every morning.", "es": "Tomo café todas las mañanas." },
+      { "en": "Look! It is snowing.", "es": "¡Mira! Está nevando." },
+      { "en": "She usually walks to work, but today she is taking the bus.", "es": "Normalmente camina al trabajo, pero hoy va en autobús." }
+    ],
+    "errores": [
+      { "mal": "I am go to the gym every day.", "bien": "I go to the gym every day.", "explicacion": "Every day indica un hábito: presente simple, sin am." },
+      { "mal": "Listen! The baby cries.", "bien": "Listen! The baby is crying.", "explicacion": "Listen! indica que pasa en este momento: presente continuo." }
+    ],
+    "ejercicios": [
+      {
+        "id": "e1",
+        "tipo": "elegir",
+        "pregunta": "Complete: Be quiet! Dad ___.",
+        "opciones": ["sleeps", "is sleeping", "sleep", "is sleep"],
+        "correcta": 1,
+        "explicacion": "Be quiet! indica que la acción pasa ahora mismo: is sleeping."
+      },
+      {
+        "id": "e2",
+        "tipo": "elegir",
+        "pregunta": "Complete: We ___ dinner at seven every day.",
+        "opciones": ["are having", "have", "having", "has"],
+        "correcta": 1,
+        "explicacion": "Every day es un hábito: presente simple. Con we el verbo no lleva -s."
+      },
+      {
+        "id": "e3",
+        "tipo": "completar",
+        "instruccion": "Escribe el verbo rain en presente continuo.",
+        "oracion": "Take an umbrella, it ___ right now.",
+        "respuestas": ["is raining"],
+        "explicacion": "Right now indica que pasa en este momento: is + raining."
+      },
+      {
+        "id": "e4",
+        "tipo": "completar",
+        "instruccion": "Escribe el verbo work en presente simple.",
+        "oracion": "My parents ___ in a bank.",
+        "respuestas": ["work"],
+        "explicacion": "Es algo permanente: presente simple. My parents equivale a they, así que no lleva -s."
+      },
+      {
+        "id": "e5",
+        "tipo": "ordenar",
+        "traduccion": "¿Qué estás haciendo ahora?",
+        "palabras": ["What", "are", "you", "doing", "now"],
+        "final": "?",
+        "explicacion": "En la pregunta, are va antes del sujeto: What are you doing?"
+      }
+    ]
+  },
+  {
+    "id": "g07",
+    "numero": 7,
+    "titulo": "Pasado simple y presente perfecto",
+    "regla": "El pasado simple habla de un momento terminado (yesterday, in 2020); el presente perfecto (have / has + participio) conecta el pasado con ahora, sin decir cuándo.",
+    "formula": "Pasado: sujeto + verbo en pasado + cuándo · Perfecto: sujeto + have / has + participio (ever, never, already, since, for)",
+    "ejemplos": [
+      { "en": "I visited Mexico City in 2019.", "es": "Visité la Ciudad de México en 2019." },
+      { "en": "I have visited Mexico City three times.", "es": "He visitado la Ciudad de México tres veces." },
+      { "en": "She has lived here since 2015.", "es": "Ella vive aquí desde 2015." }
+    ],
+    "errores": [
+      { "mal": "I have seen him yesterday.", "bien": "I saw him yesterday.", "explicacion": "Yesterday es un momento terminado: pasado simple." },
+      { "mal": "I live here for five years.", "bien": "I have lived here for five years.", "explicacion": "Si empezó hace cinco años y sigue, se usa el presente perfecto con for." }
+    ],
+    "ejercicios": [
+      {
+        "id": "e1",
+        "tipo": "elegir",
+        "pregunta": "Choose the correct sentence.",
+        "opciones": ["I have finished the report last night.", "I finished the report last night.", "I have finish the report last night.", "I finish the report last night."],
+        "correcta": 1,
+        "explicacion": "Last night es un momento terminado: pasado simple."
+      },
+      {
+        "id": "e2",
+        "tipo": "elegir",
+        "pregunta": "Complete: She ___ in this company since 2018.",
+        "opciones": ["works", "worked", "has worked", "is work"],
+        "correcta": 2,
+        "explicacion": "Since 2018 indica algo que empezó en el pasado y sigue ahora: presente perfecto."
+      },
+      {
+        "id": "e3",
+        "tipo": "completar",
+        "instruccion": "Escribe el verbo go en pasado simple.",
+        "oracion": "We ___ to the beach last weekend.",
+        "respuestas": ["went"],
+        "explicacion": "Last weekend es un momento terminado. Go es irregular: su pasado es went."
+      },
+      {
+        "id": "e4",
+        "tipo": "completar",
+        "instruccion": "Escribe have o has.",
+        "oracion": "___ you ever eaten sushi?",
+        "respuestas": ["Have"],
+        "explicacion": "Ever pregunta por la experiencia de toda la vida: presente perfecto. Con you se usa have."
+      },
+      {
+        "id": "e5",
+        "tipo": "ordenar",
+        "traduccion": "Nunca he ido a Canadá.",
+        "palabras": ["I", "have", "never", "been", "to", "Canada"],
+        "final": ".",
+        "explicacion": "Never va entre have y el participio: have never been."
+      }
+    ]
+  },
+  {
+    "id": "g08",
+    "numero": 8,
+    "titulo": "In, on y at para tiempo y lugar",
+    "regla": "At es para un punto exacto, on para días y superficies, e in para periodos largos y espacios cerrados.",
+    "formula": "at + hora / lugar exacto · on + día o fecha / superficie · in + mes, año, estación / ciudad, país, interior",
+    "ejemplos": [
+      { "en": "The meeting is at 3 p.m.", "es": "La reunión es a las 3 de la tarde." },
+      { "en": "My birthday is on Friday.", "es": "Mi cumpleaños es el viernes." },
+      { "en": "She was born in 1998 in Lima.", "es": "Ella nació en 1998 en Lima." }
+    ],
+    "errores": [
+      { "mal": "See you in Monday.", "bien": "See you on Monday.", "explicacion": "Los días de la semana llevan on." },
+      { "mal": "I am in home.", "bien": "I am at home.", "explicacion": "Home, work y school llevan at y sin the: at home, at work." }
+    ],
+    "ejercicios": [
+      {
+        "id": "e1",
+        "tipo": "elegir",
+        "pregunta": "Complete: The train leaves ___ 6:45.",
+        "opciones": ["in", "on", "at", "to"],
+        "correcta": 2,
+        "explicacion": "Las horas exactas llevan at."
+      },
+      {
+        "id": "e2",
+        "tipo": "elegir",
+        "pregunta": "Complete: We go skiing ___ winter.",
+        "opciones": ["in", "on", "at", "by"],
+        "correcta": 0,
+        "explicacion": "Las estaciones, los meses y los años llevan in."
+      },
+      {
+        "id": "e3",
+        "tipo": "completar",
+        "instruccion": "Escribe in, on o at.",
+        "oracion": "Your keys are ___ the table.",
+        "respuestas": ["on"],
+        "explicacion": "Sobre una superficie se usa on."
+      },
+      {
+        "id": "e4",
+        "tipo": "completar",
+        "instruccion": "Escribe in, on o at.",
+        "oracion": "I was born ___ July.",
+        "respuestas": ["in"],
+        "explicacion": "Los meses llevan in: in July."
+      },
+      {
+        "id": "e5",
+        "tipo": "ordenar",
+        "traduccion": "Ella trabaja en una oficina en Londres.",
+        "palabras": ["She", "works", "in", "an", "office", "in", "London"],
+        "final": ".",
+        "explicacion": "Dentro de un edificio y de una ciudad se usa in: in an office, in London."
+      }
+    ]
+  }
+]

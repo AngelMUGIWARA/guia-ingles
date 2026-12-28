@@ -25,6 +25,9 @@ export const cargarVerbos = () => Promise.all([
   cargarJson('./data/verbos-regulares.json')
 ]).then(([irregulares, regulares]) => ({ irregulares, regulares }));
 
+// Consejos de estructura (gramática).
+export const cargarGramatica = () => cargarJson('./data/gramatica.json');
+
 export const cargarLectura = (id) => {
   if (!/^[a-z0-9-]+$/.test(id)) return Promise.reject(new Error('Lectura no válida'));
   return cargarJson(`./data/lecturas/${id}.json`);
